@@ -1,0 +1,16 @@
+
+AGRICULTURAL SOIL LABORATORY TEST REPORT
+Date: 2026-09-18
+Sample ID: SOIL-8842
+
+MEASURED PARAMETERS:
+pH: 5.2
+Phosphorus (P): 46 ppm
+Potassium (K): 148 ppm
+Magnesium (Mg): 94 ppm
+
+LABORATORY RECOMMENDATIONS:
+Limestone: 7,000 lb/A
+Target pH: 6.5
+Recommended for: Tomato
+    

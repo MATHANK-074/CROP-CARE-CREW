@@ -13,7 +13,7 @@ import { getPageNameFromPath, getPageTitleKey } from '../utils/translationHelper
  * @param {string} props.appName - The name of the app to append to the title
  * @returns {null} - This component doesn't render anything
  */
-const DocumentTitleHandler = ({ appName = 'AgriTech' }) => {
+const DocumentTitleHandler = ({ appName = 'Krish Care 360' }) => {
   const location = useLocation();
   const { t } = useTranslation();
 

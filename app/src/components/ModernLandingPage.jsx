@@ -34,8 +34,8 @@ export default function ModernLandingPage() {
           <Link to="/">
             <div className="flex items-center">
               <div>
-                <span className="font-bold text-2xl text-green-600">Agri</span>
-                <span className="font-bold text-2xl text-yellow-500">Tech</span>
+                <span className="font-bold text-2xl text-green-600">Krish Care</span>
+                <span className="font-bold text-2xl text-yellow-500"> 360</span>
               </div>
             </div>
           </Link>
@@ -126,7 +126,7 @@ export default function ModernLandingPage() {
             </h1>
 
             <p className="text-lg md:text-xl text-gray-600">
-              AgriTech HUB empowers farmers with AI-powered tools for plant disease detection,
+              Krish Care 360 HUB empowers farmers with AI-powered tools for plant disease detection,
               personalized crop recommendations, and real-time alerts to maximize yield and sustainability.
             </p>
 
@@ -162,7 +162,7 @@ export default function ModernLandingPage() {
             </span>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Empowering Farmers with Technology</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              AgriTech provides smart tools that help farmers make data-driven decisions,
+              Krish Care 360 provides smart tools that help farmers make data-driven decisions,
               identify plant diseases early, and optimize crop production.
             </p>
           </div>
@@ -275,7 +275,7 @@ export default function ModernLandingPage() {
             </span>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">Everything You Need For Modern Farming</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              AgriTech provides a comprehensive set of tools designed to make farming more efficient,
+              Krish Care 360 provides a comprehensive set of tools designed to make farming more efficient,
               profitable, and sustainable
             </p>
           </div>
@@ -375,7 +375,7 @@ export default function ModernLandingPage() {
           <div className="grid md:grid-cols-2 gap-16 items-center mb-20">
             <div>
               <img
-                src="https://source.unsplash.com/f-UM_CX_fhI"
+                src="https://imgs.search.brave.com/3OILhR8U2QNb4ONd5Rz-1b3UtD9KzjMC8WJAFu8TU3k/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L2ZyZWUtcGhvdG8v/b3JnYW5pYy1mb29k/cy1mcmVzaC1vcmdh/bmljLWZvb2QtbG9j/YWwtZmFybWVycy1t/YXJrZXQtZmFybWVy/cy1tYXJrZXRzLWFy/ZS10cmFkaXRpb25h/bC13YXktc2VsbGlu/Zy1hZ3JpY3VsdHVy/YWwtcHJvZHVjdHNf/MTM5MS0zNzMuanBn/P3NlbXQ9YWlzX2h5/YnJpZCZ3PTc0MCZx/PTgw"
                 alt="Agricultural Market Data"
                 className="rounded-xl shadow-xl w-full"
               />
@@ -461,7 +461,7 @@ export default function ModernLandingPage() {
           <div className="grid md:grid-cols-2 gap-16 items-center mt-20">
             <div>
               <img
-                src="https://source.unsplash.com/IZ01rjX0XQA"
+                src="https://imgs.search.brave.com/3167s8rT8X9DpXL6TAQN2VqxShOzmIdXBKzsKcPRaIA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE2/MDcxNTU5NC9waG90/by9oYW5kcy1wZW9w/bGUtYW5kLXNvaWwt/d2l0aC1wbGFudHMt/dGVhbXdvcmstYW5k/LWVudmlyb25tZW50/LXdpdGgtY2xpbWF0/ZS1jaGFuZ2UtYWN0/aXZpc3QuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPUNmM2pv/Z0JscEJlellFMmdW/T1pnZ2VwakNaUE4z/Wms2emZqTk01bEph/U289"
                 alt="Farmer Community"
                 className="rounded-xl shadow-xl w-full"
               />
@@ -511,7 +511,7 @@ export default function ModernLandingPage() {
             </span>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">What Farmers Are Saying</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Discover how AgriTech is transforming farms across the country
+              Discover how Krish Care 360 is transforming farms across the country
             </p>
           </div>
 
@@ -590,7 +590,7 @@ export default function ModernLandingPage() {
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Farming?</h2>
           <p className="text-lg text-green-100 max-w-2xl mx-auto mb-10">
-            Join thousands of farmers already using AgriTech HUB to increase yields,
+            Join thousands of farmers already using Krish Care 360 HUB to increase yields,
             reduce losses, and make smarter agricultural decisions.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -617,8 +617,8 @@ export default function ModernLandingPage() {
             <div className="lg:col-span-2">
               <div className="flex items-center mb-6">
                 <div>
-                  <span className="font-bold text-2xl text-green-600">Agri</span>
-                  <span className="font-bold text-2xl text-yellow-500">Tech</span>
+                  <span className="font-bold text-2xl text-green-600">Krish Care</span>
+                  <span className="font-bold text-2xl text-yellow-500"> 360</span>
                 </div>
               </div>
               <p className="text-gray-600 mb-6 max-w-xs">
@@ -676,7 +676,7 @@ export default function ModernLandingPage() {
 
           <div className="border-t border-gray-100 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-600 mb-4 md:mb-0">
-              &copy; {new Date().getFullYear()} AgriTech. All rights reserved.
+              &copy; {new Date().getFullYear()} Krish Care 360. All rights reserved.
             </p>
             <div className="flex space-x-6">
               <a href="#" className="text-gray-500 hover:text-gray-700 transition-colors">Privacy</a>

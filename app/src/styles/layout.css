@@ -7,8 +7,8 @@
 /* Desktop (large screens) */
 @media (min-width: 1024px) {
   .with-vertical-header {
-    padding-left: 16rem;
-    /* 256px - width of expanded vertical header */
+    padding-left: 18rem;
+    /* 288px - width of expanded vertical header (w-72) */
     padding-top: 0;
   }
 }
@@ -16,8 +16,8 @@
 /* Tablet (medium screens) - show collapsed sidebar */
 @media (min-width: 768px) and (max-width: 1023px) {
   .with-vertical-header.with-collapsed-sidebar {
-    padding-left: 4rem;
-    /* 64px - width of collapsed vertical header */
+    padding-left: 5rem;
+    /* 80px - width of collapsed vertical header (w-20) */
     padding-top: 0;
   }
 }
@@ -46,7 +46,7 @@
 /* Tablet specific sidebar styles */
 @media (min-width: 768px) and (max-width: 1023px) {
   .sidebar-animate-in {
-    width: 4rem;
+    width: 5rem;
     /* Collapsed width for tablet */
   }
 

@@ -125,8 +125,8 @@ const Login = () => {
           <Link to="/">
             <div className="flex items-center">
               <div>
-                <span className="font-bold text-2xl text-green-600">Agri</span>
-                <span className="font-bold text-2xl text-yellow-500">Tech</span>
+                <span className="font-bold text-2xl text-green-600">Krish Care</span>
+                <span className="font-bold text-2xl text-yellow-500"> 360</span>
               </div>
             </div>
           </Link>
@@ -138,7 +138,7 @@ const Login = () => {
         <div className="w-full md:w-1/2 flex flex-col items-center md:items-start">
           <div className="mb-8 text-center md:text-left">
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-4">
-              Welcome Back to <span className="text-green-600">AgriTech</span>
+              Welcome Back to <span className="text-green-600">Krish Care 360</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-600 max-w-md">
               Login to access your personalized farming solutions and continue your journey to sustainable agriculture.
@@ -276,7 +276,7 @@ const Login = () => {
             />
 
             <div className="text-center mt-6 text-gray-600">
-              {t('new_to_agritech')}{' '}
+              {t('new_to_Krish Care 360')}{' '}
               <Link to="/signup" className="text-green-600 font-semibold hover:underline">
                 {t('sign_up')}
               </Link>

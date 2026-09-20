@@ -129,7 +129,7 @@ router.get('/prices', async (req, res) => {
 
           if (recentPrice) {
             const trend = await getPriceTrend(commodity, recentPrice.price, district);
-            const daysAgo = Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24));
+            const daysAgo = Math.max(0, Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24)));
             const isOldData = daysAgo > 1; // Consider data old if more than 1 day
 
             return {
@@ -193,7 +193,7 @@ router.get('/prices', async (req, res) => {
           const recentPrice = await getRecentPriceFromDB(commodity, district);
           if (recentPrice) {
             const trend = await getPriceTrend(commodity, recentPrice.price, district);
-            const daysAgo = Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24));
+            const daysAgo = Math.max(0, Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24)));
             const isOldData = daysAgo > 1; // Consider data old if more than 1 day
 
             return {
@@ -240,7 +240,7 @@ router.get('/prices', async (req, res) => {
           const recentPrice = await getRecentPriceFromDB(commodity, district);
           if (recentPrice) {
             const trend = await getPriceTrend(commodity, recentPrice.price, district);
-            const daysAgo = Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24));
+            const daysAgo = Math.max(0, Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24)));
             const isOldData = daysAgo > 1; // Consider data old if more than 1 day
 
             return {
@@ -262,7 +262,7 @@ router.get('/prices', async (req, res) => {
         const recentPrice = await getRecentPriceFromDB(commodity, district);
         if (recentPrice) {
           const trend = await getPriceTrend(commodity, recentPrice.price, district);
-          const daysAgo = Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24));
+          const daysAgo = Math.max(0, Math.floor((new Date() - new Date(recentPrice.date)) / (1000 * 60 * 60 * 24)));
           const isOldData = daysAgo > 1; // Consider data old if more than 1 day
 
           return {

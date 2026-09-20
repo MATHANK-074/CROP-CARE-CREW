@@ -32,84 +32,81 @@ const formatDay = (timestamp) => {
   });
 };
 
-// Get weather icon helper
+// Get weather icon helper (Open-Meteo codes to OpenWeatherMap icons)
 const getWeatherIcon = (code) => {
-  // Default mapping of weather codes to OpenWeatherMap icon codes
-  const iconMap = {
-    0: '01d', // Clear sky
-    1: '02d', // Partly cloudy
-    2: '03d', // Cloudy
-    3: '04d', // Overcast
-    45: '50d', // Fog
-    48: '50d', // Depositing rime fog
-    51: '09d', // Light drizzle
-    53: '09d', // Moderate drizzle
-    55: '09d', // Dense drizzle
-    56: '09d', // Light freezing drizzle
-    57: '09d', // Dense freezing drizzle
-    61: '10d', // Slight rain
-    63: '10d', // Moderate rain
-    65: '10d', // Heavy rain
-    66: '13d', // Light freezing rain
-    67: '13d', // Heavy freezing rain
-    71: '13d', // Slight snow fall
-    73: '13d', // Moderate snow fall
-    75: '13d', // Heavy snow fall
-    77: '13d', // Snow grains
-    80: '09d', // Slight rain showers
-    81: '09d', // Moderate rain showers
-    82: '09d', // Violent rain showers
-    85: '13d', // Slight snow showers
-    86: '13d', // Heavy snow showers
-    95: '11d', // Thunderstorm
-    96: '11d', // Thunderstorm with slight hail
-    95: '11d', // Thunderstorm with heavy hail
-    99: '11d', // Thunderstorm with heavy hail
+  const map = {
+    0: "01d",
+    1: "02d",
+    2: "03d",
+    3: "04d",
+    45: "50d",
+    48: "50d",
+    51: "09d",
+    53: "09d",
+    55: "09d",
+    56: "09d",
+    57: "09d",
+    61: "10d",
+    63: "10d",
+    65: "10d",
+    66: "13d",
+    67: "13d",
+    71: "13d",
+    73: "13d",
+    75: "13d",
+    77: "13d",
+    80: "09d",
+    81: "09d",
+    82: "09d",
+    85: "13d",
+    86: "13d",
+    95: "11d",
+    96: "11d",
+    99: "11d"
   };
-  return iconMap[code] || '01d';
+  return map[code] || "01d";
 };
 
-// Get weather description helper
+// Get weather description helper (Open-Meteo WMO codes)
 const getWeatherDesc = (code) => {
-  const descMap = {
-    0: 'Clear sky',
-    1: 'Partly cloudy',
-    2: 'Cloudy',
-    3: 'Overcast',
-    45: 'Fog',
-    48: 'Depositing rime fog',
-    51: 'Light drizzle',
-    53: 'Moderate drizzle',
-    55: 'Dense drizzle',
-    56: 'Light freezing drizzle',
-    57: 'Dense freezing drizzle',
-    61: 'Slight rain',
-    63: 'Moderate rain',
-    65: 'Heavy rain',
-    66: 'Light freezing rain',
-    67: 'Heavy freezing rain',
-    71: 'Slight snow fall',
-    73: 'Moderate snow fall',
-    75: 'Heavy snow fall',
-    77: 'Snow grains',
-    80: 'Slight rain showers',
-    81: 'Moderate rain showers',
-    82: 'Violent rain showers',
-    85: 'Slight snow showers',
-    86: 'Heavy snow showers',
-    95: 'Thunderstorm',
-    96: 'Thunderstorm with slight hail',
-    99: 'Thunderstorm with heavy hail',
+  const map = {
+    0: "Clear sky",
+    1: "Mainly clear",
+    2: "Partly cloudy",
+    3: "Overcast",
+    45: "Fog",
+    48: "Depositing rime fog",
+    51: "Light drizzle",
+    53: "Moderate drizzle",
+    55: "Dense drizzle",
+    56: "Light freezing drizzle",
+    57: "Dense freezing drizzle",
+    61: "Slight rain",
+    63: "Moderate rain",
+    65: "Heavy rain",
+    66: "Light freezing rain",
+    67: "Heavy freezing rain",
+    71: "Slight snow fall",
+    73: "Moderate snow fall",
+    75: "Heavy snow fall",
+    77: "Snow grains",
+    80: "Slight rain showers",
+    81: "Moderate rain showers",
+    82: "Violent rain showers",
+    85: "Slight snow showers",
+    86: "Heavy snow showers",
+    95: "Thunderstorm",
+    96: "Thunderstorm with slight hail",
+    99: "Thunderstorm with heavy hail"
   };
-  return descMap[code] || 'Unknown';
+  return map[code] || "Unknown";
 };
 
-// Fetch weather data from API
-const fetchWeatherData = async (latitude, longitude, apiKey) => {
+// Fetch weather data from Open-Meteo API
+const fetchWeatherData = async (latitude, longitude) => {
   try {
-    // Using OpenMeteo free weather API as an example
     const res = await fetch(
-      `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&hourly=temperature_2m,weathercode,precipitation&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto&current_weather=true`
+      `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,weather_code&hourly=temperature_2m,weather_code,precipitation&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto`
     );
 
     if (!res.ok) {
@@ -118,30 +115,40 @@ const fetchWeatherData = async (latitude, longitude, apiKey) => {
 
     const data = await res.json();
 
-    // Process hourly data (next 24 hours)
-    const hourly = data.hourly.time.slice(0, 24).map((time, index) => ({
-      time,
-      values: {
-        temperature: data.hourly.temperature_2m[index],
-        weatherCode: data.hourly.weathercode[index],
-        precipitation: data.hourly.precipitation[index]
-      }
-    }));
+    // Construct hourly array (24 hours)
+    const hourly = [];
+    for (let i = 0; i < 24; i++) {
+      hourly.push({
+        time: data.hourly.time[i],
+        values: {
+          temperature: data.hourly.temperature_2m[i],
+          weatherCode: data.hourly.weather_code[i],
+          precipitation: data.hourly.precipitation[i]
+        }
+      });
+    }
 
-    // Process daily data (next 7 days)
-    const daily = data.daily.time.map((time, index) => ({
-      time,
-      values: {
-        temperatureMax: data.daily.temperature_2m_max[index],
-        temperatureMin: data.daily.temperature_2m_min[index],
-        weatherCodeMax: data.daily.weathercode[index],
-        precipitation: data.daily.precipitation_sum[index]
-      }
-    }));
+    // Construct daily array (7 days)
+    const daily = [];
+    for (let i = 0; i < 7; i++) {
+      daily.push({
+        time: data.daily.time[i],
+        values: {
+          temperatureMax: data.daily.temperature_2m_max[i],
+          temperatureMin: data.daily.temperature_2m_min[i],
+          weatherCodeMax: data.daily.weather_code[i],
+          precipitation: data.daily.precipitation_sum[i]
+        }
+      });
+    }
 
-    // Return processed data
     return {
-      weather: data.current_weather,
+      weather: {
+        temperature: data.current.temperature_2m,
+        weathercode: data.current.weather_code,
+        time: data.current.time,
+        humidity: data.current.relative_humidity_2m
+      },
       hourly,
       daily
     };
@@ -169,8 +176,9 @@ const WeatherWidget = ({
 
   // Fetch weather on mount
   useEffect(() => {
+    // We strictly use Geolocation (GPS) instead of saved city names to be highly accurate
     if (!navigator.geolocation) {
-      setWeatherError("Geolocation not supported");
+      setWeatherError("Geolocation not supported by your browser");
       setWeatherLoading(false);
       return;
     }
@@ -178,7 +186,7 @@ const WeatherWidget = ({
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const { latitude, longitude } = pos.coords;
-        fetchWeatherData(latitude, longitude, import.meta.env.VITE_WEATHER_API_KEY)
+        fetchWeatherData(latitude, longitude)
           .then(({ weather, hourly, daily }) => {
             setWeather(weather);
             setHourly(hourly);
@@ -186,13 +194,24 @@ const WeatherWidget = ({
             setWeatherLoading(false);
           })
           .catch(() => {
-            setWeatherError("Failed to fetch weather");
+            setWeatherError("Failed to fetch accurate weather data");
             setWeatherLoading(false);
           });
       },
-      () => {
-        setWeatherError("Location access denied");
-        setWeatherLoading(false);
+      (error) => {
+        // Fallback to a default location (e.g. Erode, Tamil Nadu) if user denies GPS for SIH demo
+        console.log("GPS denied, using fallback location", error);
+        fetchWeatherData(11.3410, 77.7172)
+          .then(({ weather, hourly, daily }) => {
+            setWeather(weather);
+            setHourly(hourly);
+            setDaily(daily);
+            setWeatherLoading(false);
+          })
+          .catch(() => {
+            setWeatherError("Location access denied and fallback failed");
+            setWeatherLoading(false);
+          });
       }
     );
   }, []);

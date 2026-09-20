@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
+    "@heyputer/puter.js": "^2.6.2",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
@@ -23,8 +24,11 @@
     "node-fetch": "^3.3.2",
     "node-schedule": "^2.1.1",
     "nodemailer": "^7.0.5",
+    "pdf-parse": "^2.4.5",
+    "sharp": "^0.35.4",
     "socket.io": "^4.8.1",
     "socket.io-client": "^4.8.1",
+    "tesseract.js": "^7.0.0",
     "twilio": "^5.8.0"
   },
   "devDependencies": {

@@ -10,11 +10,14 @@ const { OAuth2Client } = require('google-auth-library');
 
 const router = express.Router();
 
-// Google OAuth client (optional)
-const googleClientId = process.env.GOOGLE_CLIENT_ID;
-let googleClient = null;
-if (googleClientId) {
-  googleClient = new OAuth2Client(googleClientId);
+// Dynamic helper for Google OAuth client
+function getGoogleClient() {
+  const clientId = process.env.GOOGLE_CLIENT_ID;
+  if (!clientId) return { client: null, clientId: null };
+  return {
+    client: new OAuth2Client(clientId),
+    clientId: clientId
+  };
 }
 
 // Configure multer for file uploads
@@ -147,6 +150,7 @@ module.exports = router;
 // Frontend sends: { id_token: string }
 router.post('/google', async (req, res) => {
   try {
+    const { client: googleClient, clientId: googleClientId } = getGoogleClient();
     if (!googleClient) {
       return res.status(400).json({ message: 'Google OAuth not configured' });
     }

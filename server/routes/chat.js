@@ -19,6 +19,7 @@ const express = require('express');
 const mongoose = require('mongoose');
 const auth = require('../middleware/auth');
 const Scheme = require('../models/Scheme');
+const { processMessage: nluProcess } = require('../utils/farmingNLU');
 // Use dynamic import for fetch since node-fetch v3 is ESM only
 const fetch = (...args) => import('node-fetch').then(({ default: fetch }) => fetch(...args));
 
@@ -906,13 +907,7 @@ router.post('/', async (req, res) => {
       });
     }
 
-    // Check if Gemini API key is configured
-    if (!process.env.GEMINI_API_KEY) {
-      return res.status(500).json({
-        success: false,
-        message: 'AI service not configured. Please contact administrator.'
-      });
-    }
+    // Gemini API key is required for AI responses
 
     // Store original message for response language detection
     const originalMessage = message;
@@ -966,9 +961,11 @@ router.post('/', async (req, res) => {
       '\n\nNOTE: User originally communicated in Tamil. Respond in Tamil when appropriate, but process commands in English for consistency.' :
       '';
 
-    // Create simple prompt using translated message
-    const prompt = `${SYSTEM_PROMPT}${languageNote}${locationContext}${schemeContext}\n\nUser message (translated to English): ${translatedMessage}\n\nRespond with helpful farming advice. If the user wants to perform an action, include the ACTION: format in your response.`;
+    // ─── OFFLINE NLU ENGINE ────────────────────────────────────────────
+    // Uses local keyword scoring + pattern matching instead of external AI.
+    // Works 100% offline — no API key or internet required.
 
+<<<<<<< HEAD
     // Use same pattern as other working Gemini calls in the codebase
     let geminiText = "";
     try {
@@ -982,261 +979,34 @@ router.post('/', async (req, res) => {
           })
         }
       );
+=======
+    console.log(`[NLU] Processing: "${translatedMessage}"`);
+    const nluResult = nluProcess(translatedMessage);
+    console.log(`[NLU] Intent: ${nluResult.intent} (confidence: ${nluResult.confidence.toFixed(2)}), Action: ${nluResult.actionString || 'none'}`);
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 
-      if (response.ok) {
-        const data = await response.json();
-        geminiText = data.candidates?.[0]?.content?.parts?.[0]?.text || "";
-      } else {
-        console.warn('Gemini API returned error status:', response.status);
-      }
-    } catch (apiError) {
-      console.warn('Gemini API fetch failed, bypassing:', apiError);
-    }
-
-    let finalMessage = geminiText;
+    let finalMessage = nluResult.message;
     let actionResult = null;
 
-    // Check if Gemini suggested an action
-    const actionMatch = geminiText.match(/ACTION:\s*([^\n]+)/);
-    if (actionMatch) {
-      const actionString = actionMatch[1].trim();
-      console.log('Detected action:', actionString);
-
-      // Execute the action
-      actionResult = await executeAction(actionString, userId, authToken, userLocation);
+    // If the NLU engine detected an actionable intent, execute it
+    if (nluResult.actionString) {
+      actionResult = await executeAction(nluResult.actionString, userId, authToken, userLocation);
 
       if (actionResult) {
-        // Replace the ACTION line with the result
-        finalMessage = geminiText.replace(/ACTION:\s*[^\n]+/, actionResult.message);
+        // Use the action result as the response (it's more informative)
+        finalMessage = actionResult.message;
 
-        if (!actionResult.success) {
+        if (!actionResult.success && actionResult.requiresInput) {
+          // Action needs more info from the user — show the prompt
+          finalMessage = actionResult.message;
+        } else if (!actionResult.success) {
           finalMessage += '\n\n💡 You can also use the navigation menu to manage your crops manually.';
-        }
-      }
-    } else {
-      // If no action detected, check for common patterns and suggest actions
-      const lowerMessage = translatedMessage.toLowerCase(); // Use translated message
-      if (lowerMessage.includes('add') && lowerMessage.includes('crop')) {
-        // Try to detect specific crop name, but if none found, ask for it
-        const cropNamePatterns = [
-          /add\s+([a-zA-Z]+)(?:\s+crop)?/i,  // "add tomato" or "add tomato crop"
-          /add\s+(?:a\s+)?(\w+)(?:\s+variety)?/i, // "add a tomato" or "add tomato variety"
-          /plant\s+(\w+)/i, // "plant tomato"
-          /grow\s+(\w+)/i   // "grow tomato"
-        ];
-
-        let cropName = null;
-        for (const pattern of cropNamePatterns) {
-          const match = translatedMessage.match(pattern); // Use translated message
-          if (match && match[1] && !['a', 'an', 'the', 'crop', 'new', 'some'].includes(match[1].toLowerCase())) {
-            cropName = match[1];
-            break;
-          }
-        }
-
-        if (cropName) {
-          actionResult = await executeAction(`ADD_CROP(${cropName})`, userId, authToken, userLocation);
-          if (actionResult) {
-            finalMessage += '\n\n' + actionResult.message;
-          }
-        } else {
-          // User wants to add a crop but didn't specify which one
-          actionResult = await executeAction('ADD_CROP()', userId, authToken, userLocation);
-          if (actionResult && !actionResult.success) {
-            finalMessage += '\n\n' + actionResult.message;
-          }
-        }
-      } else if (lowerMessage.includes('list') && lowerMessage.includes('crop')) {
-        actionResult = await executeAction('LIST_CROPS()', userId, authToken, userLocation);
-        if (actionResult && actionResult.success) {
-          finalMessage += '\n\n' + actionResult.message;
-        }
-      } else if (lowerMessage.includes('remove') && lowerMessage.includes('crop')) {
-        const cropNamePatterns = [
-          /remove\s+([a-zA-Z]+)(?:\s+crop)?/i,  // "remove tomato" or "remove tomato crop"  
-          /delete\s+([a-zA-Z]+)/i, // "delete tomato"
-          /remove\s+(?:the\s+)?(\w+)/i // "remove the tomato"
-        ];
-
-        let cropName = null;
-        for (const pattern of cropNamePatterns) {
-          const match = message.match(pattern);
-          if (match && match[1] && !['a', 'an', 'the', 'crop', 'my'].includes(match[1].toLowerCase())) {
-            cropName = match[1];
-            break;
-          }
-        }
-
-        if (cropName) {
-          actionResult = await executeAction(`REMOVE_CROP(${cropName})`, userId, authToken);
-        } else {
-          // User wants to remove a crop but didn't specify which one
-          actionResult = await executeAction('REMOVE_CROP()', userId, authToken);
-        }
-
-        if (actionResult) {
-          finalMessage += '\n\n' + actionResult.message;
-        }
-      } else if (lowerMessage.includes('weather')) {
-        // Try to extract location from the message
-        let location = null;
-        const locationPatterns = [
-          /weather\s+(?:in|for|at)\s+([\w\s]+)/i,
-          /(?:in|for|at)\s+([\w\s]+)\s+weather/i,
-          /weather\s+([\w\s]{3,})/i
-        ];
-
-        for (const pattern of locationPatterns) {
-          const match = message.match(pattern);
-          if (match) {
-            location = match[1].trim();
-            break;
-          }
-        }
-
-        if (location) {
-          actionResult = await executeAction(`GET_WEATHER(${location})`, userId, authToken, userLocation);
-        } else {
-          actionResult = await executeAction('GET_WEATHER()', userId, authToken, userLocation);
-        }
-
-        if (actionResult) {
-          finalMessage += '\n\n' + actionResult.message;
-        }
-      } else if (lowerMessage.includes('task')) {
-        // Handle task-related requests
-        if (lowerMessage.includes('create') || lowerMessage.includes('add')) {
-          const taskPatterns = [
-            /(?:create|add)\s+task\s+(?:to\s+)?(.+)/i,
-            /(?:create|add)\s+(.+)\s+task/i,
-            /task\s+(?:to\s+)?(.+)/i
-          ];
-
-          let taskTitle = null;
-          for (const pattern of taskPatterns) {
-            const match = message.match(pattern);
-            if (match && match[1]) {
-              taskTitle = match[1].trim();
-              break;
-            }
-          }
-
-          if (taskTitle) {
-            actionResult = await executeAction(`CREATE_TASK(${taskTitle})`, userId, authToken, userLocation);
-          } else {
-            actionResult = await executeAction('CREATE_TASK()', userId, authToken, userLocation);
-          }
-        } else if (lowerMessage.includes('complete') || lowerMessage.includes('done')) {
-          const completePatterns = [
-            /(?:complete|done|finish)\s+task\s+(\d+|.+)/i,
-            /task\s+(\d+|.+)\s+(?:complete|done|finish)/i
-          ];
-
-          let taskId = null;
-          for (const pattern of completePatterns) {
-            const match = message.match(pattern);
-            if (match && match[1]) {
-              taskId = match[1].trim();
-              break;
-            }
-          }
-
-          if (taskId) {
-            actionResult = await executeAction(`COMPLETE_TASK(${taskId})`, userId, authToken, userLocation);
-          } else {
-            actionResult = await executeAction('COMPLETE_TASK()', userId, authToken, userLocation);
-          }
-        } else if (lowerMessage.includes('list') || lowerMessage.includes('show')) {
-          let status = 'all';
-          if (lowerMessage.includes('today')) status = 'today';
-          else if (lowerMessage.includes('upcoming')) status = 'upcoming';
-          else if (lowerMessage.includes('completed') || lowerMessage.includes('done')) status = 'completed';
-
-          actionResult = await executeAction(`LIST_TASKS(${status})`, userId, authToken, userLocation);
-        } else {
-          actionResult = await executeAction('LIST_TASKS(all)', userId, authToken, userLocation);
-        }
-
-        if (actionResult) {
-          finalMessage += '\n\n' + actionResult.message;
-        }
-      } else if (lowerMessage.includes('activity') || lowerMessage.includes('activities')) {
-        // Handle activity-related requests
-        if (lowerMessage.includes('add') || lowerMessage.includes('record') || lowerMessage.includes('create')) {
-          const activityPatterns = [
-            /(?:record|add|create)\s+(.+)\s+activity\s+for\s+(\w+)/i,
-            /(?:record|add|create)\s+activity\s+(.+)\s+for\s+(\w+)/i,
-            /applied\s+(.+)\s+to\s+(\w+)/i,
-            /fertilized\s+(\w+)\s+with\s+(.+)/i
-          ];
-
-          let activityTitle = null;
-          let cropName = null;
-
-          for (const pattern of activityPatterns) {
-            const match = message.match(pattern);
-            if (match) {
-              if (pattern.source.includes('fertilized')) {
-                cropName = match[1];
-                activityTitle = `Applied ${match[2]}`;
-              } else {
-                activityTitle = match[1];
-                cropName = match[2];
-              }
-              break;
-            }
-          }
-
-          if (activityTitle && cropName) {
-            actionResult = await executeAction(`ADD_ACTIVITY(${cropName}, ${activityTitle})`, userId, authToken, userLocation);
-          } else {
-            actionResult = await executeAction('ADD_ACTIVITY()', userId, authToken, userLocation);
-          }
-        } else {
-          const cropMatch = message.match(/activities?\s+for\s+(\w+)/i);
-          const cropName = cropMatch ? cropMatch[1] : null;
-
-          if (cropName) {
-            actionResult = await executeAction(`LIST_ACTIVITIES(${cropName})`, userId, authToken, userLocation);
-          } else {
-            actionResult = await executeAction('LIST_ACTIVITIES()', userId, authToken, userLocation);
-          }
-        }
-
-        if (actionResult) {
-          finalMessage += '\n\n' + actionResult.message;
-        }
-      } else if (lowerMessage.includes('price') || lowerMessage.includes('market')) {
-        // Handle market price requests
-        const pricePatterns = [
-          /(?:price|market)\s+(?:of\s+|for\s+)?(\w+)/i,
-          /(\w+)\s+(?:price|market)/i,
-          /check\s+(\w+)\s+prices?/i
-        ];
-
-        let cropName = null;
-        for (const pattern of pricePatterns) {
-          const match = message.match(pattern);
-          if (match && match[1] && !['current', 'latest', 'today'].includes(match[1].toLowerCase())) {
-            cropName = match[1];
-            break;
-          }
-        }
-
-        if (cropName) {
-          actionResult = await executeAction(`GET_MARKET_PRICES(${cropName})`, userId, authToken, userLocation);
-        } else {
-          actionResult = await executeAction('GET_MARKET_PRICES()', userId, authToken, userLocation);
-        }
-
-        if (actionResult) {
-          finalMessage += '\n\n' + actionResult.message;
         }
       }
     }
 
     if (!finalMessage || finalMessage.trim() === '') {
-      finalMessage = "I am your farming assistant! I'm currently having a bit of trouble connecting to my AI brain, but I can still help you with standard commands like: 'weather in [city]', 'check [crop] prices', or 'add a crop'.";
+      finalMessage = "🌱 I'm your farming assistant! Try saying:\n• 'show my crops'\n• 'add tomato'\n• 'weather in Mumbai'\n• 'check rice price'\n• 'help' for all commands";
     }
 
     res.json({

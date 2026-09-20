@@ -32,8 +32,8 @@ const MobileHeader = ({ onMenuToggle, isMenuOpen }) => {
           <FaSeedling />
         </div>
         <span className="font-bold text-lg">
-          <span className="text-green-600">Agri</span>
-          <span className="text-yellow-500">Tech</span>
+          <span className="text-green-600">Krish Care</span>
+          <span className="text-yellow-500"> 360</span>
         </span>
       </div>
 

@@ -12,7 +12,7 @@ import { getPageNameFromPath, getPageTitleKey } from '../utils/translationHelper
  * @param {string} path - The current path (from useLocation().pathname in parent component)
  * @param {string} appName - The name of the app to include in the title
  */
-const useDocumentTitle = (path, appName = 'AgriTech') => {
+const useDocumentTitle = (path, appName = 'Krish Care 360') => {
   const { t } = useTranslation();
 
   useEffect(() => {

@@ -13,7 +13,7 @@ export const useTheme = () => {
 export const ThemeProvider = ({ children }) => {
   const [theme, setTheme] = useState(() => {
     // Check localStorage first, then default to light
-    const savedTheme = localStorage.getItem('agritech-theme');
+    const savedTheme = localStorage.getItem('Krish Care 360-theme');
     if (savedTheme) {
       return savedTheme;
     }
@@ -24,7 +24,7 @@ export const ThemeProvider = ({ children }) => {
 
   useEffect(() => {
     // Save theme to localStorage
-    localStorage.setItem('agritech-theme', theme);
+    localStorage.setItem('Krish Care 360-theme', theme);
 
     // Apply theme to document
     document.documentElement.setAttribute('data-theme', theme);

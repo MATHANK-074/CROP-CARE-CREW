@@ -240,6 +240,28 @@ router.patch('/:id', async (req, res) => {
   }
 });
 
+// ----- New Recommendation Endpoint -----
+const { recommendCrops } = require('../services/cropRecommendationService');
+
+// POST /api/crops/recommend
+// Expects user input parameters in the request body and returns up to 3 crop recommendations.
+router.post('/recommend', async (req, res) => {
+  try {
+    const userInput = req.body; // May include soilType, pH, userMinTemp, userMaxTemp, humidity, waterSource, district
+    const result = recommendCrops(userInput);
+    if (result.error) {
+      return res.status(500).json({ message: result.error });
+    }
+    if (result.message) {
+      return res.status(200).json({ message: result.message, recommendations: [] });
+    }
+    res.json(result);
+  } catch (err) {
+    console.error('Recommendation error:', err);
+    res.status(500).json({ message: 'Failed to generate recommendations' });
+  }
+});
+
 // Delete crop
 router.delete('/:id', async (req, res) => {
   try {

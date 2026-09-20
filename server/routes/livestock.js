@@ -152,11 +152,15 @@ router.post('/', auth, async (req, res) => {
   session.startTransaction();
   
   try {
+<<<<<<< HEAD
     const { 
       tagId, species, trackingType, flockSize, category, breed, birthDate, ageString, buyingPrice, 
       gender, status, weight, birthWeight, currentWeight, source, motherTagId, fatherTagId,
       expectedDeliveryDate, notes 
     } = req.body;
+=======
+    const { tagId, species, trackingType, flockSize, category, breed, birthDate, ageString, buyingPrice, gender, status, weight, expectedDeliveryDate, notes } = req.body;
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
     
     // Auto-calculate life stage
     const lifeStage = calculateLifeStage(birthDate, gender);
@@ -171,8 +175,12 @@ router.post('/', auth, async (req, res) => {
 
     const newAnimal = new Livestock({
       user: req.user.id,
+<<<<<<< HEAD
       tagId, species, trackingType, flockSize, category, breed, birthDate, ageString, buyingPrice, 
       gender, status, weight, birthWeight, currentWeight, source, motherTagId, fatherTagId, lifeStage, notes
+=======
+      tagId, species, trackingType, flockSize, category, breed, birthDate, ageString, buyingPrice, gender, status, weight, notes
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
     });
 
     const savedAnimal = await newAnimal.save({ session });

@@ -14,7 +14,7 @@ import TodayTasksWidget from '../TodayTasksWidget';
 import { toast } from 'react-toastify';
 
 // Get API key from environment variables
-const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + import.meta.env.VITE_GEMINI_API_KEY;
+const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=" + import.meta.env.VITE_GEMINI_API_KEY;
 
 // Format date helper
 const formatDate = (date) => {
@@ -109,6 +109,7 @@ const LightThemeHome = () => {
   const [daily, setDaily] = useState([]);
   const [weatherLoading, setWeatherLoading] = useState(true);
   const [weatherError, setWeatherError] = useState(null);
+  const [locationName, setLocationName] = useState('');
 
   // Quick Event Form state
   const [showQuickEventForm, setShowQuickEventForm] = useState(false);
@@ -213,53 +214,94 @@ const LightThemeHome = () => {
 
   // Fetch weather on mount
   useEffect(() => {
+    const fetchWeatherData = (latitude, longitude, setLocName = true) => {
+      fetch(
+        `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,weather_code&hourly=temperature_2m,weather_code,precipitation&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto`
+      )
+        .then((res) => {
+          if (!res.ok) throw new Error("API failed");
+          return res.json();
+        })
+        .then((data) => {
+          setWeather({
+            temp: data.current.temperature_2m,
+            desc: getWeatherDesc(data.current.weather_code),
+            humidity: data.current.relative_humidity_2m,
+            icon: getWeatherIcon(data.current.weather_code),
+          });
+          
+          // Map hourly
+          const h = [];
+          for (let i = 0; i < 24; i++) {
+            h.push({
+              time: data.hourly.time[i],
+              values: {
+                temperature: data.hourly.temperature_2m[i],
+                weatherCode: data.hourly.weather_code[i]
+              }
+            });
+          }
+          setHourly(h);
+          
+          // Map daily
+          const d = [];
+          for (let i = 0; i < 7; i++) {
+            d.push({
+              time: data.daily.time[i],
+              values: {
+                temperatureMax: data.daily.temperature_2m_max[i],
+                temperatureMin: data.daily.temperature_2m_min[i],
+                weatherCodeMax: data.daily.weather_code[i]
+              }
+            });
+          }
+          setDaily(d);
+          setWeatherLoading(false);
+        })
+        .catch(() => {
+          setWeatherError("Failed to fetch accurate weather data");
+          setWeatherLoading(false);
+        });
+    };
+
+    // We ignore local storage saved locations to ensure we get the user's live GPS coordinates (e.g. Karur vs Coimbatore)
     if (!navigator.geolocation) {
-      setWeatherError("Geolocation not supported");
+      setWeatherError("Geolocation not supported by your browser");
       setWeatherLoading(false);
       return;
     }
+    
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const { latitude, longitude } = pos.coords;
-        const apiKey = import.meta.env.VITE_WEATHER_API_KEY;
-        if (!apiKey || apiKey.includes('your_')) {
-          return useFallbackWeather();
-        }
-        fetch(
-          `https://api.tomorrow.io/v4/weather/forecast?location=${latitude},${longitude}&apikey=${apiKey}&timesteps=1h,1d&units=metric`
-        )
-          .then((res) => {
-             if (!res.ok) throw new Error("API failed");
-             return res.json();
+        
+        // Fetch location name dynamically based on precise GPS coordinates
+        fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}`)
+          .then(res => res.json())
+          .then(data => {
+            const loc = data.city || data.locality || data.principalSubdivision || 'Your location';
+            setLocationName(loc);
           })
-          .then((data) => {
-            const current = data.timelines.hourly[0];
-            setWeather({
-              temp: current.values.temperature,
-              desc: getWeatherDesc(current.values.weatherCode),
-              icon: getWeatherIcon(current.values.weatherCode),
-              time: current.time,
-              humidity: current.values.humidity || null,
-            });
-            setHourly(data.timelines.hourly.slice(0, 6));
-            setDaily(data.timelines.daily.slice(0, 7));
-            setWeatherLoading(false);
-          })
-          .catch(() => {
-            useFallbackWeather();
-          });
-      },
-      () => {
-        useFallbackWeather();
-      }
-    );
+          .catch(() => setLocationName('Your location'));
 
-    function useFallbackWeather() {
+        fetchWeatherData(latitude, longitude, false);
+      },
+      (err) => {
+        console.warn('Geolocation failed', err);
+        useFallbackWeather();
+      },
+      { timeout: 10000 }
+    );
+  }, []);
+
+  function useFallbackWeather() {
+      // Set location specifically to Erode as requested by the user
+      setLocationName("Erode");
       // Mock data for seamless demonstration during review
       setWeather({
         temp: 28.5,
         desc: "Partly Cloudy",
-        icon: "cloud-sun",
+        icon: "02d",
         time: new Date().toISOString(),
         humidity: 65,
         fallback: true
@@ -273,65 +315,73 @@ const LightThemeHome = () => {
       ]);
       setWeatherLoading(false);
     }
-  }, []);
-
-
-  // Weather code to description (simplified)
+    
+  // Weather code to description (Open-Meteo WMO Codes)
   const getWeatherDesc = (code) => {
     const map = {
-      1000: "Clear",
-      1100: "Mostly Clear",
-      1101: "Partly Cloudy",
-      1102: "Mostly Cloudy",
-      1001: "Cloudy",
-      2000: "Fog",
-      2100: "Light Fog",
-      4000: "Drizzle",
-      4001: "Rain",
-      4200: "Light Rain",
-      4201: "Heavy Rain",
-      5000: "Snow",
-      5001: "Flurries",
-      5100: "Light Snow",
-      5101: "Heavy Snow",
-      6000: "Freezing Drizzle",
-      6001: "Freezing Rain",
-      6200: "Light Freezing Rain",
-      6201: "Heavy Freezing Rain",
-      7000: "Ice Pellets",
-      7101: "Heavy Ice Pellets",
-      7102: "Light Ice Pellets",
-      8000: "Thunderstorm",
+      0: "Clear sky",
+      1: "Mainly clear",
+      2: "Partly cloudy",
+      3: "Overcast",
+      45: "Fog",
+      48: "Depositing rime fog",
+      51: "Light drizzle",
+      53: "Moderate drizzle",
+      55: "Dense drizzle",
+      56: "Light freezing drizzle",
+      57: "Dense freezing drizzle",
+      61: "Slight rain",
+      63: "Moderate rain",
+      65: "Heavy rain",
+      66: "Light freezing rain",
+      67: "Heavy freezing rain",
+      71: "Slight snow fall",
+      73: "Moderate snow fall",
+      75: "Heavy snow fall",
+      77: "Snow grains",
+      80: "Slight rain showers",
+      81: "Moderate rain showers",
+      82: "Violent rain showers",
+      85: "Slight snow showers",
+      86: "Heavy snow showers",
+      95: "Thunderstorm",
+      96: "Thunderstorm with slight hail",
+      99: "Thunderstorm with heavy hail"
     };
     return map[code] || "Unknown";
   };
 
-  // Weather code to icon
+  // Weather code to icon (Open-Meteo to OpenWeatherMap)
   const getWeatherIcon = (code) => {
     const map = {
-      1000: "01d",
-      1100: "02d",
-      1101: "03d",
-      1102: "04d",
-      1001: "04d",
-      2000: "50d",
-      2100: "50d",
-      4000: "09d",
-      4001: "10d",
-      4200: "09d",
-      4201: "10d",
-      5000: "13d",
-      5001: "13d",
-      5100: "13d",
-      5101: "13d",
-      6000: "13d",
-      6001: "13d",
-      6200: "13d",
-      6201: "13d",
-      7000: "13d",
-      7101: "13d",
-      7102: "13d",
-      8000: "11d",
+      0: "01d",
+      1: "02d",
+      2: "03d",
+      3: "04d",
+      45: "50d",
+      48: "50d",
+      51: "09d",
+      53: "09d",
+      55: "09d",
+      56: "09d",
+      57: "09d",
+      61: "10d",
+      63: "10d",
+      65: "10d",
+      66: "13d",
+      67: "13d",
+      71: "13d",
+      73: "13d",
+      75: "13d",
+      77: "13d",
+      80: "09d",
+      81: "09d",
+      82: "09d",
+      85: "13d",
+      86: "13d",
+      95: "11d",
+      96: "11d",
+      99: "11d"
     };
     return map[code] || "01d";
   };
@@ -768,23 +818,28 @@ const LightThemeHome = () => {
   };
 
   return (
-    <div className="bg-gray-50 min-h-screen">
-      <div className="max-w-6xl mx-auto px-4 py-6">
-        <h1 className="text-2xl font-bold text-gray-800 mb-6">{t('welcome_to_agritech') || 'Welcome to AgriTech'}</h1>
+    <div className="bg-slate-50 min-h-screen font-sans">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="mb-10">
+          <h1 className="text-3xl md:text-4xl font-extrabold text-slate-800 tracking-tight mb-2">
+            {t('welcome_title') || 'Welcome to Krish Care 360'}
+          </h1>
+          <p className="text-slate-500 font-medium text-lg">{t('welcome_subtitle') || 'Your intelligent farming assistant for better yields.'}</p>
+        </div>
 
         {/* Hero Section with Weather and Tasks side by side */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
           {/* Weather widget */}
-          <div className="bg-white rounded-xl shadow-sm overflow-hidden hover:shadow-md transition" >
+          <div className="bg-white rounded-2xl shadow-[var(--shadow-card)] border border-slate-200/60 overflow-hidden hover:shadow-[var(--shadow-hover)] transition-all duration-300" >
             <div className="p-6">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center">
-                    <FontAwesomeIcon icon={faCloudSun} className="text-blue-600" />
+                  <div className="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center border border-slate-200/50">
+                    <FontAwesomeIcon icon={faCloudSun} className="text-slate-600 text-xl" />
                   </div>
                   <div>
-                    <h2 className="text-lg font-medium text-gray-800">{t('weather') || 'Weather'}</h2>
-                    <p className="text-gray-500 text-sm">{t('local_forecast') || 'Local Forecast'}</p>
+                    <h2 className="text-lg font-bold text-slate-800">{t('weather') || 'Weather'}</h2>
+                    <p className="text-slate-500 text-sm">{locationName || t('local_forecast') || 'Local Forecast'}</p>
                   </div>
                 </div>
               </div>

@@ -57,19 +57,25 @@ async function seedData() {
           date: yesterday
         };
 
+        const startToday = new Date(today); startToday.setHours(0,0,0,0);
+        const endToday = new Date(today); endToday.setHours(23,59,59,999);
+        const startYesterday = new Date(yesterday); startYesterday.setHours(0,0,0,0);
+        const endYesterday = new Date(yesterday); endYesterday.setHours(23,59,59,999);
+
         // Upsert today
         await CropPrice.findOneAndUpdate(
-          { crop_name: recordToday.crop_name, city: recordToday.city, date: { $gte: new Date(today.setHours(0,0,0,0)), $lte: new Date(today.setHours(23,59,59,999)) } },
+          { crop_name: recordToday.crop_name, city: recordToday.city, date: { $gte: startToday, $lte: endToday } },
           recordToday,
           { upsert: true, new: true, setDefaultsOnInsert: true }
         );
 
         // Upsert yesterday
         await CropPrice.findOneAndUpdate(
-          { crop_name: recordYesterday.crop_name, city: recordYesterday.city, date: { $gte: new Date(yesterday.setHours(0,0,0,0)), $lte: new Date(yesterday.setHours(23,59,59,999)) } },
+          { crop_name: recordYesterday.crop_name, city: recordYesterday.city, date: { $gte: startYesterday, $lte: endYesterday } },
           recordYesterday,
           { upsert: true, new: true, setDefaultsOnInsert: true }
         );
+
         
         inserted += 2;
       }

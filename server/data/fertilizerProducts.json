@@ -1,0 +1,50 @@
+[
+  {
+    "id": "UREA",
+    "name": "Urea",
+    "analysis": {
+      "N": 46,
+      "P2O5": 0,
+      "K2O": 0
+    },
+    "unit": "percent",
+    "source": "Standard Fertilizer Control Order (FCO)",
+    "active": true
+  },
+  {
+    "id": "DAP",
+    "name": "Di-Ammonium Phosphate (DAP)",
+    "analysis": {
+      "N": 18,
+      "P2O5": 46,
+      "K2O": 0
+    },
+    "unit": "percent",
+    "source": "Standard Fertilizer Control Order (FCO)",
+    "active": true
+  },
+  {
+    "id": "SSP",
+    "name": "Single Super Phosphate (SSP)",
+    "analysis": {
+      "N": 0,
+      "P2O5": 16,
+      "K2O": 0
+    },
+    "unit": "percent",
+    "source": "Standard Fertilizer Control Order (FCO)",
+    "active": true
+  },
+  {
+    "id": "MOP",
+    "name": "Muriate of Potash (MOP)",
+    "analysis": {
+      "N": 0,
+      "P2O5": 0,
+      "K2O": 60
+    },
+    "unit": "percent",
+    "source": "Standard Fertilizer Control Order (FCO)",
+    "active": true
+  }
+]

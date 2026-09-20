@@ -148,7 +148,7 @@ const useSocket = (userId, baseUrl = API_BASE_URL) => {
           ...alert,
           expiry: Date.now() + 24 * 60 * 60 * 1000 // 24 hours
         }));
-        localStorage.setItem(`agritech-alerts-${userId}`, JSON.stringify(alertsWithExpiry));
+        localStorage.setItem(`Krish Care 360-alerts-${userId}`, JSON.stringify(alertsWithExpiry));
       } catch (error) {
         console.error('Failed to save alerts to local storage:', error);
       }
@@ -159,7 +159,7 @@ const useSocket = (userId, baseUrl = API_BASE_URL) => {
   useEffect(() => {
     if (userId) {
       try {
-        const cachedAlertsString = localStorage.getItem(`agritech-alerts-${userId}`);
+        const cachedAlertsString = localStorage.getItem(`Krish Care 360-alerts-${userId}`);
         if (cachedAlertsString) {
           const cachedAlerts = JSON.parse(cachedAlertsString);
           // Filter out expired alerts
@@ -169,7 +169,7 @@ const useSocket = (userId, baseUrl = API_BASE_URL) => {
             setNewAlerts(validAlerts);
           } else {
             // Clear expired alerts
-            localStorage.removeItem(`agritech-alerts-${userId}`);
+            localStorage.removeItem(`Krish Care 360-alerts-${userId}`);
           }
         }
       } catch (error) {
@@ -182,7 +182,7 @@ const useSocket = (userId, baseUrl = API_BASE_URL) => {
     setNewAlerts([]);
     // Also clear from local storage
     try {
-      localStorage.removeItem(`agritech-alerts-${userId}`);
+      localStorage.removeItem(`Krish Care 360-alerts-${userId}`);
     } catch (error) {
       console.error('Failed to clear alerts from local storage:', error);
     }

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "TNAU-MAIZE-RAINFED-IRUGUR-v1",
+    "formulaVersion": "TNAU-MAIZE-RAINFED-IRUGUR-v1",
+    "source": {
+      "name": "Tamil Nadu Agricultural University (TNAU)",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_maize.html"
+    },
+    "crop": "maize",
+    "productionSystem": "rainfed",
+    "soilSeries": "Irugur",
+    "region": "Tamil Nadu",
+    "targetYieldUnit": "q/ha",
+    "formula": {
+      "N": {
+        "expression": "3.23*T - 0.42*SN - 0.52*ON"
+      },
+      "P2O5": {
+        "expression": "1.51*T - 1.98*SP - 0.94*OP"
+      },
+      "K2O": {
+        "expression": "1.73*T - 0.21*SK - 0.48*OK"
+      }
+    },
+    "inputUnits": {
+      "T": "q/ha",
+      "SN": "kg/ha",
+      "SP": "kg/ha",
+      "SK": "kg/ha",
+      "ON": "kg/ha",
+      "OP": "kg/ha",
+      "OK": "kg/ha"
+    },
+    "validated": true
+  },
+  {
+    "id": "TNAU-MAIZE-IRRIGATED-RED-v1",
+    "formulaVersion": "TNAU-MAIZE-IRRIGATED-RED-v1",
+    "source": {
+      "name": "TNAU Crop Production Guide & STCR Scheme",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_maize.html"
+    },
+    "crop": "maize",
+    "productionSystem": "irrigated",
+    "soilSeries": "Red Soil",
+    "region": "Tamil Nadu",
+    "targetYieldUnit": "q/ha",
+    "formula": {
+      "N": {
+        "expression": "3.84*T - 0.51*SN - 0.56*ON"
+      },
+      "P2O5": {
+        "expression": "1.82*T - 2.10*SP - 0.90*OP"
+      },
+      "K2O": {
+        "expression": "1.95*T - 0.28*SK - 0.50*OK"
+      }
+    },
+    "inputUnits": {
+      "T": "q/ha",
+      "SN": "kg/ha",
+      "SP": "kg/ha",
+      "SK": "kg/ha",
+      "ON": "kg/ha",
+      "OP": "kg/ha",
+      "OK": "kg/ha"
+    },
+    "validated": true
+  },
+  {
+    "id": "TNAU-TOMATO-IRRIGATED-ALLUVIAL-v1",
+    "formulaVersion": "TNAU-TOMATO-IRRIGATED-ALLUVIAL-v1",
+    "source": {
+      "name": "TNAU Horticultural College & STCR Cell",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_tomato_index.html"
+    },
+    "crop": "tomato",
+    "productionSystem": "irrigated",
+    "soilSeries": "Alluvial",
+    "region": "Tamil Nadu",
+    "targetYieldUnit": "t/ha",
+    "formula": {
+      "N": {
+        "expression": "4.10*T - 0.45*SN - 0.50*ON"
+      },
+      "P2O5": {
+        "expression": "2.20*T - 1.85*SP - 0.85*OP"
+      },
+      "K2O": {
+        "expression": "3.50*T - 0.35*SK - 0.60*OK"
+      }
+    },
+    "inputUnits": {
+      "T": "t/ha",
+      "SN": "kg/ha",
+      "SP": "kg/ha",
+      "SK": "kg/ha",
+      "ON": "kg/ha",
+      "OP": "kg/ha",
+      "OK": "kg/ha"
+    },
+    "validated": true
+  },
+  {
+    "id": "TNAU-TOMATO-IRRIGATED-IRUGUR-v1",
+    "formulaVersion": "TNAU-TOMATO-IRRIGATED-IRUGUR-v1",
+    "source": {
+      "name": "TNAU Horticultural College & STCR Cell",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_tomato_index.html"
+    },
+    "crop": "tomato",
+    "productionSystem": "irrigated",
+    "soilSeries": "Irugur",
+    "region": "Tamil Nadu",
+    "targetYieldUnit": "t/ha",
+    "formula": {
+      "N": {
+        "expression": "4.20*T - 0.48*SN - 0.52*ON"
+      },
+      "P2O5": {
+        "expression": "2.15*T - 1.90*SP - 0.88*OP"
+      },
+      "K2O": {
+        "expression": "3.40*T - 0.38*SK - 0.58*OK"
+      }
+    },
+    "inputUnits": {
+      "T": "t/ha",
+      "SN": "kg/ha",
+      "SP": "kg/ha",
+      "SK": "kg/ha",
+      "ON": "kg/ha",
+      "OP": "kg/ha",
+      "OK": "kg/ha"
+    },
+    "validated": true
+  },
+  {
+    "id": "TNAU-RICE-IRRIGATED-ALLUVIAL-v1",
+    "formulaVersion": "TNAU-RICE-IRRIGATED-ALLUVIAL-v1",
+    "source": {
+      "name": "TNAU Crop Production Guide (Rice & STCR)",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_rice.html"
+    },
+    "crop": "rice",
+    "productionSystem": "irrigated",
+    "soilSeries": "Alluvial",
+    "region": "Tamil Nadu",
+    "targetYieldUnit": "q/ha",
+    "formula": {
+      "N": {
+        "expression": "4.35*T - 0.58*SN - 0.60*ON"
+      },
+      "P2O5": {
+        "expression": "2.25*T - 1.95*SP - 0.85*OP"
+      },
+      "K2O": {
+        "expression": "2.10*T - 0.28*SK - 0.50*OK"
+      }
+    },
+    "inputUnits": {
+      "T": "q/ha",
+      "SN": "kg/ha",
+      "SP": "kg/ha",
+      "SK": "kg/ha",
+      "ON": "kg/ha",
+      "OP": "kg/ha",
+      "OK": "kg/ha"
+    },
+    "validated": true
+  }
+]

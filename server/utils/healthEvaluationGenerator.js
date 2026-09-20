@@ -1,18 +1,12 @@
-const { GoogleGenerativeAI } = require('@google/generative-ai');
-
-let genAI;
-if (process.env.GEMINI_API_KEY) {
-  genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-}
+const axios = require('axios');
+const LOCAL_AI_URL = process.env.LOCAL_AI_URL || 'http://localhost:8000/generate';
 
 const generateHealthEvaluation = async (cowData, medicalRecords) => {
-  if (!genAI) {
-    console.warn("GEMINI_API_KEY is not set. Using fallback logic.");
-    return fallbackEvaluation(cowData, medicalRecords);
-  }
-
   try {
+<<<<<<< HEAD
     const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash" });
+=======
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 
     const prompt = `
     You are an expert veterinarian and farm manager AI assistant.
@@ -43,8 +37,16 @@ const generateHealthEvaluation = async (cowData, medicalRecords) => {
     Return ONLY the raw JSON string, without markdown formatting like \`\`\`json.
     `;
 
-    const result = await model.generateContent(prompt);
-    const responseText = result.response.text().replace(/```json/g, '').replace(/```/g, '').trim();
+    const aiResponse = await axios.post(LOCAL_AI_URL, {
+      prompt: prompt,
+      max_tokens: 200,
+      temperature: 0.2
+    });
+    
+    // Extract text from the candidate response format we built in FastAPI
+    const text = aiResponse.data.candidates[0].content.parts[0].text;
+    
+    const responseText = text.replace(/```json/g, '').replace(/```/g, '').trim();
     
     return JSON.parse(responseText);
   } catch (error) {

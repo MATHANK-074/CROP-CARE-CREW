@@ -8,8 +8,10 @@ const { createServer } = require('http');
 const { Server } = require('socket.io');
 const schedule = require('node-schedule');
 
+const path = require('path');
+
 // Load environment variables from .env in server folder
-dotenv.config();
+dotenv.config({ path: path.join(__dirname, '.env') });
 
 const app = express();
 const server = createServer(app);
@@ -45,7 +47,6 @@ app.use(express.urlencoded({ extended: true }));
 
 
 // Serve static files from uploads directory
-const path = require('path');
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Make io available to routes
@@ -90,6 +91,12 @@ app.use('/api/reproductive', require('./routes/reproductive'));
 app.use('/api/intelligence', require('./routes/intelligence'));
 // Hardware Telemetry
 app.use('/api/hardware', require('./routes/hardware'));
+app.use('/api/sensor', require('./routes/sensor'));
+// Soil & Nutrient Advisory module
+app.use('/api/soil', require('./routes/soil'));
+// Fertilizer Advisory module
+app.use('/api/fertilizer', require('./routes/fertilizer'));
+
 // Simple task generation endpoint
 app.post('/api/tasks/generate', async (req, res) => {
   try {

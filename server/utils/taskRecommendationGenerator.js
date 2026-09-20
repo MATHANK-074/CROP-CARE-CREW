@@ -14,13 +14,9 @@
  */
 
 const Task = require('../models/Task');
-const { GoogleGenerativeAI } = require('@google/generative-ai');
+const axios = require('axios');
+const LOCAL_AI_URL = process.env.LOCAL_AI_URL || 'http://localhost:8000/generate';
 
-// Initialize the Google Generative AI client when the API key is available
-let genAI = null;
-if (process.env.GEMINI_API_KEY) {
-  genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
-}
 
 // Cache for storing recommendations to reduce API calls
 // Structure: { cropId: { recommendations: [...], timestamp: Date } }
@@ -483,7 +479,7 @@ async function generateAllUserTaskRecommendations(userId, options = {}) {
         ...options,
         maxTasksPerDay: options.maxTasksPerDay || 5, // Limit to 5 tasks per day
         // Use AI generation only for the first crop to avoid rate limits
-        useAIGeneration: process.env.GEMINI_API_KEY && results.length === 0,
+        useAIGeneration: true, // Always attempt AI generation via local edge AI
         // Enhanced weather context
         weatherData: options.weatherData || { temp: 25, daily: [] },
         // Disease risk assessment (can be expanded with ML models)
@@ -497,7 +493,7 @@ async function generateAllUserTaskRecommendations(userId, options = {}) {
       // Generate tasks using the enhanced system
       let tasks = [];
 
-      if (cropSpecificOptions.useAIGeneration && process.env.GEMINI_API_KEY) {
+      if (cropSpecificOptions.useAIGeneration) {
         try {
           // Try AI generation only for the first crop to manage rate limits
           const User = require('../models/User');
@@ -602,16 +598,11 @@ function getCurrentSeason(month) {
 
 /**
  * Generate task recommendations using Gemini AI
- * @param {Object} crop - The crop object
- * @param {Object} user - The user object
- * @returns {Promise<Array>} - Array of task recommendations
  */
 async function generateAIRecommendations(crop, user) {
+  // Edge AI is expected to be available locally
+  console.log(`Generating AI recommendations for crop ${crop.name} using Local Edge AI...`);
   try {
-    if (!genAI) {
-      throw new Error('Gemini API key not configured');
-    }
-
     // Get existing tasks for this crop to avoid duplicates
     const existingTasks = await Task.find({
       crop: crop._id,
@@ -784,14 +775,20 @@ async function generateAIRecommendations(crop, user) {
       Return ONLY the JSON array, no additional text or explanations.
     `;
 
-    // Generate content
-    const result = await model.generateContent(prompt);
-    const response = await result.response;
-    const text = response.text();
+    // Call Local Edge AI endpoint
+    const aiResponse = await axios.post(LOCAL_AI_URL, {
+      prompt: prompt,
+      max_tokens: 500,
+      temperature: 0.7
+    });
+    
+    // Extract text from the candidate response format we built in FastAPI
+    const text = aiResponse.data.candidates[0].content.parts[0].text;
 
     // Extract the JSON object from the response
-    const jsonMatch = text.match(/\[.*\]/s);
+    const jsonMatch = text.match(/\[[\s\S]*\]/);
     if (!jsonMatch) {
+      console.error("Failed to parse AI response. Raw text:", text);
       throw new Error('Failed to parse AI response');
     }
 

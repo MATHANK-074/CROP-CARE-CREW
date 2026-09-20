@@ -1,61 +1,71 @@
-// Weather utility functions
+// Weather utility functions (Open-Meteo WMO Codes)
 export const getWeatherDesc = (code) => {
   const map = {
-    1000: "Clear",
-    1100: "Mostly Clear",
-    1101: "Partly Cloudy",
-    1102: "Mostly Cloudy",
-    1001: "Cloudy",
-    2000: "Fog",
-    2100: "Light Fog",
-    4000: "Drizzle",
-    4001: "Rain",
-    4200: "Light Rain",
-    4201: "Heavy Rain",
-    5000: "Snow",
-    5001: "Flurries",
-    5100: "Light Snow",
-    5101: "Heavy Snow",
-    6000: "Freezing Drizzle",
-    6001: "Freezing Rain",
-    6200: "Light Freezing Rain",
-    6201: "Heavy Freezing Rain",
-    7000: "Ice Pellets",
-    7101: "Heavy Ice Pellets",
-    7102: "Light Ice Pellets",
-    8000: "Thunderstorm",
-  }
-  return map[code] || "Unknown"
+    0: "Clear sky",
+    1: "Mainly clear",
+    2: "Partly cloudy",
+    3: "Overcast",
+    45: "Fog",
+    48: "Depositing rime fog",
+    51: "Light drizzle",
+    53: "Moderate drizzle",
+    55: "Dense drizzle",
+    56: "Light freezing drizzle",
+    57: "Dense freezing drizzle",
+    61: "Slight rain",
+    63: "Moderate rain",
+    65: "Heavy rain",
+    66: "Light freezing rain",
+    67: "Heavy freezing rain",
+    71: "Slight snow fall",
+    73: "Moderate snow fall",
+    75: "Heavy snow fall",
+    77: "Snow grains",
+    80: "Slight rain showers",
+    81: "Moderate rain showers",
+    82: "Violent rain showers",
+    85: "Slight snow showers",
+    86: "Heavy snow showers",
+    95: "Thunderstorm",
+    96: "Thunderstorm with slight hail",
+    99: "Thunderstorm with heavy hail"
+  };
+  return map[code] || "Unknown";
 }
 
 // Weather code to icon (use openweathermap icons as fallback)
 export const getWeatherIcon = (code) => {
   const map = {
-    1000: "01d",
-    1100: "02d",
-    1101: "03d",
-    1102: "04d",
-    1001: "04d",
-    2000: "50d",
-    2100: "50d",
-    4000: "09d",
-    4001: "10d",
-    4200: "09d",
-    4201: "10d",
-    5000: "13d",
-    5001: "13d",
-    5100: "13d",
-    5101: "13d",
-    6000: "13d",
-    6001: "13d",
-    6200: "13d",
-    6201: "13d",
-    7000: "13d",
-    7101: "13d",
-    7102: "13d",
-    8000: "11d",
-  }
-  return map[code] || "01d"
+    0: "01d",
+    1: "02d",
+    2: "03d",
+    3: "04d",
+    45: "50d",
+    48: "50d",
+    51: "09d",
+    53: "09d",
+    55: "09d",
+    56: "09d",
+    57: "09d",
+    61: "10d",
+    63: "10d",
+    65: "10d",
+    66: "13d",
+    67: "13d",
+    71: "13d",
+    73: "13d",
+    75: "13d",
+    77: "13d",
+    80: "09d",
+    81: "09d",
+    82: "09d",
+    85: "13d",
+    86: "13d",
+    95: "11d",
+    96: "11d",
+    99: "11d"
+  };
+  return map[code] || "01d";
 }
 
 // Format hour
@@ -70,11 +80,11 @@ export const formatDay = (iso) => {
   return date.toLocaleDateString(undefined, { weekday: 'short' })
 }
 
-// Fetch weather data based on location
-export const fetchWeatherData = async (latitude, longitude, apiKey) => {
+// Fetch weather data based on location (Open-Meteo)
+export const fetchWeatherData = async (latitude, longitude) => {
   try {
     const response = await fetch(
-      `https://api.tomorrow.io/v4/weather/forecast?location=${latitude},${longitude}&apikey=${apiKey}&timesteps=1h,1d&units=metric`
+      `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,weather_code&hourly=temperature_2m,weather_code,precipitation&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto`
     );
 
     if (!response.ok) {
@@ -83,18 +93,39 @@ export const fetchWeatherData = async (latitude, longitude, apiKey) => {
 
     const data = await response.json();
 
-    // Process data
-    const current = data.timelines.hourly[0];
+    // Process data to match previous format
     const weather = {
-      temp: current.values.temperature,
-      desc: getWeatherDesc(current.values.weatherCode),
-      icon: getWeatherIcon(current.values.weatherCode),
-      time: current.time,
-      humidity: current.values.humidity || null,
+      temp: data.current.temperature_2m,
+      desc: getWeatherDesc(data.current.weather_code),
+      icon: getWeatherIcon(data.current.weather_code),
+      time: data.current.time,
+      humidity: data.current.relative_humidity_2m || null,
     };
 
-    const hourly = data.timelines.hourly.slice(0, 6);
-    const daily = data.timelines.daily.slice(0, 7);
+    // Construct hourly array
+    const hourly = [];
+    for (let i = 0; i < 6; i++) {
+      hourly.push({
+        time: data.hourly.time[i],
+        values: {
+          temperature: data.hourly.temperature_2m[i],
+          weatherCode: data.hourly.weather_code[i]
+        }
+      });
+    }
+
+    // Construct daily array
+    const daily = [];
+    for (let i = 0; i < 7; i++) {
+      daily.push({
+        time: data.daily.time[i],
+        values: {
+          temperatureMax: data.daily.temperature_2m_max[i],
+          temperatureMin: data.daily.temperature_2m_min[i],
+          weatherCodeMax: data.daily.weather_code[i]
+        }
+      });
+    }
 
     return { weather, hourly, daily };
   } catch (error) {

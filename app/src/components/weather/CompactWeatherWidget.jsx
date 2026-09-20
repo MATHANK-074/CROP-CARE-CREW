@@ -2,130 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { FaCloudSun, FaWind, FaTint } from 'react-icons/fa';
 
-// Format hour helper
-const formatHour = (timestamp) => {
-  if (!timestamp) return '';
-  return new Date(timestamp).toLocaleTimeString('en-US', {
-    hour: 'numeric',
-    hour12: true
-  });
-};
-
-// Get weather icon helper
-const getWeatherIcon = (code) => {
-  const iconMap = {
-    0: '01d', // Clear sky
-    1: '02d', // Partly cloudy
-    2: '03d', // Cloudy
-    3: '04d', // Overcast
-    45: '50d', // Fog
-    48: '50d', // Depositing rime fog
-    51: '09d', // Light drizzle
-    53: '09d', // Moderate drizzle
-    55: '09d', // Dense drizzle
-    56: '09d', // Light freezing drizzle
-    57: '09d', // Dense freezing drizzle
-    61: '10d', // Slight rain
-    63: '10d', // Moderate rain
-    65: '10d', // Heavy rain
-    66: '13d', // Light freezing rain
-    67: '13d', // Heavy freezing rain
-    71: '13d', // Slight snow fall
-    73: '13d', // Moderate snow fall
-    75: '13d', // Heavy snow fall
-    77: '13d', // Snow grains
-    80: '09d', // Slight rain showers
-    81: '09d', // Moderate rain showers
-    82: '09d', // Violent rain showers
-    85: '13d', // Slight snow showers
-    86: '13d', // Heavy snow showers
-    95: '11d', // Thunderstorm
-    96: '11d', // Thunderstorm with slight hail
-    95: '11d', // Thunderstorm with heavy hail
-    99: '11d', // Thunderstorm with heavy hail
-  };
-  return iconMap[code] || '01d';
-};
-
-// Get weather description helper
-const getWeatherDesc = (code) => {
-  const descMap = {
-    0: 'Clear sky',
-    1: 'Partly cloudy',
-    2: 'Cloudy',
-    3: 'Overcast',
-    45: 'Fog',
-    48: 'Depositing rime fog',
-    51: 'Light drizzle',
-    53: 'Moderate drizzle',
-    55: 'Dense drizzle',
-    56: 'Light freezing drizzle',
-    57: 'Dense freezing drizzle',
-    61: 'Slight rain',
-    63: 'Moderate rain',
-    65: 'Heavy rain',
-    66: 'Light freezing rain',
-    67: 'Heavy freezing rain',
-    71: 'Slight snow fall',
-    73: 'Moderate snow fall',
-    75: 'Heavy snow fall',
-    77: 'Snow grains',
-    80: 'Slight rain showers',
-    81: 'Moderate rain showers',
-    82: 'Violent rain showers',
-    85: 'Slight snow showers',
-    86: 'Heavy snow showers',
-    95: 'Thunderstorm',
-    96: 'Thunderstorm with slight hail',
-    99: 'Thunderstorm with heavy hail',
-  };
-  return descMap[code] || 'Unknown';
-};
-
-// Fetch weather data from API
-const fetchWeatherData = async (latitude, longitude, apiKey) => {
-  try {
-    const res = await fetch(
-      `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&hourly=temperature_2m,weathercode,precipitation&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto&current_weather=true`
-    );
-
-    if (!res.ok) {
-      throw new Error('Weather API error');
-    }
-
-    const data = await res.json();
-
-    // Process hourly data (next 6 hours for compact view)
-    const hourly = data.hourly.time.slice(0, 6).map((time, index) => ({
-      time,
-      values: {
-        temperature: data.hourly.temperature_2m[index],
-        weatherCode: data.hourly.weathercode[index],
-        precipitation: data.hourly.precipitation[index]
-      }
-    }));
-
-    // Process daily data (next 3 days for compact view)
-    const daily = data.daily.time.slice(0, 3).map((time, index) => ({
-      time,
-      values: {
-        temperatureMax: data.daily.temperature_2m_max[index],
-        temperatureMin: data.daily.temperature_2m_min[index],
-        weatherCodeMax: data.daily.weathercode[index],
-        precipitation: data.daily.precipitation_sum[index]
-      }
-    }));
-
-    return {
-      weather: data.current_weather,
-      hourly,
-      daily
-    };
-  } catch (error) {
-    console.error('Weather fetch error:', error);
-    throw error;
-  }
-};
+import { formatHour, formatDay, getWeatherIcon, getWeatherDesc, fetchWeatherData } from '../../utils/weatherUtils';
 
 const CompactWeatherWidget = ({
   className = "",
@@ -153,7 +30,7 @@ const CompactWeatherWidget = ({
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const { latitude, longitude } = pos.coords;
-        fetchWeatherData(latitude, longitude, import.meta.env.VITE_WEATHER_API_KEY)
+        fetchWeatherData(latitude, longitude, import.meta.env.VITE_TOMORROW_API_KEY)
           .then(({ weather, hourly, daily }) => {
             setWeather(weather);
             setHourly(hourly);
@@ -197,13 +74,13 @@ const CompactWeatherWidget = ({
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center space-x-3">
             <img
-              src={`https://openweathermap.org/img/wn/${getWeatherIcon(weather.weathercode)}.png`}
-              alt={getWeatherDesc(weather.weathercode)}
+              src={`https://openweathermap.org/img/wn/${weather.icon}.png`}
+              alt={weather.desc}
               className="w-10 h-10"
             />
             <div>
-              <div className="text-2xl font-bold">{Math.round(weather.temperature)}°C</div>
-              <div className="text-sm text-gray-600">{getWeatherDesc(weather.weathercode)}</div>
+              <div className="text-2xl font-bold">{Math.round(weather.temp)}°C</div>
+              <div className="text-sm text-gray-600">{weather.desc}</div>
             </div>
           </div>
           <div className="text-right text-sm text-gray-500">

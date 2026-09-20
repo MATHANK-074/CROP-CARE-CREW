@@ -1,5 +1,5 @@
-
-import React from 'react'
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import './App.css'
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
@@ -9,7 +9,8 @@ import CropRecommendation from './components/CropRecommendation'
 import MarketPrices from './components/MarketPrices'
 import DiseaseAlerts from './components/DiseaseAlerts'
 import ChatbotDemo from './components/ChatbotDemo'
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
+import SensorDashboard from './components/SensorDashboard';
+import SoilAdvisory from './components/SoilAdvisory';
 import ModernLandingPage from './components/ModernLandingPage';
 import GovSchemes from './components/GovSchemes'
 import Login from './components/auth/Login'
@@ -56,7 +57,7 @@ function App() {
   return (
     <Router>
       {/* Alternative approach: You could use this component instead of the hook in AppLayout */}
-      {/* <DocumentTitleHandler appName="AgriTech" /> */}
+      {/* <DocumentTitleHandler appName="Krish Care 360" /> */}
 
       <ErrorBoundary>
         <AppLayout>
@@ -90,6 +91,8 @@ function App() {
 
               {/* Calendar view */}
               <Route path="/calendar" element={<div className="p-4"><Calendar /></div>} />
+              <Route path="/sensor" element={<SensorDashboard />} />
+              <Route path="/soil-advisory" element={<SoilAdvisory />} />
 
               {/* Crop routes */}
               <Route path="/crops/:id" element={<CropDetails />} />

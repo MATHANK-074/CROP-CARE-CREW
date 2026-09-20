@@ -1,30 +1,26 @@
-import React, { use, useRef, useState } from 'react'
+import React, { use, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import { useTranslation } from 'react-i18next'
+import advisoriesDB from '../data/advisories.json'
 
-// Get API keys and URLs from environment variables
-const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + import.meta.env.VITE_GEMINI_API_KEY;
 const DISEASE_API_URL = import.meta.env.VITE_DISEASE_API_URL || "http://127.0.0.1:8000";
 
 function DetectDisease() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const navigate = useNavigate();
   const [image, setImage] = useState("");
-  const [analysis, setAnalysis] = useState({
-    detected: "",
-    description: "",
-    treatment: "",
-    advice: ""
-  });
+  const [analysis, setAnalysis] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [isSpreadable, setIsSpreadable] = useState(false);
   const [reportLoading, setReportLoading] = useState(false);
   const [reportSubmitted, setReportSubmitted] = useState(false);
-  const [analysisData, setAnalysisData] = useState(null); // Store bilingual data
-  const [locationType, setLocationType] = useState('current'); // 'current' or 'field'
-  const [crops, setCrops] = useState([]); // Store user's crops
-  const [selectedCropId, setSelectedCropId] = useState(''); // Selected crop for disease reporting
+  const [locationType, setLocationType] = useState('current');
+  const [crops, setCrops] = useState([]);
+  const [selectedCropId, setSelectedCropId] = useState('');
   const [cropsLoading, setCropsLoading] = useState(false);
+  const [plantType, setPlantType] = useState('Any');
   const fileInputRef = useRef(null);
 
   // Fetch user's crops for disease reporting
@@ -81,7 +77,6 @@ function DetectDisease() {
   const handleRetake = () => {
     setImage("")
     setAnalysis(null)
-    setAnalysisData(null)
     setIsSpreadable(false)
     setReportSubmitted(false)
     setError("")
@@ -91,37 +86,9 @@ function DetectDisease() {
     fileInputRef.current?.click()
   }
 
-  // Function to update display when language changes
-  const updateDisplayLanguage = () => {
-    if (analysisData) {
-      const langCode = (localStorage.getItem('i18nextLng') || 'en');
-      const currentLang = langCode === 'ta' ? 'tamil' : 'english';
-      const displayData = analysisData[currentLang];
-
-      setAnalysis({
-        detected: displayData.disease,
-        description: displayData.description || "",
-        treatment: displayData.treatment || "",
-        advice: displayData.advice || ""
-      });
-    }
-  }
-
-  // Update display when component mounts or language changes
   React.useEffect(() => {
-    updateDisplayLanguage();
-    fetchUserCrops(); // Fetch crops when component mounts
-    // Using localStorage directly in the dependency array is incorrect
-    // Instead, we should set up an event listener for storage changes
-    const handleStorageChange = () => {
-      updateDisplayLanguage();
-    };
-
-    window.addEventListener('storage', handleStorageChange);
-    return () => {
-      window.removeEventListener('storage', handleStorageChange);
-    };
-  }, [analysisData]);
+    fetchUserCrops();
+  }, []);
 
   const handleReportIssue = async () => {
     if (!analysis || !isSpreadable) return;
@@ -131,13 +98,10 @@ function DetectDisease() {
       let userLocation = null;
 
       if (locationType === 'field') {
-        // Get user's field location from localStorage
         try {
           const userLocationStr = localStorage.getItem('userLocation');
-
           if (userLocationStr) {
             const storedLocation = JSON.parse(userLocationStr);
-
             if (storedLocation && storedLocation.type === 'Point' && Array.isArray(storedLocation.coordinates)) {
               userLocation = storedLocation;
             } else {
@@ -157,7 +121,6 @@ function DetectDisease() {
           return;
         }
       } else {
-        // Use current GPS location
         if (navigator.geolocation) {
           await new Promise((resolve) => {
             navigator.geolocation.getCurrentPosition(
@@ -175,22 +138,21 @@ function DetectDisease() {
       }
 
       if (userLocation) {
-        // Store disease in selected crop's history if a crop is selected
         if (selectedCropId) {
           const diseaseData = {
             date: new Date().toISOString(),
             type: 'disease',
-            name: analysis.englishName || analysis.detected,
-            severity: 5, // Default severity, could be made configurable
+            name: analysis.disease,
+            severity: 5,
             affectedArea: 'Detected via AI analysis',
-            treatment: analysis.treatment ? {
+            treatment: analysis.advisory?.treatment ? {
               product: '',
               applicationDate: null,
               amount: 0,
-              method: analysis.treatment
+              method: analysis.advisory.treatment[0] || ""
             } : null,
             effectiveness: null,
-            notes: `AI-detected disease: ${analysis.description}. Treatment: ${analysis.treatment}. Advice: ${analysis.advice}`
+            notes: `Evidence-based detection: ${analysis.disease}.`
           };
 
           const cropStoreSuccess = await storeDiseaseInCrop(selectedCropId, diseaseData);
@@ -201,42 +163,25 @@ function DetectDisease() {
           }
         }
 
-        console.log('Reporting disease to:', `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'}/api/disease/report`);
-        console.log('Report data:', {
-          disease: analysis.detected,
-          description: analysis.description,
-          location: userLocation,
-          locationType: locationType,
-          selectedCropId: selectedCropId
-        });
-
         const response = await fetch(`${import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'}/api/disease/report`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            disease: analysis.englishName || analysis.detected, // Always use English name for storage
-            description: analysis.description,
+            disease: analysis.disease,
+            description: "Evidence-based detection from verified model.",
             location: userLocation,
             locationType: locationType,
-            selectedCropId: selectedCropId,
-            // Include bilingual data if available
-            bilingualData: analysisData ? {
-              english: analysisData.english,
-              tamil: analysisData.tamil
-            } : null
+            selectedCropId: selectedCropId
           })
         });
 
-        console.log('Report response status:', response.status);
         const responseText = await response.text();
-        console.log('Report response:', responseText);
-
         if (response.ok) {
           const successMessage = selectedCropId
             ? t('disease_recorded_and_reported') || 'Disease recorded in your crop history and nearby farmers notified!'
             : t('disease_reported_successfully') || 'Disease reported successfully! Nearby farmers will be notified.';
           toast.success(successMessage);
-          setReportSubmitted(true); // Mark report as submitted
+          setReportSubmitted(true);
         } else {
           console.error('Report failed:', responseText);
           toast.error(t('report_failed') || `Failed to report disease: ${responseText}`);
@@ -246,14 +191,8 @@ function DetectDisease() {
       }
     } catch (error) {
       console.error('Report error:', error);
-      console.error('Error details:', {
-        message: error.message,
-        stack: error.stack,
-        name: error.name
-      });
       toast.error(t('report_error') || `Error reporting disease: ${error.message}. Please check console for details.`);
     } finally {
-      console.log('Setting report loading to false');
       setReportLoading(false);
     }
   }
@@ -267,16 +206,16 @@ function DetectDisease() {
         setImage(imageDataUrl)
         setLoading(true);
         setError("");
+        setAnalysis(null);
 
-        // get prediction from our new disease prediction endpoint
         const formData = new FormData();
-        formData.append("file", file); // FastAPI expects 'file' as the field name
+        formData.append("file", file);
+        formData.append("crop_filter", plantType); // Send crop filter to backend
 
         try {
-          // Call your FastAPI disease classification model
           const res = await fetch(`${DISEASE_API_URL}/predict`, {
             method: "POST",
-            body: formData, // Use FormData for file uploads
+            body: formData,
           });
 
           if (!res.ok) {
@@ -286,123 +225,45 @@ function DetectDisease() {
             return;
           }
 
-          const pred = await res.json();
-          // The prediction result from your FastAPI model
+          const result = await res.json();
+          
+          if (result.status !== "supported") {
+             setError(result.message || "Unsupported prediction");
+             setAnalysis({
+               disease: result.disease || "Unknown",
+               confidence: result.confidence,
+               status: result.status
+             });
+          } else {
+             // HYBRID RAG Check: If online, fetch enriched data from backend
+             if (navigator.onLine) {
+                 try {
+                     const ragRes = await fetch(`${import.meta.env.VITE_API_BASE_URL || 'http://localhost:5002'}/api/disease/rag`, {
+                         method: 'POST',
+                         headers: {'Content-Type': 'application/json'},
+                         body: JSON.stringify({ disease: result.disease, crop: result.crop })
+                     });
+                     if (ragRes.ok) {
+                         const ragData = await ragRes.json();
+                         if (ragData.advisory) {
+                             result.advisory = ragData.advisory;
+                             result.advisory.source.organization = "Krish Care 360 AI (Online RAG)";
+                         }
+                     }
+                 } catch (e) {
+                     console.log("RAG failed, falling back to local JSON", e);
+                 }
+             }
 
-          // Extract the prediction results from your model
-          const predictedClass = pred.class_name || "Unknown";
-          const confidence = pred.confidence || 0;
-
-          // show immediate minimal prediction
-          setAnalysis({
-            detected: predictedClass,
-            description: `Confidence: ${(confidence * 100).toFixed(2)}%`,
-            treatment: "",
-            advice: ""
-          });
-
-          // Prepare language and prompt for Gemini — get response in both languages
-          const langCode = (localStorage.getItem('i18nextLng') || 'en');
-
-          const prompt = `Given the plant disease prediction "${predictedClass}", provide detailed information about this disease in BOTH English and Tamil languages.
-
-IMPORTANT: Also determine if this disease is SPREADABLE/CONTAGIOUS to other plants (can spread from plant to plant through air, water, insects, contact, etc.).
-
-Return ONLY a JSON object with this structure:
-{
-  "english": {
-    "disease": "disease name in English",
-    "description": "description in English", 
-    "treatment": "treatment in English",
-    "advice": "advice in English"
-  },
-  "tamil": {
-    "disease": "disease name in Tamil",
-    "description": "description in Tamil",
-    "treatment": "treatment in Tamil", 
-    "advice": "advice in Tamil"
-  },
-  "spreadable": true/false
-}
-
-Ensure all Tamil text is properly written in Tamil script. No extra text, just valid JSON.`;
-
-          // Call Gemini with prompt
-          try {
-            const gRes = await fetch(GEMINI_API_URL, {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({
-                contents: [{ parts: [{ text: prompt }] }]
-              })
-            });
-
-            if (!gRes.ok) {
-              const text = await gRes.text().catch(() => '');
-              throw new Error(`Gemini API error ${gRes.status}: ${text}`);
-            }
-
-            const gData = await gRes.json();
-            const geminiText = gData.candidates?.[0]?.content?.parts?.[0]?.text || "";
-
-            let result = null;
-            try {
-              result = JSON.parse(geminiText);
-            } catch {
-              const match = geminiText.match(/\{[\s\S]*\}/);
-              if (match) {
-                try { result = JSON.parse(match[0]); } catch { result = null }
-              }
-            }
-
-            if (result && result.english && result.tamil) {
-              // Store bilingual data
-              setAnalysisData(result);
-
-              // Set current language display
-              const currentLang = langCode === 'ta' ? 'tamil' : 'english';
-              const displayData = result[currentLang];
-
-              setAnalysis({
-                detected: displayData.disease,
-                description: displayData.description || "",
-                treatment: displayData.treatment || "",
-                advice: displayData.advice || ""
-              });
-
-              // Set spreadable status
-              setIsSpreadable(result.spreadable === true);
-
-            } else {
-              setError("Invalid response from Gemini.");
-              toast.error("Invalid response from Gemini.");
-            }
-          } catch (gemErr) {
-            console.error("Gemini API failed, using fallback:", gemErr);
-            const fallbackLang = langCode === 'ta' ? 'tamil' : 'english';
-            const mockData = {
-              english: {
-                disease: predictedClass,
-                description: `Detected ${predictedClass} with ${(confidence * 100).toFixed(2)}% confidence. (Detailed AI analysis unavailable due to missing Gemini API key).`,
-                treatment: "Consult local agricultural experts for specific fungicides or treatments.",
-                advice: "Isolate affected plants if possible, ensure proper watering, and monitor for spread."
-              },
-              tamil: {
-                disease: predictedClass,
-                description: `Gemini AI API Key இல்லாததால் விரிவான பகுப்பாய்வு கிடைக்கவில்லை.`,
-                treatment: "உள்ளூர் விவசாய அதிகாரிகளை அணுகவும்.",
-                advice: "பாதிக்கப்பட்ட செடிகளை முடிந்தால் தனிமைப்படுத்தவும்."
-              },
-              spreadable: true
-            };
-            setAnalysisData(mockData);
-            setAnalysis({
-              detected: mockData[fallbackLang].disease,
-              description: mockData[fallbackLang].description,
-              treatment: mockData[fallbackLang].treatment,
-              advice: mockData[fallbackLang].advice
-            });
-            setIsSpreadable(mockData.spreadable);
+             setAnalysis(result);
+             
+             // Check if it's a spreadable disease by name to show the reporting tool
+             const diseaseLower = result.disease.toLowerCase();
+             if (diseaseLower.includes("blight") || diseaseLower.includes("rust") || diseaseLower.includes("mold") || diseaseLower.includes("spot")) {
+                setIsSpreadable(true);
+             } else {
+                setIsSpreadable(false);
+             }
           }
 
         } catch (err) {
@@ -419,15 +280,12 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
 
   const card = "bg-white sm:p-1  rounded-md sm:px-1 md:px-3 xl:px-6 shadow shadow-sm shadow-gray-200 p-4  m-0";
   const sectionTitle = "text-xl font-bold text-gray-800 mb-2 tracking-tight";
-  const subTitle = "text-md font-semibold text-gray-600 mb-2";
   const buttonPrimary = "bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg shadow transition";
-  const buttonSecondary = "bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 px-4 py-2 rounded-lg shadow transition";
   const iconBox = "flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-br from-green-50 to-green-100 shadow text-green-600 text-2xl";
 
   return (
     <div className="min-h-screen bg-gray-50   sm:px-0 md:px-3 xl:px-6 py-6">
       <div className="max-w-7xl mx-auto">
-        {/* Disease Detection Section */}
         <div className={`${card} w-full`}>
           <div className="flex items-center gap-4 sm:gap-0 mb-4">
             <div className={iconBox}>
@@ -441,7 +299,25 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
             </div>
           </div>
 
-          {/* Image Upload Container - Full Width */}
+          {/* CROP PRE-FILTERING FOR ACCURACY */}
+          <div className="w-full mb-6">
+             <label className="block text-gray-700 font-medium mb-2">Select Crop Type (Filters AI for Accuracy):</label>
+             <select 
+               value={plantType} 
+               onChange={(e) => setPlantType(e.target.value)} 
+               className="w-full max-w-sm p-3 border border-green-300 rounded-lg shadow-sm focus:ring-2 focus:ring-green-500 focus:border-green-500 bg-white"
+             >
+                <option value="Any">Any Crop</option>
+                <option value="Tomato">Tomato</option>
+                <option value="Potato">Potato</option>
+                <option value="Pepper,_bell">Bell Pepper</option>
+                <option value="Corn">Corn / Maize</option>
+                <option value="Apple">Apple</option>
+                <option value="Strawberry">Strawberry</option>
+                <option value="Grape">Grape</option>
+             </select>
+          </div>
+
           <div className="w-full mb-6 overflow-visible">
             <div className="overflow-visible">
               {image ? (
@@ -492,25 +368,9 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
             </div>
           </div>
 
-          {/* AI Analysis Results - Full Width */}
           <div className="w-full clear-both">
             <div className="mb-4 flex justify-between items-center">
               <h3 className={`${sectionTitle} `}>{t('ai_analysis_results')}</h3>
-
-              {/* Language Toggle Button */}
-              {analysisData && !loading && (
-                <button
-                  onClick={() => {
-                    const currentLang = localStorage.getItem('i18nextLng') || 'en';
-                    const newLang = currentLang === 'ta' ? 'en' : 'ta';
-                    localStorage.setItem('i18nextLng', newLang);
-                    updateDisplayLanguage();
-                  }}
-                  className="bg-blue-100 hover:bg-blue-200 text-blue-800 text-sm px-3 py-1 rounded-lg transition-colors shadow-sm"
-                >
-                  {(localStorage.getItem('i18nextLng') || 'en') === 'ta' ? 'English' : 'தமிழ்'}
-                </button>
-              )}
             </div>
 
             {loading ? (
@@ -518,57 +378,124 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
                 <div className="w-12 h-12 border-4 border-gray-200 border-t-green-600 rounded-full animate-spin mb-4"></div>
                 <p className="text-gray-600">{t('analyzing')}</p>
               </div>
-            ) : analysis ? (
+            ) : analysis && analysis.status === "supported" ? (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-6">
-                <div className="bg-gray-50 rounded-lg p-4 border border-gray-200 shadow-sm hover:shadow transition">
-                  <div className="flex items-center mb-2">
-                    <div className="w-3 h-3 bg-green-500 rounded-full mr-2"></div>
-                    <h4 className=" font-semibold text-gray-800">{t('disease_detected')}</h4>
-                  </div>
-                  <p className="text-gray-700">{analysis.detected}</p>
-                </div>
+                {/* Check if current language is Tamil and we have the tamil advisory */}
+                {(() => {
+                  const currentAdvisory = (i18n.language === 'ta' || i18n.language === 'tamil') && analysis.advisory_tamil 
+                    ? analysis.advisory_tamil 
+                    : analysis.advisory;
+                  
+                  return (
+                    <>
+                      {/* 1. Disease Detected */}
+                      <div className="bg-white rounded-lg p-4 border-l-4 border-l-red-500 shadow-sm">
+                        <h4 className="font-bold text-gray-800 mb-1">{t('disease_detected') || 'Disease Detected'}</h4>
+                        <p className="text-gray-700 text-lg">{analysis.crop} - {analysis.disease}</p>
+                      </div>
 
-                <div className="bg-gray-50 rounded-lg p-4 border border-gray-200 shadow-sm hover:shadow transition">
-                  <div className="flex items-center mb-2">
-                    <div className="w-3 h-3 bg-blue-500 rounded-full mr-2"></div>
-                    <h4 className="font-semibold text-gray-800">{t('description')}</h4>
-                  </div>
-                  <p className="text-gray-700">{analysis.description}</p>
-                </div>
+                      {/* 2. Confidence */}
+                      <div className="bg-white rounded-lg p-4 border-l-4 border-l-blue-500 shadow-sm">
+                        <h4 className="font-bold text-gray-800 mb-1">{t('confidence') || 'Confidence'}</h4>
+                        <p className="text-gray-700 text-lg">{(analysis.confidence * 100).toFixed(2)}%</p>
+                      </div>
 
-                <div className="bg-gray-50 rounded-lg p-4 border border-gray-200 shadow-sm hover:shadow transition">
-                  <div className="flex items-center mb-2">
-                    <div className="w-3 h-3 bg-purple-500 rounded-full mr-2"></div>
-                    <h4 className="font-semibold text-gray-800">{t('treatment')}</h4>
-                  </div>
-                  <p className="text-gray-700">{analysis.treatment}</p>
-                </div>
+                      {/* 3. Symptoms */}
+                      {currentAdvisory?.symptoms?.length > 0 && (
+                        <div className="bg-white rounded-lg p-4 border border-gray-200 shadow-sm md:col-span-2">
+                          <h4 className="font-bold text-gray-800 mb-2 border-b pb-1">
+                            {i18n.language === 'ta' || i18n.language === 'tamil' ? 'அறிகுறிகள் (Symptoms)' : 'What is it? (Symptoms)'}
+                          </h4>
+                          <ul className="list-disc pl-5 space-y-1">
+                            {currentAdvisory.symptoms.map((item, i) => (
+                              <li key={i} className="text-gray-700">{item}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
 
-                <div className="bg-green-50 rounded-lg p-4 border border-green-100 shadow-sm hover:shadow transition">
-                  <div className="flex items-center mb-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-green-600 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    <h4 className="font-semibold text-green-800">{t('advice')}</h4>
-                  </div>
-                  <p className="text-green-700">{analysis.advice}</p>
-                </div>
+                      {/* 4. What should I do now? */}
+                      {currentAdvisory?.immediate_actions?.length > 0 && (
+                        <div className="bg-red-50 rounded-lg p-4 border border-red-100 shadow-sm">
+                          <h4 className="font-bold text-red-800 mb-2 border-b border-red-200 pb-1">
+                            {i18n.language === 'ta' || i18n.language === 'tamil' ? 'உடனடி நடவடிக்கைகள் (Immediate Actions)' : 'What should I do now?'}
+                          </h4>
+                          <ul className="list-disc pl-5 space-y-1">
+                            {currentAdvisory.immediate_actions.map((item, i) => (
+                              <li key={i} className="text-red-700">{item}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+
+                      {/* 5. Prevention */}
+                      {currentAdvisory?.prevention?.length > 0 && (
+                        <div className="bg-green-50 rounded-lg p-4 border border-green-100 shadow-sm">
+                          <h4 className="font-bold text-green-800 mb-2 border-b border-green-200 pb-1">
+                            {i18n.language === 'ta' || i18n.language === 'tamil' ? 'தடுப்பு முறைகள் (Prevention)' : 'How can I prevent it?'}
+                          </h4>
+                          <ul className="list-disc pl-5 space-y-1">
+                            {currentAdvisory.prevention.map((item, i) => (
+                              <li key={i} className="text-green-700">{item}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+
+                      {/* 6. Treatment */}
+                      {currentAdvisory?.treatment?.length > 0 && (
+                        <div className="bg-yellow-50 rounded-lg p-4 border border-yellow-100 shadow-sm md:col-span-2">
+                          <h4 className="font-bold text-yellow-800 mb-2 border-b border-yellow-200 pb-1">
+                            {i18n.language === 'ta' || i18n.language === 'tamil' ? 'சிகிச்சை மற்றும் மேலாண்மை (Treatment / Management)' : 'Treatment / Management'}
+                          </h4>
+                          <ul className="list-disc pl-5 space-y-1">
+                            {currentAdvisory.treatment.map((item, i) => (
+                              <li key={i} className="text-yellow-700">{item}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+
+                      {/* 7. Source */}
+                      {currentAdvisory?.source && (
+                        <div className="bg-gray-100 rounded-lg p-3 border border-gray-200 shadow-sm md:col-span-2 flex items-center justify-between">
+                          <div>
+                            <span className="font-bold text-gray-600 text-sm block mb-1">Source Information</span>
+                            <p className="text-gray-700 text-sm">
+                              <span className="font-semibold">{currentAdvisory.source.organization}</span> - {currentAdvisory.source.title}
+                            </p>
+                          </div>
+                          {currentAdvisory.source.url && currentAdvisory.source.url !== "#" && (
+                            <a href={currentAdvisory.source.url} target="_blank" rel="noopener noreferrer" className="bg-blue-100 text-blue-700 px-3 py-1 rounded text-sm hover:bg-blue-200">
+                              Verify Source
+                            </a>
+                          )}
+                        </div>
+                      )}
+                    </>
+                  );
+                })()}
               </div>
             ) : null}
 
             {error && (
-              <div className="bg-red-50 text-red-600 p-4 rounded-lg border border-red-100 shadow-sm">
+              <div className="bg-red-50 text-red-600 p-4 mt-6 rounded-lg border border-red-100 shadow-sm">
                 <div className="flex items-center">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 mr-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
                   </svg>
-                  <span>{error}</span>
+                  <div>
+                    <span className="font-bold block text-lg">Error / Advisory Unavailable</span>
+                    <span>{error}</span>
+                    {analysis?.disease && analysis.disease !== "Unknown" && (
+                      <p className="mt-2 text-sm">Model prediction: {analysis.disease} ({(analysis.confidence * 100).toFixed(1)}%)</p>
+                    )}
+                  </div>
                 </div>
               </div>
             )}
 
-            {/* Spreadable Disease Warning and Report Button */}
-            {analysis && !loading && isSpreadable && (
+            {analysis && !loading && isSpreadable && analysis.status === "supported" && (
               <div className="mt-6 bg-orange-50 border border-orange-200 rounded-lg p-4 shadow-sm">
                 <div className="flex items-center mb-3">
                   <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-orange-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -582,7 +509,6 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
                   {t('report_help_farmers') || 'Report this issue to help alert nearby farmers and prevent further spread.'}
                 </p>
 
-                {/* Location Selection */}
                 <div className="space-y-3 mt-2">
                   <p className="text-orange-800 font-medium">
                     {t('select_detection_location') || 'Where was this disease detected?'}
@@ -620,7 +546,6 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
                   )}
                 </div>
 
-                {/* Crop Selection */}
                 <div className="space-y-3 mt-4">
                   <p className="text-orange-800 font-medium">
                     {t('select_affected_crop') || 'Which crop is affected? (Optional)'}
@@ -676,7 +601,7 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
                       {t('report_submitted') || 'Report Submitted Successfully'}
                     </span>
                   ) : reportLoading ? (
-                    <span className="flex items-center justify-center gap-2">
+                     <span className="flex items-center justify-center gap-2">
                       <svg className="animate-spin h-5 w-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
                         <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
                         <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
@@ -687,23 +612,31 @@ Ensure all Tamil text is properly written in Tamil script. No extra text, just v
                     t('report_disease_outbreak') || 'Report Disease Outbreak'
                   )}
                 </button>
-              </div>
-            )}
 
-            {/* Non-spreadable Disease Info */}
-            {analysis && !loading && !isSpreadable && (
-              <div className="mt-6 bg-green-50 border border-green-200 rounded-lg p-4 shadow-sm">
-                <div className="flex items-center mb-2">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                  </svg>
-                  <span className="text-green-800 font-medium">
-                    {t('non_spreadable_disease') || 'This disease is not contagious to other plants'}
-                  </span>
+                {/* Integration Link to Soil & Farm Decision Engine */}
+                <div className="mt-6 p-4 bg-emerald-50 border border-emerald-200 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                  <div>
+                    <h4 className="font-bold text-emerald-900 text-base">Complete Your Farm Assessment</h4>
+                    <p className="text-xs text-emerald-700 mt-0.5">Combine this disease result with soil NPK & irrigation analysis for a total Farm Action Plan.</p>
+                  </div>
+                  <button
+                    onClick={() => {
+                      localStorage.setItem('activeDiseaseResult', JSON.stringify({
+                        crop: analysis.crop,
+                        disease: analysis.disease,
+                        confidence: analysis.confidence,
+                        status: analysis.status,
+                        advisory: analysis.advisory,
+                        advisory_tamil: analysis.advisory_tamil
+                      }));
+                      toast.info('Disease context saved to Farm Decision Engine!');
+                      navigate('/soil-advisory');
+                    }}
+                    className="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-5 rounded-xl shadow-sm transition flex items-center gap-2 whitespace-nowrap"
+                  >
+                    <span>🌱 Check Soil & Complete Farm Assessment</span>
+                  </button>
                 </div>
-                <p className="text-green-700">
-                  {t('isolated_treatment') || 'You can treat this plant individually without concern for spreading.'}
-                </p>
               </div>
             )}
           </div>

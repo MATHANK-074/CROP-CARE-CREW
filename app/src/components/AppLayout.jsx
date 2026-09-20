@@ -20,7 +20,7 @@ const AppLayout = ({ children, pageTitle }) => {
   const pageName = pageTitle || getPageNameFromPath(path);
 
   // Use the document title hook here, where we have router context
-  useDocumentTitle(path, 'AgriTech');
+  useDocumentTitle(path, 'Krish Care 360');
 
   // Check if current path is login, signup, or landing page
   const isExcludedPath = path === '/' || path === '/login' || path === '/signup';

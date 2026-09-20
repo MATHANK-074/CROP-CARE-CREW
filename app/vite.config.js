@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { VitePWA } from 'vite-plugin-pwa'
 import path from 'path'
 
 // https://vite.dev/config/
@@ -15,7 +16,35 @@ export default defineConfig(({ mode }) => {
 
   const viteConfig = {
     base: basePath,
-    plugins: [react()],
+    plugins: [
+      react(),
+      VitePWA({
+        registerType: 'autoUpdate',
+        includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'model.tflite'],
+        manifest: {
+          name: 'Krish Care 360',
+          short_name: 'KrishCare',
+          description: 'Smart Agriculture System for Disease Detection',
+          theme_color: '#ffffff',
+          icons: [
+            {
+              src: 'pwa-192x192.png',
+              sizes: '192x192',
+              type: 'image/png'
+            },
+            {
+              src: 'pwa-512x512.png',
+              sizes: '512x512',
+              type: 'image/png'
+            }
+          ]
+        },
+        workbox: {
+          maximumFileSizeToCacheInBytes: 10 * 1024 * 1024, // 10MB to allow model.tflite
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,tflite,json}']
+        }
+      })
+    ],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, 'src')
@@ -29,6 +58,9 @@ export default defineConfig(({ mode }) => {
       chunkSizeWarningLimit: 2000,
       // You can enable sourcemap in production for debugging, but it increases build size.
       sourcemap: false
+    },
+    optimizeDeps: {
+      exclude: ['@tensorflow/tfjs-tflite']
     },
     server: {
       host: true,

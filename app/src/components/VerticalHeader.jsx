@@ -20,8 +20,13 @@ import {
   FaCog,
   FaTasks,
   FaCalendarAlt,
+<<<<<<< HEAD
   FaPaw as FaCow,
   FaBrain
+=======
+  FaFlask,
+  FaPaw as FaCow
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 } from 'react-icons/fa';
 
 const VerticalHeader = ({ collapsed: propCollapsed }) => {
@@ -65,19 +70,19 @@ const VerticalHeader = ({ collapsed: propCollapsed }) => {
   };
 
   return (
-    <div className={`h-screen bg-white shadow-sm fixed top-0 left-0 z-40 transition-width duration-300 ${collapsed ? 'w-16' : 'w-64'} border-r border-gray-200`}>
+    <div className={`h-screen bg-white shadow-[var(--shadow-soft)] fixed top-0 left-0 z-40 transition-width duration-300 ${collapsed ? 'w-20' : 'w-72'} border-r border-slate-200/60 flex flex-col`}>
       {/* Logo and Collapse Button */}
       <div className="flex items-center justify-between p-4 border-b border-gray-100">
         {!collapsed && (
           <div className="flex items-center justify-between w-full">
             <Link to="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 flex items-center justify-center rounded-full bg-gradient-to-r from-green-500 to-green-600 text-white">
-                <FaSeedling className="text-lg" />
+              <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-sm">
+                <FaSeedling className="text-xl" />
               </div>
-              <div>
-                <span className="font-bold text-xl">
-                  <span className="text-green-600">Agri</span>
-                  <span className="text-yellow-500">Tech</span>
+              <div className="ml-1">
+                <span className="font-extrabold text-xl tracking-tight">
+                  <span className="text-slate-800">Krish Care</span>
+                  <span className="text-emerald-500 ml-1">360</span>
                 </span>
               </div>
             </Link>
@@ -103,13 +108,13 @@ const VerticalHeader = ({ collapsed: propCollapsed }) => {
                 className="p-2 rounded-full hover:bg-gray-100"
                 title={t('profile') || 'Profile'}
               >
-                <div className="w-9 h-9 flex items-center justify-center border p-2 border-gray-200 rounded-full bg-white text-gray-500">
+                <div className="w-10 h-10 flex items-center justify-center border border-slate-200 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-500 transition-colors">
                   <FaUser className="text-lg" />
                 </div>
               </Link>
             ) : (
               <Link to="/" className="flex justify-center">
-                <div className="w-8 h-8 flex items-center justify-center rounded-full bg-gradient-to-r from-green-500 to-green-600 text-white">
+                <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-sm">
                   <FaSeedling className="text-lg" />
                 </div>
               </Link>
@@ -127,6 +132,7 @@ const VerticalHeader = ({ collapsed: propCollapsed }) => {
       </div>
 
       {/* Navigation Links */}
+<<<<<<< HEAD
       <div className="py-4">
         <ul className="space-y-1">
           <li>
@@ -195,11 +201,43 @@ const VerticalHeader = ({ collapsed: propCollapsed }) => {
               {!collapsed && <span>{t('sidebar.intelligence', 'Farm Intelligence')}</span>}
             </Link>
           </li>
+=======
+      <div className="py-6 flex-1 overflow-y-auto scrollbar-thin">
+        <ul className="space-y-1.5 px-3">
+          {[
+            { path: '/home', icon: FaHome, label: t('home') },
+            { path: '/disease-detection', icon: FaSearch, label: t('disease_detection') },
+            { path: '/market-prices', icon: FaRupeeSign, label: t('market_prices') },
+            { path: '/calendar', icon: FaCalendarAlt, label: 'Calendar' },
+            { path: '/crop-recommendation', icon: FaLeaf, label: t('crop_recommendation') },
+            { path: '/soil-advisory', icon: FaFlask, label: 'Soil & Nutrient' },
+            { path: '/tasks', icon: FaTasks, label: t('tasks.tasks') },
+            { path: '/livestock', icon: FaCow, label: t('sidebar.livestock', 'Livestock') }
+          ].map((item) => (
+            <li key={item.path}>
+              <Link
+                to={item.path}
+                className={`flex items-center rounded-xl transition-all duration-200 relative group overflow-hidden
+                  ${collapsed ? 'justify-center p-3' : 'px-4 py-3.5'} 
+                  ${isActive(item.path)
+                    ? 'bg-emerald-50 text-emerald-700 font-semibold shadow-sm'
+                    : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900 font-medium'
+                  }`}
+              >
+                {isActive(item.path) && (
+                  <div className="absolute left-0 top-0 h-full w-1 bg-emerald-500 rounded-r-md"></div>
+                )}
+                <item.icon className={`${collapsed ? 'text-2xl' : 'text-xl mr-3.5'} ${isActive(item.path) ? 'text-emerald-600' : 'text-slate-400 group-hover:text-slate-600'} transition-colors`} />
+                {!collapsed && <span>{item.label}</span>}
+              </Link>
+            </li>
+          ))}
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
         </ul>
       </div>
 
       {/* Bottom Section - User Controls */}
-      <div className={`absolute bottom-0 left-0 w-full pb-4 border-t border-gray-100 pt-4 ${collapsed ? 'px-2' : 'px-4'} bg-white`}>
+      <div className={`mt-auto w-full pb-4 border-t border-slate-100 pt-4 ${collapsed ? 'px-2' : 'px-4'} bg-white`}>
         <div className={`flex ${collapsed ? 'flex-col items-center' : 'items-center justify-between'} mb-3 space-y-2`}>
           {/* Alert Badge */}
           <div className={`${!collapsed ? "flex-1" : ""}`}>

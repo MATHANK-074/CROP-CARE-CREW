@@ -9,8 +9,8 @@ if (typeof document !== 'undefined' && !document.getElementById('weather-analysi
   document.head.appendChild(styleSheet);
 }
 
-// Get API key from environment variables
-const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + import.meta.env.VITE_GEMINI_API_KEY;
+// The Local Edge AI endpoint replaces Gemini
+const LOCAL_AI_URL = import.meta.env.VITE_LOCAL_AI_URL || "http://127.0.0.1:8000/generate";
 
 const WeatherAnalysis = ({ weather, daily, formatDay, getWeatherDesc }) => {
   const [weatherAnalysis, setWeatherAnalysis] = useState(null);
@@ -57,13 +57,15 @@ const WeatherAnalysis = ({ weather, daily, formatDay, getWeatherDesc }) => {
     Provide brief advice on: wheather to irrigate or not and watering needs only.`;
 
     try {
-      const res = await fetch(GEMINI_API_URL, {
+      const res = await fetch(LOCAL_AI_URL, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }]
+          prompt: prompt,
+          max_tokens: 300,
+          temperature: 0.2
         })
       });
 

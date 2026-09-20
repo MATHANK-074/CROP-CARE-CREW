@@ -18,7 +18,7 @@ import {
 import { MdCheckCircle } from "react-icons/md";
 import { toast } from 'react-toastify';
 
-// Task categories matching AgriTech project theme
+// Task categories matching Krish Care 360 project theme
 const TASK_CATEGORIES = {
   IRRIGATION: {
     icon: FaTint,
@@ -51,7 +51,7 @@ const TASK_CATEGORIES = {
 };
 
 const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick }) => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [todayTasks, setTodayTasks] = useState([]);
   const [completedTasks, setCompletedTasks] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -100,7 +100,7 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
 
           // Translation functionality disabled
           // Only translate when user's language is not English
-          const lng = localStorage.getItem('i18nextLng') || 'en';
+          const lng = i18n.language || 'en';
           if (lng && lng !== 'en') {
             try {
               tasks = await translateTasksBatch(tasks, lng, 'en');
@@ -131,7 +131,7 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
     };
 
     fetchDailyTasks();
-  }, [refreshKey]); // Remove crops dependency - API will handle crop data
+  }, [refreshKey, i18n.language]); // Fetch and translate on language change
 
   // Task skip handler - marks task as skipped
   const handleSkipTask = async (task, reason = '') => {
@@ -276,8 +276,8 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
                 <FaLeaf className="text-green-600 text-lg" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-gray-800">Today's Tasks</h3>
-                <p className="text-green-600 text-sm">Loading tasks...</p>
+                <h3 className="text-xl font-bold text-gray-800">{t('todays_tasks') || "Today's Tasks"}</h3>
+                <p className="text-green-600 text-sm">{t('loading_tasks') || 'Loading tasks...'}</p>
               </div>
             </div>
             <div className="bg-green-600 text-white px-3 py-1.5 rounded-full text-sm font-semibold">
@@ -309,8 +309,8 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
                 <FaTimes className="text-red-600 text-lg" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-gray-800">Today's Tasks</h3>
-                <p className="text-red-600 text-sm">Failed to load tasks</p>
+                <h3 className="text-xl font-bold text-gray-800">{t('todays_tasks') || "Today's Tasks"}</h3>
+                <p className="text-red-600 text-sm">{t('failed_to_load_tasks') || 'Failed to load tasks'}</p>
               </div>
             </div>
           </div>
@@ -336,21 +336,21 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
   }
 
   return (
-    <div className="bg-white rounded-xl shadow-md border border-gray-200 overflow-hidden min-h-[500px] max-h-[550px] w-full max-w-full">{/* Added min-height to match weather widget */}
-      {/* Enhanced header with green colors and white background */}
-      <div className="bg-white border-b border-gray-200 p-3 sm:p-5">
+    <div className="bg-white rounded-2xl shadow-[var(--shadow-card)] border border-slate-200/60 overflow-hidden min-h-[500px] max-h-[550px] w-full max-w-full">
+      {/* Enhanced header with slate colors and white background */}
+      <div className="bg-white border-b border-slate-100 p-4 sm:p-6">
         <div className="flex items-center justify-between">
           <div className="flex items-center">
-            <div className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-green-100 mr-3 sm:mr-4">
-              <FaLeaf className="text-green-600 text-sm sm:text-lg" />
+            <div className="flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-slate-50 border border-slate-200/50 mr-3 sm:mr-4">
+              <FaLeaf className="text-emerald-600 text-sm sm:text-xl" />
             </div>
             <div>
-              <h3 className="text-lg sm:text-xl font-bold text-gray-800">Today's Tasks</h3>
-              <p className="text-green-600 text-xs sm:text-sm">Daily activities</p>
+              <h3 className="text-lg sm:text-xl font-bold text-slate-800 tracking-tight">{t('todays_tasks') || "Today's Tasks"}</h3>
+              <p className="text-slate-500 font-medium text-xs sm:text-sm">{t('daily_activities') || 'Daily activities'}</p>
             </div>
           </div>
 
-          <div className="bg-green-600 text-white px-2 py-1 sm:px-3 sm:py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+          <div className="bg-emerald-600 shadow-sm shadow-emerald-600/20 text-white px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-xs sm:text-sm font-bold">
             {todayTasks.length}
           </div>
         </div>
@@ -375,27 +375,27 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
               return (
                 <div
                   key={task._id || task.id || index}
-                  className="bg-white rounded-lg border border-gray-100 p-2 sm:p-3 hover:shadow-md hover:border-green-200 transition-all duration-200"
+                  className="bg-white rounded-xl border border-slate-100 p-3 sm:p-4 hover:shadow-[var(--shadow-hover)] hover:border-slate-200 transition-all duration-300 group"
                 >
                   <div className="flex items-start justify-between gap-2 sm:gap-4">
                     {/* Add crop element at top */}
                     <div className="w-full">
                       <div className="flex items-center justify-between pb-2">
-                        <div className="text-xs sm:text-sm bg-green-50 text-green-700 px-2 py-1 rounded-md font-medium">
-                          <FaSeedling className="inline mr-1 text-xs" />
+                        <div className="text-xs sm:text-sm bg-slate-50 text-slate-600 px-2.5 py-1 rounded-md font-semibold border border-slate-200/50">
+                          <FaSeedling className="inline mr-1.5 text-emerald-500" />
                           {task.crop?.name || task.cropName || 'Unknown Crop'}
                         </div>
                       </div>
 
-                      <div className="flex items-start gap-2 sm:gap-3 flex-1">
+                      <div className="flex items-start gap-3 sm:gap-4 flex-1">
                         {/* Enhanced category icon */}
-                        <div className={`flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-white border border-gray-200 ${categoryInfo.color} flex-shrink-0`}>
-                          <IconComponent className="text-sm sm:text-base" />
+                        <div className={`flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-white border border-slate-200/60 shadow-sm ${categoryInfo.color} flex-shrink-0 group-hover:scale-105 transition-transform duration-300`}>
+                          <IconComponent className="text-base sm:text-lg" />
                         </div>
 
                         <div className="flex-1 min-w-0">
                           {/* Simplified task title */}
-                          <h4 className="text-sm sm:text-base font-semibold text-gray-900 mb-1 sm:mb-2 leading-tight">
+                          <h4 className="text-sm sm:text-base font-bold text-slate-800 mb-1 sm:mb-2 leading-tight">
                             {task.displayTitle || task.title}
                           </h4>
 
@@ -417,7 +417,7 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
                           <button
                             onClick={() => handleMarkAsDone(task)}
                             disabled={loading}
-                            className="bg-green-600 hover:bg-green-700 text-white px-2 py-1.5 sm:px-3 sm:py-2 rounded text-xs sm:text-sm transition-colors disabled:opacity-50 flex items-center justify-center gap-1 min-w-[60px] sm:min-w-[80px]"
+                            className="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-semibold shadow-sm hover:shadow-emerald-600/20 transition-all duration-200 disabled:opacity-50 flex items-center justify-center gap-1.5 min-w-[70px] sm:min-w-[90px]"
                             title="Complete Task"
                           >
                             {loading ? (
@@ -425,18 +425,18 @@ const TodayTasksWidget = ({ crops = [], onTaskComplete, refreshKey, onTaskClick 
                             ) : (
                               <FaCheck className="w-3 h-3 sm:w-4 sm:h-4" />
                             )}
-                            <span className="font-medium">Done</span>
+                            <span>Done</span>
                           </button>
 
                           {/* Skip button */}
                           <button
                             onClick={() => setCompletionModal({ show: true, task, type: 'skip' })}
                             disabled={loading}
-                            className="text-black-600 border border-gray-400 bg-white hover:bg-green-50 px-2 py-1.5 sm:px-3 sm:py-2 rounded text-xs sm:text-sm transition-colors disabled:opacity-50 flex items-center justify-center gap-1 min-w-[60px] sm:min-w-[80px]"
+                            className="text-slate-600 border border-slate-300 bg-white hover:bg-slate-50 hover:text-slate-900 px-3 py-1.5 sm:px-4 sm:py-2 rounded-lg text-xs sm:text-sm font-medium shadow-sm transition-all duration-200 disabled:opacity-50 flex items-center justify-center gap-1.5 min-w-[70px] sm:min-w-[90px]"
                             title="Skip Task"
                           >
                             <FaTimes className="w-3 h-3 sm:w-4 sm:h-4" />
-                            <span className="font-medium">Skip</span>
+                            <span>Skip</span>
                           </button>
                         </div>
                       </div>

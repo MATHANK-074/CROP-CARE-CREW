@@ -3,7 +3,7 @@ import { Link, useNavigate, useLocation } from 'react-router-dom';
 import LanguageSwitcher from '../LanguageSwitcher'
 import AlertsBadge from '../AlertsBadge'
 import { useTranslation } from 'react-i18next'
-import { FaSeedling, FaHome, FaSearch, FaRupeeSign, FaLeaf, FaSignInAlt, FaSignOutAlt, FaBars, FaTimes, FaCalendarAlt } from 'react-icons/fa'
+import { FaSeedling, FaHome, FaSearch, FaRupeeSign, FaLeaf, FaSignInAlt, FaSignOutAlt, FaBars, FaTimes, FaCalendarAlt, FaMicrochip } from 'react-icons/fa'
 
 function Header() {
   const { t } = useTranslation()
@@ -43,17 +43,17 @@ function Header() {
   };
 
   return (
-    <nav className="bg-white shadow-md relative w-full z-50 border-b border-gray-200">
+    <nav className="bg-white/80 backdrop-blur-md shadow-sm border-b border-slate-200/60 sticky top-0 w-full z-50">
       <div className="flex items-center justify-between px-4 py-3 max-w-screen-xl mx-auto">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
-          <div className="w-8 h-8 flex items-center justify-center rounded-full bg-gradient-to-r from-green-500 to-green-600 text-white">
-            <FaSeedling className="text-lg" />
+          <div className="w-10 h-10 flex items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white shadow-sm">
+            <FaSeedling className="text-xl" />
           </div>
-          <div>
-            <span className="font-bold text-xl">
-              <span className="text-green-600">Agri</span>
-              <span className="text-yellow-500">Tech</span>
+          <div className="ml-1">
+            <span className="font-extrabold text-xl tracking-tight">
+              <span className="text-slate-800">Krish Care</span>
+              <span className="text-emerald-500 ml-1">360</span>
             </span>
           </div>
         </Link>
@@ -127,6 +127,15 @@ function Header() {
                 <span>{t('crop_recommendation')}</span>
               </Link>
             </li>
+            <li>
+              <Link
+                to="/sensor"
+                className={`flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-md transition-colors ${isActive('/sensor') ? 'bg-green-50 text-green-700' : 'text-gray-700 hover:bg-gray-100'}`}
+              >
+                <FaMicrochip className="text-lg" />
+                <span>Device Status</span>
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -165,8 +174,8 @@ function Header() {
               <FaSeedling className="text-lg" />
             </div>
             <span className="font-bold text-xl">
-              <span className="text-green-600">Agri</span>
-              <span className="text-yellow-500">Tech</span>
+              <span className="text-green-600">Krish Care</span>
+              <span className="text-yellow-500"> 360</span>
             </span>
           </div>
 
@@ -227,6 +236,16 @@ function Header() {
             >
               <FaLeaf className="text-lg" />
               <span>{t('crop_recommendation')}</span>
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="/sensor"
+              onClick={() => setMenuOpen(false)}
+              className={`flex items-center gap-3 px-3 py-3 rounded-lg ${isActive('/sensor') ? 'bg-green-50 text-green-700' : 'text-gray-700 hover:bg-gray-50'}`}
+            >
+              <FaMicrochip className="text-lg" />
+              <span>Device Status</span>
             </Link>
           </li>
 

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
+import { getCropDetailsFromKB } from '../data/cropKnowledgeBase';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faTimes,
@@ -26,7 +27,7 @@ import Button from './ui/Button';
 import Input from './ui/Input';
 
 const CropModal = ({ isOpen, onClose, onAddCrop, loading, preloadedCropDetails, error }) => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   // State to track the current step
   const [currentStep, setCurrentStep] = useState(1);
@@ -146,105 +147,42 @@ const CropModal = ({ isOpen, onClose, onAddCrop, loading, preloadedCropDetails, 
   }, [error]);
 
   // API endpoint for Gemini
-  const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + import.meta.env.VITE_GEMINI_API_KEY;
+  const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=" + import.meta.env.VITE_GEMINI_API_KEY;
 
-  // Function to generate crop data using Gemini AI
+  // Function to generate crop data using Offline AI Knowledge Base
   const generateCropData = async (cropName) => {
     setGeneratingData(true);
     setErrors({});
 
     try {
-      // Enhanced prompt for more detailed crop information with specific agricultural details
-      const prompt = `Generate detailed agricultural information for "${cropName}" crop for a farming application. 
-      Return a detailed JSON object with the following fields:
-      {
-        "name": "${cropName}",
-        "variety": "most common or recommended variety name for this crop",
-        "status": "Growing",
-        "growthDays": precise number of days from planting to harvest based on typical growing conditions,
-        "seedSource": "common reliable seed source or supplier",
-        "irrigationType": one of ["Drip", "Sprinkler", "Flood", "Manual", "Rainwater"] based on optimal watering method for this crop,
-        "soilType": one of ["Loamy", "Sandy", "Clayey", "Black Cotton", "Red", "Alluvial"] based on ideal soil conditions,
-        "previousCropRecommendation": "recommended previous crop for optimal crop rotation with scientific reasoning",
-        "fieldLocation": {
-          "latitude": null,
-          "longitude": null
-        },
-        "notes": "provide 2-3 sentences with essential growing tips, disease prevention, and best practices specific to this crop",
-        "initialCost": {
-          "amount": realistic estimated initial cost per acre in dollars (number only) based on current agricultural data,
-          "category": most appropriate category from ["seeds", "fertilizer", "pesticide", "labor", "equipment"],
-          "description": "brief detailed description of what initial expenses typically cover for this crop"
-        }
-      }
-      
-      Return ONLY valid JSON with no formatting issues, no extra text, markdown or code blocks.`;
-      // Add timeout for API request
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 30000); // 30-second timeout
+      // Simulate network delay to maintain premium UX of "AI generation"
+      await new Promise(resolve => setTimeout(resolve, 800));
 
-      // Variable to store the crop data from AI
-      let cropData;
+      // Fetch intelligent crop defaults from our static offline knowledge base
+      // Passes the current language to automatically get Tamil translations if active
+      const kbData = getCropDetailsFromKB(cropName, i18n.language);
 
-      try {
-        const response = await fetch(GEMINI_API_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }],
-            generationConfig: {
-              temperature: 0.2, // Lower temperature for more focused/precise responses
-              topP: 0.8,
-              topK: 40
-            }
-          }),
-          signal: controller.signal
-        });
-
-        clearTimeout(timeoutId);
-
-        if (!response.ok) {
-          console.error("API error response:", response.status, response.statusText);
-          throw new Error(`API error: ${response.status}`);
-        }
-
-        const data = await response.json();
-        const geminiText = data.candidates?.[0]?.content?.parts?.[0]?.text || "";
-
-        if (!geminiText) {
-          throw new Error("Empty response from AI service");
-        }
-        try {
-          // First try direct JSON parsing
-          cropData = JSON.parse(geminiText);
-        } catch (err) {
-          // Try to extract JSON from response if it contains additional text
-          const match = geminiText.match(/\{[\s\S]*\}/);
-          if (match) {
-            try {
-              cropData = JSON.parse(match[0]);
-            } catch (innerErr) {
-              console.error("JSON extraction failed:", innerErr);
-              throw new Error("Failed to parse AI response");
-            }
-          } else {
-            console.error("No JSON pattern found in response");
-            throw new Error("Invalid response format from AI service");
-          }
-        }
-      } catch (fetchError) {
-        if (fetchError.name === 'AbortError') {
-          throw new Error("Request timed out. Please try again.");
-        }
-        throw fetchError;
-      }
+      // Structure it to match the expected format
+      const cropData = {
+        name: cropName,
+        variety: kbData.variety,
+        status: "Growing",
+        growthDays: kbData.growthDays,
+        seedSource: kbData.seedSource,
+        irrigationType: kbData.irrigationType,
+        soilType: kbData.soilType,
+        previousCropRecommendation: kbData.previousCropRecommendation,
+        fieldLocation: { latitude: null, longitude: null },
+        notes: kbData.notes,
+        initialCost: kbData.initialCost
+      };
 
       // Generate planting and harvest dates
       const currentDate = new Date();
       const plantingDate = currentDate.toISOString().split('T')[0];
 
       const harvestDate = new Date(currentDate);
-      harvestDate.setDate(currentDate.getDate() + (cropData.growthDays || 90)); // Default to 90 days if not specified
+      harvestDate.setDate(currentDate.getDate() + (cropData.growthDays || 90));
 
       // Set the form data with the generated information
       setFormData({
@@ -256,7 +194,7 @@ const CropModal = ({ isOpen, onClose, onAddCrop, loading, preloadedCropDetails, 
         growthDays: cropData.growthDays?.toString() || '',
         seedSource: cropData.seedSource || '',
         irrigationType: cropData.irrigationType || 'Drip',
-        location: formData.location || '',  // Keep existing location if available
+        location: formData.location || '',
         soilType: cropData.soilType || 'Loamy',
         previousCrop: cropData.previousCropRecommendation || '',
         notes: cropData.notes || '',
@@ -269,9 +207,9 @@ const CropModal = ({ isOpen, onClose, onAddCrop, loading, preloadedCropDetails, 
 
       return cropData;
     } catch (error) {
-      console.error("Gemini API failed, using fallback mock data:", error);
+      console.error("Knowledge base fetch failed, using fallback mock data:", error);
       
-      // Fallback data when API key is missing or invalid
+      // Ultimate fallback data (should rarely hit this now)
       const mockCropData = {
         name: cropName,
         variety: "Standard Hybrid",

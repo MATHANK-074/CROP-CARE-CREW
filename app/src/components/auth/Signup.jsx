@@ -212,8 +212,8 @@ const Signup = () => {
           <Link to="/">
             <div className="flex items-center">
               <div>
-                <span className="font-bold text-2xl text-green-600">Agri</span>
-                <span className="font-bold text-2xl text-yellow-500">Tech</span>
+                <span className="font-bold text-2xl text-green-600">Krish Care</span>
+                <span className="font-bold text-2xl text-yellow-500"> 360</span>
               </div>
             </div>
           </Link>
@@ -225,7 +225,7 @@ const Signup = () => {
         <div className="w-full md:w-1/2 flex flex-col items-center md:items-start order-2 md:order-1">
           <div className="mb-4 text-center md:text-left">
             <h1 className="text-3xl md:text-4xl font-bold leading-tight mb-2">
-              Join the <span className="text-green-600">AgriTech</span> Community
+              Join the <span className="text-green-600">Krish Care 360</span> Community
             </h1>
             <p className="text-md text-gray-600 max-w-md mb-4">
               Sign up to access AI-powered tools for plant disease detection, personalized crop recommendations, and real-time market data.
@@ -247,7 +247,7 @@ const Signup = () => {
                 <FaUserPlus className="text-green-600" /> Complete Your Registration
               </h3>
               <p className="text-sm text-gray-600 mb-4">
-                We need a few more details to create your AgriTech account.
+                We need a few more details to create your Krish Care 360 account.
               </p>
               <form onSubmit={handleOauthRegister} className="space-y-4">
                 <div>

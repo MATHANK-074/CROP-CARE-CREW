@@ -300,6 +300,9 @@ const Profile = () => {
       localStorage.setItem('userEmail', formData.email);
       localStorage.setItem('notificationsEnabled', formData.notificationsEnabled.toString());
       localStorage.setItem('i18nextLng', formData.preferredLanguage);
+      if (formData.location) {
+        localStorage.setItem('userCityName', formData.location);
+      }
 
       // Save profile image to localStorage if it's a data URL
       if (profileImage && profileImage.startsWith('data:')) {

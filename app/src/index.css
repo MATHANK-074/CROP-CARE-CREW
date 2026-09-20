@@ -2,6 +2,35 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  :root {
+    /* Professional Emerald/Slate Palette */
+    --color-primary: 5, 150, 105; /* emerald-600 */
+    --color-primary-hover: 4, 120, 87; /* emerald-700 */
+    
+    --color-surface: 255, 255, 255;
+    --color-background: 248, 250, 252; /* slate-50 */
+    
+    --color-text-main: 15, 23, 42; /* slate-900 */
+    --color-text-muted: 71, 85, 105; /* slate-600 */
+    --color-border: 226, 232, 240; /* slate-200 */
+    
+    /* Elegant Shadows */
+    --shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 10px 25px -5px rgba(0, 0, 0, 0.08);
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 6px -1px rgba(0, 0, 0, 0.04);
+  }
+}
+
+/* Base styles for premium typography */
+body {
+  color: rgb(var(--color-text-main));
+  background-color: rgb(var(--color-background));
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
 /* Custom scrollbar styles for modern UI */
 @layer utilities {
   .scrollbar-thin {

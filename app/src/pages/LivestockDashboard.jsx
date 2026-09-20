@@ -8,10 +8,14 @@ import {
 import LivestockCalendar from '../components/livestock/LivestockCalendar';
 import FeedOptimizationDashboard from '../components/livestock/FeedOptimizationDashboard';
 import ReproductiveDashboard from './ReproductiveDashboard';
+<<<<<<< HEAD
 import MilkAnalyticsDashboard from '../components/livestock/MilkAnalyticsDashboard';
 import FarmAssetDashboard from '../components/livestock/FarmAssetDashboard';
 import AlertCenter from '../components/livestock/AlertCenter';
 import IntelligenceDashboard from './IntelligenceDashboard';
+=======
+import PLFAnalyticsDashboard from '../components/livestock/PLFAnalyticsDashboard';
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 
 const buildApiUrl = (path) => {
   return `${import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000'}/api${path}`;
@@ -19,7 +23,7 @@ const buildApiUrl = (path) => {
 
 const LivestockDashboard = () => {
   const { t } = useTranslation();
-  const [stats, setStats] = useState({ totalAnimals: 0, milkingCows: 0, pregnantCows: 0, calves: 0 });
+  const [stats, setStats] = useState({ totalAnimals: 0, milkingCows: 0, pregnantCows: 0, poultryFlocks: 0, calves: 0 });
   const [alerts, setAlerts] = useState({ deliveries: [], heatChecks: [], medical: [] });
   const [livestockList, setLivestockList] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -31,10 +35,15 @@ const LivestockDashboard = () => {
   const [selectedAnimal, setSelectedAnimal] = useState(null);
   
   const initialAnimalState = { 
+<<<<<<< HEAD
     tagId: '', category: 'Cow', breed: '', gender: 'Female', 
     status: 'Growing', weight: '', birthWeight: '', currentWeight: '', source: 'Purchased',
     motherTagId: '', fatherTagId: '', birthDate: '',
     ageNumber: '', ageUnit: 'Years', buyingPrice: '', expectedDeliveryDate: '' 
+=======
+    tagId: '', species: 'Cattle', trackingType: 'Individual', flockSize: 1, category: 'Cow', breed: '', gender: 'Female', 
+    status: 'Growing', weight: '', ageNumber: '', ageUnit: 'Years', buyingPrice: '', expectedDeliveryDate: '' 
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
   };
   const [newAnimal, setNewAnimal] = useState(initialAnimalState);
   const [editAnimal, setEditAnimal] = useState(initialAnimalState);
@@ -71,6 +80,7 @@ const LivestockDashboard = () => {
     }
   };
   
+<<<<<<< HEAD
   const handleImageUpload = async (e) => {
     if (!selectedAnimal || !e.target.files[0]) return;
     const file = e.target.files[0];
@@ -103,9 +113,13 @@ const LivestockDashboard = () => {
 
   // Tabs: 'assets', 'herd', 'feed', 'finance'
   const [activeTab, setActiveTab] = useState('assets');
+=======
+  // Tabs: 'herd', 'feed', 'reproductive', 'analytics'
+  const [activeTab, setActiveTab] = useState('herd');
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 
   // Filtering states
-  const [filterType, setFilterType] = useState('All'); // 'All', 'Milking', 'Pregnant', 'Calf'
+  const [filterType, setFilterType] = useState('All'); // 'All', 'Milking', 'Pregnant', 'Poultry'
   const [searchQuery, setSearchQuery] = useState('');
 
   useEffect(() => {
@@ -354,7 +368,7 @@ const LivestockDashboard = () => {
     // 2. Metric Card Filter
     if (filterType === 'Milking') return animal.status === 'Milking';
     if (filterType === 'Pregnant') return animal.status === 'Pregnant';
-    if (filterType === 'Calf') return animal.category === 'Calf';
+    if (filterType === 'Poultry') return animal.species === 'Poultry';
     return true; // 'All'
   });
 
@@ -375,6 +389,7 @@ const LivestockDashboard = () => {
       </div>
 
       {/* TABS */}
+<<<<<<< HEAD
       <div className="flex border-b overflow-x-auto whitespace-nowrap bg-white sticky top-0 z-10 px-4">
           <button onClick={() => setActiveTab('assets')} className={`px-4 py-4 font-bold flex items-center transition-colors ${activeTab === 'assets' ? 'text-green-600 border-b-2 border-green-600 bg-green-50' : 'text-gray-500 hover:text-green-600'}`}>
             <FaBuilding className="mr-2" /> {t('Farm Assets', 'Farm Assets')}
@@ -406,6 +421,34 @@ const LivestockDashboard = () => {
       {activeTab === 'alerts' && (
         <AlertCenter />
       )}
+=======
+      <div className="flex space-x-4 mb-8 border-b border-gray-200">
+        <button 
+          onClick={() => setActiveTab('herd')}
+          className={`pb-3 px-4 font-medium text-lg flex items-center transition-colors border-b-2 ${activeTab === 'herd' ? 'border-green-600 text-green-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+        >
+          <FaCow className="mr-2" /> {t('livestock.tab_herd', 'Herd Directory')}
+        </button>
+        <button 
+          onClick={() => setActiveTab('feed')}
+          className={`pb-3 px-4 font-medium text-lg flex items-center transition-colors border-b-2 ${activeTab === 'feed' ? 'border-green-600 text-green-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+        >
+          <FaLeaf className="mr-2" /> {t('livestock.tab_feed', 'Feed Management')}
+        </button>
+        <button 
+          onClick={() => setActiveTab('reproductive')}
+          className={`pb-3 px-4 font-medium text-lg flex items-center transition-colors border-b-2 ${activeTab === 'reproductive' ? 'border-green-600 text-green-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+        >
+          <FaBabyCarriage className="mr-2" /> {t('livestock.tab_reproductive', 'Reproductive AI')}
+        </button>
+        <button 
+          onClick={() => setActiveTab('analytics')}
+          className={`pb-3 px-4 font-medium text-lg flex items-center transition-colors border-b-2 ${activeTab === 'analytics' ? 'border-green-600 text-green-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+        >
+          <FaChartLine className="mr-2" /> PLF Analytics
+        </button>
+      </div>
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 
       {activeTab === 'feed' && (
         <FeedOptimizationDashboard />
@@ -415,6 +458,7 @@ const LivestockDashboard = () => {
         <ReproductiveDashboard />
       )}
 
+<<<<<<< HEAD
       {activeTab === 'milk_analytics' && (
         <MilkAnalyticsDashboard />
       )}
@@ -423,6 +467,10 @@ const LivestockDashboard = () => {
         <div className="mt-4">
           <IntelligenceDashboard />
         </div>
+=======
+      {activeTab === 'analytics' && (
+        <PLFAnalyticsDashboard />
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
       )}
 
       {activeTab === 'herd' && (
@@ -476,15 +524,21 @@ const LivestockDashboard = () => {
                 </div>
               </div>
               <div 
-                onClick={() => setFilterType('Calf')}
-                className={`bg-white rounded-xl p-6 shadow-sm border cursor-pointer transition-all hover:shadow-md flex items-center ${filterType === 'Calf' ? 'border-yellow-500 ring-2 ring-yellow-200' : 'border-gray-100'}`}
+                onClick={() => setFilterType('Poultry')}
+                className={`bg-white rounded-xl p-6 shadow-sm border cursor-pointer transition-all hover:shadow-md flex items-center ${filterType === 'Poultry' ? 'border-yellow-500 ring-2 ring-yellow-200' : 'border-gray-100'}`}
               >
                 <div className="p-4 rounded-full bg-yellow-100 text-yellow-600 mr-4">
-                  <FaCow size={20} />
+                  <FaLeaf size={20} />
                 </div>
+<<<<<<< HEAD
                 <div className="overflow-visible">
                   <p className="text-gray-500 text-sm">{t('livestock.calves', 'Calves')}</p>
                   <h3 className="text-2xl font-bold text-gray-800">{stats.calves}</h3>
+=======
+                <div>
+                  <p className="text-gray-500 text-sm">Poultry Flocks</p>
+                  <h3 className="text-2xl font-bold text-gray-800">{stats.poultryFlocks}</h3>
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
                 </div>
               </div>
             </div>
@@ -516,6 +570,7 @@ const LivestockDashboard = () => {
                     ) : (
                       filteredLivestock.map((animal) => (
                         <tr key={animal._id} className="border-b border-gray-50 hover:bg-gray-50 transition-colors">
+<<<<<<< HEAD
                           <td className="p-4 font-medium text-gray-800 flex items-center min-w-[150px] whitespace-nowrap">
                             {animal.profile_img ? (
                               <img src={animal.profile_img} alt={animal.tagId} className="w-10 h-10 rounded-full object-cover mr-3 border border-gray-200" />
@@ -527,6 +582,12 @@ const LivestockDashboard = () => {
                             <div>
                               {animal.tagId}
                               <div className="text-xs text-gray-500 whitespace-nowrap">{animal.category} • {animal.breed || 'Mixed'}</div>
+=======
+                          <td className="p-4 font-medium text-gray-800">
+                            {animal.tagId}
+                            <div className="text-xs text-gray-500">
+                              {animal.species === 'Poultry' ? `Flock of ${animal.flockSize}` : 'Individual'} • {animal.category} • {animal.breed || 'Mixed'}
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
                             </div>
                           </td>
                           <td className="p-4 text-sm text-gray-600">
@@ -669,10 +730,20 @@ const LivestockDashboard = () => {
             <form onSubmit={handleAddAnimal} className="space-y-4">
               <div className="grid grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_tag_id', 'Tag ID / Name')}</label>
-                  <input required type="text" value={newAnimal.tagId} onChange={e => setNewAnimal({...newAnimal, tagId: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50" placeholder={t('livestock.modal_tag_ph', 'e.g. COW-001')} />
+                  <label className="block text-sm font-medium text-gray-700 mb-1">Species</label>
+                  <select 
+                    value={newAnimal.species} 
+                    onChange={e => setNewAnimal({...newAnimal, species: e.target.value, trackingType: e.target.value === 'Poultry' ? 'Flock' : 'Individual', category: e.target.value === 'Poultry' ? 'Chicken (Layers)' : 'Cow', status: e.target.value === 'Poultry' ? 'Growing' : 'Growing'})} 
+                    className="w-full p-2 border rounded-lg bg-gray-50"
+                  >
+                    <option value="Cattle">Cattle</option>
+                    <option value="Poultry">Poultry</option>
+                    <option value="Goat">Goat</option>
+                    <option value="Sheep">Sheep</option>
+                  </select>
                 </div>
                 <div>
+<<<<<<< HEAD
                   <label className="block text-sm font-medium text-gray-700 mb-1">Gender</label>
                   <select value={newAnimal.gender} onChange={e => setNewAnimal({...newAnimal, gender: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50">
                     <option value="Female">Female</option>
@@ -680,10 +751,60 @@ const LivestockDashboard = () => {
                     <option value="Mixed">Mixed (Flock)</option>
                   </select>
                 </div>
+=======
+                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_tag_id', 'Tag ID / Flock Name')}</label>
+                  <input required type="text" value={newAnimal.tagId} onChange={e => setNewAnimal({...newAnimal, tagId: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50" placeholder={newAnimal.species === 'Poultry' ? 'e.g. Flock-A' : 'e.g. COW-001'} />
+                </div>
+              </div>
+
+              {newAnimal.trackingType === 'Flock' && (
+                <div className="grid grid-cols-2 gap-4">
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Flock Size</label>
+                    <input type="number" min="1" value={newAnimal.flockSize} onChange={e => setNewAnimal({...newAnimal, flockSize: parseInt(e.target.value) || 1})} className="w-full p-2 border rounded-lg bg-gray-50" placeholder="e.g. 500" />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 mb-1">Gender</label>
+                    <select value={newAnimal.gender} onChange={e => setNewAnimal({...newAnimal, gender: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50">
+                      <option value="Female">All Female (Layers)</option>
+                      <option value="Male">All Male</option>
+                      <option value="Mixed">Mixed (Broilers)</option>
+                    </select>
+                  </div>
+                </div>
+              )}
+
+              <div className="grid grid-cols-2 gap-4">
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_category', 'Category')}</label>
+                  <select value={newAnimal.category} onChange={e => setNewAnimal({...newAnimal, category: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50">
+                    {newAnimal.species === 'Poultry' ? (
+                      <>
+                        <option value="Chicken (Layers)">Chicken (Layers)</option>
+                        <option value="Chicken (Broilers)">Chicken (Broilers)</option>
+                        <option value="Ducks">Ducks</option>
+                        <option value="Turkeys">Turkeys</option>
+                      </>
+                    ) : (
+                      <>
+                        <option value="Cow">{t('livestock.modal_cat_cow', 'Cow')}</option>
+                        <option value="Buffalo">{t('livestock.modal_cat_buffalo', 'Buffalo')}</option>
+                        <option value="Calf">{t('livestock.modal_cat_calf', 'Calf')}</option>
+                        <option value="Bull">{t('livestock.modal_cat_bull', 'Bull')}</option>
+                      </>
+                    )}
+                  </select>
+                </div>
+                <div>
+                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_breed', 'Breed')}</label>
+                  <input type="text" value={newAnimal.breed} onChange={e => setNewAnimal({...newAnimal, breed: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50" placeholder={newAnimal.species === 'Poultry' ? 'e.g. Leghorn' : 'e.g. Jersey'} />
+                </div>
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
               </div>
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
+<<<<<<< HEAD
                   <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_age', 'Age / DOB')}</label>
                   <div className="flex space-x-2">
                     <input type="date" value={newAnimal.birthDate} onChange={e => setNewAnimal({...newAnimal, birthDate: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50 text-sm" title="Date of Birth" />
@@ -693,6 +814,15 @@ const LivestockDashboard = () => {
                     <select value={newAnimal.ageUnit} onChange={e => setNewAnimal({...newAnimal, ageUnit: e.target.value})} className="w-1/3 p-2 border rounded-lg bg-gray-50 text-sm">
                       <option value="Years">{t('livestock.modal_age_years', 'Yrs')}</option>
                       <option value="Months">{t('livestock.modal_age_months', 'Mos')}</option>
+=======
+                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_age', 'Average Age')}</label>
+                  <div className="flex space-x-2">
+                    <input type="number" min="0" value={newAnimal.ageNumber} onChange={e => setNewAnimal({...newAnimal, ageNumber: e.target.value})} className="w-2/3 p-2 border rounded-lg bg-gray-50" placeholder="e.g. 3" />
+                    <select value={newAnimal.ageUnit} onChange={e => setNewAnimal({...newAnimal, ageUnit: e.target.value})} className="w-1/3 p-2 border rounded-lg bg-gray-50">
+                      <option value="Years">{t('livestock.modal_age_years', 'Years')}</option>
+                      <option value="Months">{t('livestock.modal_age_months', 'Months')}</option>
+                      {newAnimal.species === 'Poultry' && <option value="Weeks">Weeks</option>}
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
                     </select>
                   </div>
                 </div>
@@ -707,6 +837,7 @@ const LivestockDashboard = () => {
 
               <div className="grid grid-cols-2 gap-4">
                 <div>
+<<<<<<< HEAD
                   <label className="block text-sm font-medium text-gray-700 mb-1">Source & Parents</label>
                   <select value={newAnimal.source} onChange={e => {
                     const source = e.target.value;
@@ -753,21 +884,35 @@ const LivestockDashboard = () => {
               <div className="grid grid-cols-2 gap-4">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_price', 'Buying Price (₹)')}</label>
+=======
+                  <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_price', 'Buying Price / Investment (₹)')}</label>
+>>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
                   <input type="number" value={newAnimal.buyingPrice} onChange={e => setNewAnimal({...newAnimal, buyingPrice: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50" placeholder={t('livestock.modal_price_ph', 'e.g. 45000')} />
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-1">{t('livestock.modal_status', 'Current Status')}</label>
                   <select value={newAnimal.status} onChange={e => setNewAnimal({...newAnimal, status: e.target.value})} className="w-full p-2 border rounded-lg bg-gray-50">
-                    <option value="Growing">{t('livestock.modal_stat_growing', 'Growing')}</option>
-                    <option value="Milking">{t('livestock.modal_stat_milking', 'Milking')}</option>
-                    <option value="Pregnant">{t('livestock.modal_stat_pregnant', 'Pregnant')}</option>
-                    <option value="Dry">{t('livestock.modal_stat_dry', 'Dry')}</option>
+                    {newAnimal.species === 'Poultry' ? (
+                      <>
+                        <option value="Growing">Growing (Chicks)</option>
+                        <option value="Laying">Laying</option>
+                        <option value="Brooding">Brooding</option>
+                        <option value="Molting">Molting</option>
+                      </>
+                    ) : (
+                      <>
+                        <option value="Growing">{t('livestock.modal_stat_growing', 'Growing')}</option>
+                        <option value="Milking">{t('livestock.modal_stat_milking', 'Milking')}</option>
+                        <option value="Pregnant">{t('livestock.modal_stat_pregnant', 'Pregnant')}</option>
+                        <option value="Dry">{t('livestock.modal_stat_dry', 'Dry')}</option>
+                      </>
+                    )}
                   </select>
                 </div>
               </div>
 
               {/* Dynamic Field: If bought pregnant, ask for expected delivery */}
-              {newAnimal.status === 'Pregnant' && (
+              {newAnimal.status === 'Pregnant' && newAnimal.species !== 'Poultry' && (
                 <div className="p-4 bg-purple-50 rounded-lg border border-purple-100">
                   <label className="block text-sm font-medium text-purple-800 mb-1">{t('livestock.modal_expected_delivery', 'Expected Delivery Date')}</label>
                   <p className="text-xs text-purple-600 mb-2">{t('livestock.modal_expected_delivery_desc', 'Since this cow is already pregnant, when is it due?')}</p>
