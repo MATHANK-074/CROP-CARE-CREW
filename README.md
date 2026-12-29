@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/readme/hero-banner.svg" alt="KrishiGuard — Intelligent Agriculture. Empowered Farmers." width="100%" />
+<img src="docs/assets/readme/hero-banner.png" alt="KrishiGuard — Intelligent Agriculture. Empowered Farmers." width="100%" />
 
 <br />
 <br />
@@ -53,27 +53,39 @@ Smallholder farmers across Tamil Nadu and India face fragmented agricultural wor
 
 ## Application Showcase
 
-Real runtime screenshots captured from the KrishiGuard Expo mobile application (additional screens such as Authentication, Crop Suitability, Disease Detection, Soil Intelligence, Livestock, and Tasks are in progress for gallery capture):
+Real runtime screenshots captured from the KrishiGuard mobile application (click any image to view full resolution):
 
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="25%">
-      <img src="docs/assets/readme/screenshots/home_dashboard.png" alt="KrishiGuard Home Dashboard" width="210" /><br />
+    <td align="center" width="33%">
+      <a href="docs/assets/readme/screenshots/home_dashboard.jpg">
+        <img src="docs/assets/readme/screenshots/home_dashboard.jpg" alt="KrishiGuard Home Dashboard" width="240" />
+      </a><br />
       <sub><b>Home Dashboard</b></sub>
     </td>
-    <td align="center" width="25%">
-      <img src="docs/assets/readme/screenshots/market_intelligence.png" alt="KrishiGuard Market Intelligence — Erode District" width="210" /><br />
+    <td align="center" width="33%">
+      <a href="docs/assets/readme/screenshots/my_farm.jpg">
+        <img src="docs/assets/readme/screenshots/my_farm.jpg" alt="KrishiGuard My Farm" width="240" />
+      </a><br />
+      <sub><b>My Farm</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="docs/assets/readme/screenshots/market_intelligence.jpg">
+        <img src="docs/assets/readme/screenshots/market_intelligence.jpg" alt="KrishiGuard Market Intelligence — Erode" width="240" />
+      </a><br />
       <sub><b>Market Intelligence</b></sub>
     </td>
-    <td align="center" width="25%">
-      <img src="docs/assets/readme/screenshots/ai_assistant_en.png" alt="KrishiGuard AI Assistant (English)" width="210" /><br />
-      <sub><b>AI Assistant (English)</b></sub>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="docs/assets/readme/screenshots/ai_assistant.jpg">
+        <img src="docs/assets/readme/screenshots/ai_assistant.jpg" alt="KrishiGuard AI Farm Assistant" width="240" />
+      </a><br />
+      <sub><b>AI Farm Assistant</b></sub>
     </td>
-    <td align="center" width="25%">
-      <img src="docs/assets/readme/screenshots/ai_assistant_ta.png" alt="KrishiGuard AI Assistant (Tamil)" width="210" /><br />
-      <sub><b>AI Assistant (Tamil)</b></sub>
-    </td>
+    <td align="center" width="33%"></td>
+    <td align="center" width="33%"></td>
   </tr>
 </table>
 </div>
