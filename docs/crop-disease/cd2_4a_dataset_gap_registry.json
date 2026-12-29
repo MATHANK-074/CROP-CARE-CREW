@@ -1,0 +1,267 @@
+{
+  "phase": "CD2.4A",
+  "status": "PLAN_ONLY_NO_DOWNLOADS_EXECUTED",
+  "storageCheck": {
+    "drive": "E:",
+    "freeSpaceGB": 4.46,
+    "minimumReserveGB": 3.0,
+    "estimatedHeadroomGB": 1.46,
+    "estimatedPotatoPilotExpansionMB": 320,
+    "estimatedNegativeExpansionMB": 120,
+    "note": "Potato pilot + 200-image negative expansion (~440 MB total at compressed/resized field JPEG) fits comfortably within 1.46 GB headroom while keeping >4.0 GB free on E:."
+  },
+  "planningTargetsPerEvaluatedClass": {
+    "trainingTargetOriginalImages": "150-300",
+    "calibrationTargetImages": 50,
+    "freshIndependentHoldoutTargetImages": 100,
+    "note": "Planning targets for initial supervised pilot, not proof of statistical sufficiency."
+  },
+  "cropDatasetGaps": {
+    "potato": {
+      "pilotPriority": "PRIORITY_1_FIRST_PILOT",
+      "classes": {
+        "potato:healthy": {
+          "existingReference": 20,
+          "existingCalibration": 19,
+          "existingHistoricalFinalTest": 60,
+          "existingTotal": 99,
+          "verifiedLabelCount": 99,
+          "trainingOverlapStatus": "independent",
+          "additionalTrainingRequired": "111-261 (beyond 39 ref+cal, or re-partition + collect 150+ new)",
+          "additionalCalibrationRequired": 31,
+          "freshIndependentTestRequired": 100
+        },
+        "potato:early_blight_fungi": {
+          "existingReference": 19,
+          "existingCalibration": 20,
+          "existingHistoricalFinalTest": 58,
+          "existingTotal": 97,
+          "verifiedLabelCount": 97,
+          "trainingOverlapStatus": "independent (note: source label is 'Fungi' in Shabrina et al. 2024)",
+          "additionalTrainingRequired": "111-261",
+          "additionalCalibrationRequired": 30,
+          "freshIndependentTestRequired": 100
+        },
+        "potato:late_blight": {
+          "existingReference": 18,
+          "existingCalibration": 20,
+          "existingHistoricalFinalTest": 59,
+          "existingTotal": 97,
+          "verifiedLabelCount": 97,
+          "trainingOverlapStatus": "independent",
+          "additionalTrainingRequired": "112-262",
+          "additionalCalibrationRequired": 30,
+          "freshIndependentTestRequired": 100
+        },
+        "potato:pest_damage": {
+          "existingReference": 10,
+          "existingCalibration": 10,
+          "existingHistoricalFinalTest": 20,
+          "existingTotal": 40,
+          "verifiedLabelCount": 40,
+          "trainingOverlapStatus": "independent",
+          "additionalTrainingRequired": "130-280 (if promoted from unsupported/OOD to supported class; otherwise route to negative/pest_damage)",
+          "additionalCalibrationRequired": 40,
+          "freshIndependentTestRequired": 100
+        }
+      },
+      "verifiedCandidateSources": [
+        {
+          "name": "Project-AgML/potato_leaf_disease_classification (Shabrina et al., 2024, Data in Brief)",
+          "license": "CC BY 4.0",
+          "status": "VERIFIED_IN_CD2_3B (3,076 total source images available; only 333 used so far)"
+        },
+        {
+          "name": "Mendeley Potato Leaf Disease Dataset in Uncontrolled Environments (PLDD-UP / DOI: 10.17632/3j...)",
+          "license": "CC BY 4.0 (verify per-record before download)",
+          "status": "CANDIDATE_FOR_FRESH_HOLDOUT"
+        }
+      ]
+    },
+    "tomato": {
+      "pilotPriority": "DEFERRED_PENDING_INDEPENDENT_FIELD_DATA",
+      "classes": {
+        "tomato:healthy": {
+          "existingReference": 25,
+          "existingCalibration": 25,
+          "existingHistoricalFinalTest": 8,
+          "existingTotal": 58,
+          "verifiedLabelCount": 0,
+          "trainingOverlapStatus": "potential_overlap_with_leafnet",
+          "additionalTrainingRequired": "150-300 from independent non-PlantDoc field source",
+          "additionalCalibrationRequired": 50,
+          "freshIndependentTestRequired": 100
+        },
+        "tomato:early_blight": {
+          "existingReference": 24,
+          "existingCalibration": 25,
+          "existingHistoricalFinalTest": 9,
+          "existingTotal": 58,
+          "verifiedLabelCount": 0,
+          "trainingOverlapStatus": "potential_overlap_with_leafnet",
+          "additionalTrainingRequired": "150-300 from independent non-PlantDoc field source",
+          "additionalCalibrationRequired": 50,
+          "freshIndependentTestRequired": 100
+        },
+        "tomato:late_blight": {
+          "existingReference": 25,
+          "existingCalibration": 23,
+          "existingHistoricalFinalTest": 10,
+          "existingTotal": 58,
+          "verifiedLabelCount": 0,
+          "trainingOverlapStatus": "potential_overlap_with_leafnet",
+          "additionalTrainingRequired": "150-300 from independent non-PlantDoc field source",
+          "additionalCalibrationRequired": 50,
+          "freshIndependentTestRequired": 100
+        },
+        "tomato:bacterial_spot": {
+          "existingReference": 25,
+          "existingCalibration": 24,
+          "existingHistoricalFinalTest": 9,
+          "existingTotal": 58,
+          "verifiedLabelCount": 0,
+          "trainingOverlapStatus": "potential_overlap_with_leafnet",
+          "additionalTrainingRequired": "150-300 from independent non-PlantDoc field source",
+          "additionalCalibrationRequired": 50,
+          "freshIndependentTestRequired": 100
+        }
+      },
+      "verifiedCandidateSources": [
+        {
+          "name": "FieldPlant (Moupojou et al., 2023)",
+          "license": "CC BY 4.0 (verify repository & bounding-box crop extraction)",
+          "status": "CANDIDATE_REQUIRES_SOURCE_VERIFICATION"
+        }
+      ]
+    },
+    "brinjal": {
+      "pilotPriority": "DEFERRED_INSUFFICIENT_CLASS_COVERAGE_AND_SYSTEMIC_WILT_LIMITATION",
+      "classes": {
+        "brinjal:healthy": {
+          "existingReference": 6,
+          "existingCalibration": 10,
+          "existingHistoricalFinalTest": 26,
+          "existingTotal": 42,
+          "verifiedLabelCount": 42,
+          "trainingOverlapStatus": "independent",
+          "additionalTrainingRequired": "134-284",
+          "additionalCalibrationRequired": 40,
+          "freshIndependentTestRequired": 100
+        },
+        "brinjal:bacterial_wilt": {
+          "existingReference": 8,
+          "existingCalibration": 8,
+          "existingHistoricalFinalTest": 29,
+          "existingTotal": 45,
+          "verifiedLabelCount": 45,
+          "trainingOverlapStatus": "independent (systemic wilt not reliably separable from single leaf photos alone)",
+          "additionalTrainingRequired": "134-284 (or restrict from single-leaf classifier scope)",
+          "additionalCalibrationRequired": 42,
+          "freshIndependentTestRequired": 100
+        }
+      },
+      "verifiedCandidateSources": [
+        {
+          "name": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+          "license": "Verify dataset card before expanding",
+          "status": "ONLY_2_CLASSES_CURRENTLY_AVAILABLE"
+        }
+      ]
+    }
+  },
+  "negativeDatasetExpansionPlan": {
+    "existingNegativeCount": 11,
+    "existingSplits": {
+      "reference": 3,
+      "calibration": 4,
+      "final_test": 4
+    },
+    "proposedTotalTarget": 220,
+    "proposedSplitTargets": {
+      "calibration": 70,
+      "fresh_holdout_test": 150
+    },
+    "categories": [
+      {
+        "category": "soil",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Wikimedia Commons (CC0 / CC BY / CC BY-SA), OpenImages (CC BY 2.0)",
+        "verificationRequired": "Verify no green crop foliage in frame; verify license & SHA-256."
+      },
+      {
+        "category": "stones",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Wikimedia Commons, OpenImages",
+        "verificationRequired": "Field rocks/gravel; verify license."
+      },
+      {
+        "category": "human_hands",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Wikimedia Commons, OpenImages (hands without diseased leaves)",
+        "verificationRequired": "Ensure no target crop leaf present; verify license."
+      },
+      {
+        "category": "farming_equipment",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Wikimedia Commons (already 5 verified)",
+        "verificationRequired": "Verify license & SHA-256 dedup against existing 5."
+      },
+      {
+        "category": "weeds",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Wikimedia Commons, DeepWeeds (verify license)",
+        "verificationRequired": "Ensure non-Solanaceae weed species; verify license."
+      },
+      {
+        "category": "unsupported_crops",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "FieldPlant / Wikimedia Commons (maize, rice, banana, mango healthy leaves)",
+        "verificationRequired": "Confirm crop is outside Potato/Tomato/Brinjal scope."
+      },
+      {
+        "category": "unsupported_diseases",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "FieldPlant / AgML (e.g. cassava/maize/rice diseases)",
+        "verificationRequired": "Confirm disease & crop are outside supported labels."
+      },
+      {
+        "category": "pest_damage",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Project-AgML/potato_leaf_disease_classification ('Pest' class, 40 already verified)",
+        "verificationRequired": "Deduplicate against existing 40 Potato pest_damage images."
+      },
+      {
+        "category": "nutrient_deficiencies",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Wikimedia Commons / peer-reviewed CC BY 4.0 datasets (nitrogen/potassium chlorosis)",
+        "verificationRequired": "Confirm expert-verified deficiency label (not blight)."
+      },
+      {
+        "category": "poor_quality_plant_images",
+        "calibrationTarget": 7,
+        "testTarget": 15,
+        "totalTarget": 22,
+        "candidateSources": "Controlled blur/dark/overexposed transforms of calibration-only or Wikimedia images",
+        "verificationRequired": "Never derive from holdout test images; document synthetic degradation."
+      }
+    ]
+  }
+}

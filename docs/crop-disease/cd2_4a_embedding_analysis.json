@@ -1,0 +1,495 @@
+{
+  "referenceClassCounts": {
+    "brinjal:bacterial_wilt": 8,
+    "brinjal:healthy": 6,
+    "negative:farming_equipment": 1,
+    "negative:weeds": 2,
+    "potato:early_blight_fungi": 19,
+    "potato:healthy": 20,
+    "potato:late_blight": 18,
+    "potato:pest_damage": 10,
+    "tomato:bacterial_spot": 25,
+    "tomato:early_blight": 24,
+    "tomato:healthy": 25,
+    "tomato:late_blight": 25
+  },
+  "withinClassCosineSimilarityRef": {
+    "brinjal:bacterial_wilt": {
+      "count": 8,
+      "mean": 0.6332,
+      "std": 0.1405,
+      "min": 0.4152,
+      "max": 0.9501
+    },
+    "brinjal:healthy": {
+      "count": 6,
+      "mean": 0.8363,
+      "std": 0.0853,
+      "min": 0.7197,
+      "max": 0.9638
+    },
+    "negative:farming_equipment": {
+      "count": 1,
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "negative:weeds": {
+      "count": 2,
+      "mean": 0.444,
+      "std": 0.0,
+      "min": 0.444,
+      "max": 0.444
+    },
+    "potato:early_blight_fungi": {
+      "count": 19,
+      "mean": 0.651,
+      "std": 0.0904,
+      "min": 0.4014,
+      "max": 0.8449
+    },
+    "potato:healthy": {
+      "count": 20,
+      "mean": 0.7431,
+      "std": 0.0763,
+      "min": 0.5059,
+      "max": 0.93
+    },
+    "potato:late_blight": {
+      "count": 18,
+      "mean": 0.614,
+      "std": 0.1087,
+      "min": 0.3318,
+      "max": 0.8416
+    },
+    "potato:pest_damage": {
+      "count": 10,
+      "mean": 0.6372,
+      "std": 0.0621,
+      "min": 0.5032,
+      "max": 0.7627
+    },
+    "tomato:bacterial_spot": {
+      "count": 25,
+      "mean": 0.4907,
+      "std": 0.1428,
+      "min": 0.0651,
+      "max": 0.8092
+    },
+    "tomato:early_blight": {
+      "count": 24,
+      "mean": 0.5231,
+      "std": 0.1456,
+      "min": 0.057,
+      "max": 0.7985
+    },
+    "tomato:healthy": {
+      "count": 25,
+      "mean": 0.4422,
+      "std": 0.1562,
+      "min": 0.0671,
+      "max": 0.8367
+    },
+    "tomato:late_blight": {
+      "count": 25,
+      "mean": 0.5101,
+      "std": 0.1247,
+      "min": 0.1976,
+      "max": 0.8075
+    }
+  },
+  "classCentroidCosineSimilarityMatrix": {
+    "brinjal:bacterial_wilt": {
+      "brinjal:bacterial_wilt": 1.0,
+      "brinjal:healthy": 0.6263,
+      "negative:farming_equipment": 0.0202,
+      "negative:weeds": 0.2069,
+      "potato:early_blight_fungi": 0.4841,
+      "potato:healthy": 0.3875,
+      "potato:late_blight": 0.522,
+      "potato:pest_damage": 0.5216,
+      "tomato:bacterial_spot": 0.59,
+      "tomato:early_blight": 0.6269,
+      "tomato:healthy": 0.5107,
+      "tomato:late_blight": 0.6194
+    },
+    "brinjal:healthy": {
+      "brinjal:bacterial_wilt": 0.6263,
+      "brinjal:healthy": 1.0,
+      "negative:farming_equipment": -0.0317,
+      "negative:weeds": 0.2224,
+      "potato:early_blight_fungi": 0.3671,
+      "potato:healthy": 0.3916,
+      "potato:late_blight": 0.4503,
+      "potato:pest_damage": 0.4408,
+      "tomato:bacterial_spot": 0.4515,
+      "tomato:early_blight": 0.4212,
+      "tomato:healthy": 0.4038,
+      "tomato:late_blight": 0.44
+    },
+    "negative:farming_equipment": {
+      "brinjal:bacterial_wilt": 0.0202,
+      "brinjal:healthy": -0.0317,
+      "negative:farming_equipment": 1.0,
+      "negative:weeds": 0.0382,
+      "potato:early_blight_fungi": 0.0223,
+      "potato:healthy": -0.0187,
+      "potato:late_blight": 0.0067,
+      "potato:pest_damage": 0.0025,
+      "tomato:bacterial_spot": 0.0444,
+      "tomato:early_blight": 0.0171,
+      "tomato:healthy": 0.0189,
+      "tomato:late_blight": 0.0221
+    },
+    "negative:weeds": {
+      "brinjal:bacterial_wilt": 0.2069,
+      "brinjal:healthy": 0.2224,
+      "negative:farming_equipment": 0.0382,
+      "negative:weeds": 1.0,
+      "potato:early_blight_fungi": 0.1814,
+      "potato:healthy": 0.2104,
+      "potato:late_blight": 0.2368,
+      "potato:pest_damage": 0.1735,
+      "tomato:bacterial_spot": 0.1822,
+      "tomato:early_blight": 0.1779,
+      "tomato:healthy": 0.2265,
+      "tomato:late_blight": 0.229
+    },
+    "potato:early_blight_fungi": {
+      "brinjal:bacterial_wilt": 0.4841,
+      "brinjal:healthy": 0.3671,
+      "negative:farming_equipment": 0.0223,
+      "negative:weeds": 0.1814,
+      "potato:early_blight_fungi": 1.0,
+      "potato:healthy": 0.8665,
+      "potato:late_blight": 0.9369,
+      "potato:pest_damage": 0.9501,
+      "tomato:bacterial_spot": 0.8207,
+      "tomato:early_blight": 0.7937,
+      "tomato:healthy": 0.7152,
+      "tomato:late_blight": 0.8167
+    },
+    "potato:healthy": {
+      "brinjal:bacterial_wilt": 0.3875,
+      "brinjal:healthy": 0.3916,
+      "negative:farming_equipment": -0.0187,
+      "negative:weeds": 0.2104,
+      "potato:early_blight_fungi": 0.8665,
+      "potato:healthy": 1.0,
+      "potato:late_blight": 0.8406,
+      "potato:pest_damage": 0.8602,
+      "tomato:bacterial_spot": 0.6021,
+      "tomato:early_blight": 0.555,
+      "tomato:healthy": 0.6305,
+      "tomato:late_blight": 0.5807
+    },
+    "potato:late_blight": {
+      "brinjal:bacterial_wilt": 0.522,
+      "brinjal:healthy": 0.4503,
+      "negative:farming_equipment": 0.0067,
+      "negative:weeds": 0.2368,
+      "potato:early_blight_fungi": 0.9369,
+      "potato:healthy": 0.8406,
+      "potato:late_blight": 1.0,
+      "potato:pest_damage": 0.9272,
+      "tomato:bacterial_spot": 0.8027,
+      "tomato:early_blight": 0.7773,
+      "tomato:healthy": 0.6996,
+      "tomato:late_blight": 0.8016
+    },
+    "potato:pest_damage": {
+      "brinjal:bacterial_wilt": 0.5216,
+      "brinjal:healthy": 0.4408,
+      "negative:farming_equipment": 0.0025,
+      "negative:weeds": 0.1735,
+      "potato:early_blight_fungi": 0.9501,
+      "potato:healthy": 0.8602,
+      "potato:late_blight": 0.9272,
+      "potato:pest_damage": 1.0,
+      "tomato:bacterial_spot": 0.816,
+      "tomato:early_blight": 0.7961,
+      "tomato:healthy": 0.7438,
+      "tomato:late_blight": 0.798
+    },
+    "tomato:bacterial_spot": {
+      "brinjal:bacterial_wilt": 0.59,
+      "brinjal:healthy": 0.4515,
+      "negative:farming_equipment": 0.0444,
+      "negative:weeds": 0.1822,
+      "potato:early_blight_fungi": 0.8207,
+      "potato:healthy": 0.6021,
+      "potato:late_blight": 0.8027,
+      "potato:pest_damage": 0.816,
+      "tomato:bacterial_spot": 1.0,
+      "tomato:early_blight": 0.96,
+      "tomato:healthy": 0.7762,
+      "tomato:late_blight": 0.9315
+    },
+    "tomato:early_blight": {
+      "brinjal:bacterial_wilt": 0.6269,
+      "brinjal:healthy": 0.4212,
+      "negative:farming_equipment": 0.0171,
+      "negative:weeds": 0.1779,
+      "potato:early_blight_fungi": 0.7937,
+      "potato:healthy": 0.555,
+      "potato:late_blight": 0.7773,
+      "potato:pest_damage": 0.7961,
+      "tomato:bacterial_spot": 0.96,
+      "tomato:early_blight": 1.0,
+      "tomato:healthy": 0.7223,
+      "tomato:late_blight": 0.9243
+    },
+    "tomato:healthy": {
+      "brinjal:bacterial_wilt": 0.5107,
+      "brinjal:healthy": 0.4038,
+      "negative:farming_equipment": 0.0189,
+      "negative:weeds": 0.2265,
+      "potato:early_blight_fungi": 0.7152,
+      "potato:healthy": 0.6305,
+      "potato:late_blight": 0.6996,
+      "potato:pest_damage": 0.7438,
+      "tomato:bacterial_spot": 0.7762,
+      "tomato:early_blight": 0.7223,
+      "tomato:healthy": 1.0,
+      "tomato:late_blight": 0.7984
+    },
+    "tomato:late_blight": {
+      "brinjal:bacterial_wilt": 0.6194,
+      "brinjal:healthy": 0.44,
+      "negative:farming_equipment": 0.0221,
+      "negative:weeds": 0.229,
+      "potato:early_blight_fungi": 0.8167,
+      "potato:healthy": 0.5807,
+      "potato:late_blight": 0.8016,
+      "potato:pest_damage": 0.798,
+      "tomato:bacterial_spot": 0.9315,
+      "tomato:early_blight": 0.9243,
+      "tomato:healthy": 0.7984,
+      "tomato:late_blight": 1.0
+    }
+  },
+  "cropCentroidCosineSimilarityMatrix": {
+    "brinjal": {
+      "brinjal": 1.0,
+      "negative": 0.1991,
+      "potato": 0.5095,
+      "tomato": 0.6049
+    },
+    "negative": {
+      "brinjal": 0.1991,
+      "negative": 1.0,
+      "potato": 0.1814,
+      "tomato": 0.1967
+    },
+    "potato": {
+      "brinjal": 0.5095,
+      "negative": 0.1814,
+      "potato": 1.0,
+      "tomato": 0.7982
+    },
+    "tomato": {
+      "brinjal": 0.6049,
+      "negative": 0.1967,
+      "potato": 0.7982,
+      "tomato": 1.0
+    }
+  },
+  "referenceOutliersLowestCentroidSim": {
+    "brinjal:bacterial_wilt": [
+      {
+        "imageId": "brinjal_bacterial_wilt_reference_007",
+        "centroidSim": 0.6928,
+        "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+      },
+      {
+        "imageId": "brinjal_bacterial_wilt_reference_004",
+        "centroidSim": 0.8012,
+        "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+      },
+      {
+        "imageId": "brinjal_bacterial_wilt_reference_020",
+        "centroidSim": 0.8175,
+        "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+      }
+    ],
+    "brinjal:healthy": [
+      {
+        "imageId": "brinjal_healthy_reference_009",
+        "centroidSim": 0.9107,
+        "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+      },
+      {
+        "imageId": "brinjal_healthy_reference_020",
+        "centroidSim": 0.9221,
+        "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+      },
+      {
+        "imageId": "brinjal_healthy_reference_018",
+        "centroidSim": 0.9315,
+        "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi"
+      }
+    ],
+    "negative:farming_equipment": [
+      {
+        "imageId": "neg_farming_equipment_005",
+        "centroidSim": 1.0,
+        "source": "Wikimedia Commons"
+      }
+    ],
+    "negative:weeds": [
+      {
+        "imageId": "neg_weeds_005",
+        "centroidSim": 0.8497,
+        "source": "Wikimedia Commons"
+      },
+      {
+        "imageId": "neg_weeds_006",
+        "centroidSim": 0.8497,
+        "source": "Wikimedia Commons"
+      }
+    ],
+    "potato:early_blight_fungi": [
+      {
+        "imageId": "potato_early_blight_fungi_reference_003",
+        "centroidSim": 0.7024,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_early_blight_fungi_reference_007",
+        "centroidSim": 0.7055,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_early_blight_fungi_reference_020",
+        "centroidSim": 0.7178,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      }
+    ],
+    "potato:healthy": [
+      {
+        "imageId": "potato_healthy_reference_015",
+        "centroidSim": 0.7263,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_healthy_reference_003",
+        "centroidSim": 0.7974,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_healthy_reference_007",
+        "centroidSim": 0.8167,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      }
+    ],
+    "potato:late_blight": [
+      {
+        "imageId": "potato_late_blight_reference_009",
+        "centroidSim": 0.6492,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_late_blight_reference_004",
+        "centroidSim": 0.6623,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_late_blight_reference_018",
+        "centroidSim": 0.7275,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      }
+    ],
+    "potato:pest_damage": [
+      {
+        "imageId": "potato_pest_damage_reference_001",
+        "centroidSim": 0.7477,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_pest_damage_reference_003",
+        "centroidSim": 0.8023,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      },
+      {
+        "imageId": "potato_pest_damage_reference_005",
+        "centroidSim": 0.8089,
+        "source": "Project-AgML/potato_leaf_disease_classification"
+      }
+    ],
+    "tomato:bacterial_spot": [
+      {
+        "imageId": "tomato_bacterial_spot_reference_014",
+        "centroidSim": 0.3252,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_bacterial_spot_reference_016",
+        "centroidSim": 0.5314,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_bacterial_spot_reference_013",
+        "centroidSim": 0.5876,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      }
+    ],
+    "tomato:early_blight": [
+      {
+        "imageId": "tomato_early_blight_reference_013",
+        "centroidSim": 0.5117,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_early_blight_reference_003",
+        "centroidSim": 0.5229,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_early_blight_reference_022",
+        "centroidSim": 0.6406,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      }
+    ],
+    "tomato:healthy": [
+      {
+        "imageId": "tomato_healthy_reference_022",
+        "centroidSim": 0.4385,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_healthy_reference_011",
+        "centroidSim": 0.4967,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_healthy_reference_009",
+        "centroidSim": 0.5266,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      }
+    ],
+    "tomato:late_blight": [
+      {
+        "imageId": "tomato_late_blight_reference_015",
+        "centroidSim": 0.5565,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_late_blight_reference_013",
+        "centroidSim": 0.5811,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      },
+      {
+        "imageId": "tomato_late_blight_reference_016",
+        "centroidSim": 0.6037,
+        "source": "pratikkayal/PlantDoc-Dataset"
+      }
+    ]
+  },
+  "referenceLeaveOneOut1NNAgreement": 0.6444,
+  "calibrationPlantCount": 184,
+  "calibration1NNConditionAgreement": 0.6522,
+  "calibration3NNConditionAgreement": 0.663,
+  "calibrationCropMarginMeanCorrect": 0.6615,
+  "calibrationCropMarginMeanWrong": 0.0697
+}

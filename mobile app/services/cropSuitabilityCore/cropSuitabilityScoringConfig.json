@@ -1,0 +1,33 @@
+{
+  "configVersion": "cs2_4_provisional_v1.0.0",
+  "status": "provisional_engineering_defaults_pending_cs2_5_validation",
+  "description": "Configurable factor weights and grouping thresholds for deterministic crop suitability evaluation. Not statistical probabilities.",
+  "factorWeights": {
+    "soil": 25,
+    "climate": 25,
+    "water": 20,
+    "season": 15,
+    "regional": 10,
+    "nutrient": 5
+  },
+  "groupThresholds": {
+    "HIGHLY_SUITABLE": {
+      "minScore": 75,
+      "minCoveragePct": 50
+    },
+    "SUITABLE_WITH_CONDITIONS": {
+      "minScore": 50,
+      "minCoveragePct": 35
+    },
+    "LESS_SUITABLE": {
+      "minScore": 0
+    },
+    "INSUFFICIENT_INFORMATION": {
+      "minCoveragePct": 25
+    }
+  },
+  "freshnessThresholds": {
+    "staleSoilDays": 365,
+    "staleWeatherHours": 24
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "domain": "irrigation",
+  "recordCount": 12,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_3_IR01",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Irrigation timing",
+        "ta": "பாசன நேரம்"
+      },
+      "sourceIds": [
+        "AI3_3_W01",
+        "AI3_3_W04"
+      ],
+      "questions": {
+        "en": "Should I irrigate today?",
+        "ta": "இன்று பாசனம் செய்யலாமா?",
+        "tanglish": "Innaiku thanni vidalama?"
+      },
+      "answers": {
+        "en": "Do not decide from a fixed calendar alone. Check root-zone moisture, crop stage, recent rain and expected demand. If measurements are missing or stale, inspect the field instead of generating an automatic schedule.",
+        "ta": "நிலையான அட்டவணையை மட்டும் வைத்து முடிவு செய்ய வேண்டாம். வேர் பகுதி ஈரம், பயிர் வளர்ச்சி நிலை, அண்மைய மழை மற்றும் நீர்த் தேவையைச் சரிபார்க்கவும். தரவு இல்லையெனில் வயலை நேரில் பாருங்கள்.",
+        "tanglish": "Fixed calendar mattum vechu decide pannadheenga. Root moisture, stage, rain, demand check. Data stale-na field inspect pannunga."
+      },
+      "clarificationFields": [
+        "farmId",
+        "plotId",
+        "crop",
+        "stage",
+        "moisture",
+        "rainfall",
+        "timestamp"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR02",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "ET and crop coefficient",
+        "ta": "ஆவியீர்ப்பு மற்றும் பயிர்க் குணகம்"
+      },
+      "sourceIds": [
+        "AI3_3_W01"
+      ],
+      "questions": {
+        "en": "What is ETc?",
+        "ta": "ETc என்றால் என்ன?",
+        "tanglish": "ETc-na enna?"
+      },
+      "answers": {
+        "en": "Under standard conditions FAO estimates crop evapotranspiration as ETc = Kc × ETo, where Kc varies by crop and stage. Match units and time periods. ETc is not the same as the amount to pump.",
+        "ta": "தரநிலைச் சூழலில் ETc = Kc × ETo. Kc பயிர் மற்றும் வளர்ச்சி நிலைக்கேற்ப மாறும். அலகும் காலமும் பொருந்த வேண்டும். ETc என்பது மோட்டார் மூலம் வழங்க வேண்டிய நீர் அளவு அல்ல.",
+        "tanglish": "ETc = Kc x ETo standard conditions-la. Kc crop stage-ku vary. Units time same venum. ETc directly pump amount illa."
+      },
+      "clarificationFields": [
+        "ETo",
+        "Kc source",
+        "crop stage",
+        "time period"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR03",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Effective rainfall",
+        "ta": "பயனுள்ள மழைநீர்"
+      },
+      "sourceIds": [
+        "AI3_3_W02"
+      ],
+      "questions": {
+        "en": "Can I skip irrigation after rain?",
+        "ta": "மழைக்குப் பிறகு பாசனத்தைத் தவிர்க்கலாமா?",
+        "tanglish": "Mazhai apram irrigation skip pannalama?"
+      },
+      "answers": {
+        "en": "Only rainfall retained where roots can use it offsets irrigation demand. Runoff and deep losses may reduce the benefit. Check actual rain and soil rather than treating the forecast as measured rain.",
+        "ta": "வேர்கள் பயன்படுத்தக்கூடிய மழைநீர் மட்டுமே பாசனத் தேவையைக் குறைக்கும். நீரோட்டம் மற்றும் ஆழ ஊடுருவல் இழப்புகளை ஏற்படுத்தலாம். உண்மையான மழை மற்றும் மண் ஈரத்தைப் பார்க்கவும்.",
+        "tanglish": "Root zone-la retain aana rain dhaan useful. Runoff/deep loss irukkalam. Forecast-a measured rain-nu assume panna koodadhu."
+      },
+      "clarificationFields": [
+        "actual rainfall",
+        "forecast time",
+        "root moisture",
+        "drainage"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR04",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Soil moisture measurement",
+        "ta": "மண் ஈரப்பத அளவீடு"
+      },
+      "sourceIds": [
+        "AI3_3_W04"
+      ],
+      "questions": {
+        "en": "My sensor says 30%. Is it dry?",
+        "ta": "சென்சார் 30% காட்டுகிறது. மண் வறண்டுள்ளதா?",
+        "tanglish": "Sensor 30% kaatuthu, dry-ah?"
+      },
+      "answers": {
+        "en": "A displayed percentage may be calibrated volumetric water content or a device-specific relative reading. Interpret against field capacity, soil type, root depth and crop threshold. A single uncalibrated reading is insufficient.",
+        "ta": "காட்டப்படும் சதவீதம் அளவுத்திருத்தப்பட்ட மண் நீர் அளவாகவோ கருவிக்குரிய சார்பு மதிப்பாகவோ இருக்கலாம். மண்ணின் நீர்தாங்கும் திறன், வேர் ஆழம் மற்றும் பயிர் வரம்பை ஒப்பிடவும்.",
+        "tanglish": "30% calibrated VWC-ah illa device relative reading-ah check. Soil, root depth, field capacity, crop limit venum. Single raw reading podhadhu."
+      },
+      "clarificationFields": [
+        "sensor model",
+        "calibration",
+        "unit",
+        "depth",
+        "timestamp"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR05",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Drip and sprinkler differences",
+        "ta": "சொட்டு மற்றும் தெளிப்புப் பாசனம்"
+      },
+      "sourceIds": [
+        "AI3_3_W03"
+      ],
+      "questions": {
+        "en": "Which is better, drip or sprinkler?",
+        "ta": "சொட்டு பாசனமா தெளிப்புப் பாசனமா சிறந்தது?",
+        "tanglish": "Drip illa sprinkler edhu better?"
+      },
+      "answers": {
+        "en": "Drip emitters deliver water near individual plants; sprinklers distribute water through pressurized spray. Choice depends on crop layout, water quality, pressure, field conditions and maintenance. Neither is universally best.",
+        "ta": "சொட்டு பாசனம் செடிகளுக்கு அருகில் நீர் வழங்கும்; தெளிப்புப் பாசனம் அழுத்தத்துடன் நீரைத் தெளிக்கும். பயிர் அமைப்பு, நீர் தரம், அழுத்தம் மற்றும் பராமரிப்பைப் பொறுத்து தேர்வு செய்யவும்.",
+        "tanglish": "Drip plant near water kudukkum; sprinkler spray through pressure. Crop layout, water quality, pressure, maintenance base panni choose."
+      },
+      "clarificationFields": [
+        "crop",
+        "plot area",
+        "source",
+        "system pressure"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR06",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Waterlogging and drainage",
+        "ta": "நீர் தேக்கம் மற்றும் வடிகால்"
+      },
+      "sourceIds": [
+        "AI3_3_W03"
+      ],
+      "questions": {
+        "en": "Water is standing in my field. What now?",
+        "ta": "வயலில் தண்ணீர் தேங்கியுள்ளது. என்ன செய்வது?",
+        "tanglish": "Vayal-la thanni nikkudhu enna panlam?"
+      },
+      "answers": {
+        "en": "Pause additional irrigation when the crop is not meant to be flooded. Check safe drainage and inspect the roots. Paddy water management is a separate system; do not apply a dryland rule to it automatically.",
+        "ta": "நீர் நிற்கத் தேவையில்லாத பயிரில் கூடுதல் பாசனத்தை நிறுத்தி வடிகால் மற்றும் வேர்களைச் சரிபார்க்கவும். நெற்பயிரின் நீர் மேலாண்மை தனித்தது; ஒரே விதியை எல்லாப் பயிர்களுக்கும் பயன்படுத்த வேண்டாம்.",
+        "tanglish": "Flooding thevai illa crop-na extra irrigation stop panni drainage/root check. Paddy-ku separate method; dryland rule apply pannadheenga."
+      },
+      "clarificationFields": [
+        "crop",
+        "production system",
+        "water depth",
+        "drainage"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR07",
+      "domain": "irrigation",
+      "cropId": "maize",
+      "speciesScope": [],
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Maize water-sensitive growth stages",
+        "ta": "மக்காச்சோள நீர் தேவை நிலைகள்"
+      },
+      "sourceIds": [
+        "AI3_3_W05"
+      ],
+      "questions": {
+        "en": "When is water most important for maize?",
+        "ta": "மக்காச்சோளத்திற்கு எந்த நிலையில் நீர் முக்கியம்?",
+        "tanglish": "Maize-ku endha stage-la water mukkiyam?"
+      },
+      "answers": {
+        "en": "Flowering is especially sensitive; the cited TNAU irrigated-maize guide highlights roughly 45–65 days after sowing for its reference system. Check the actual phenological stage and avoid both drought and excess water.",
+        "ta": "பூக்கும் நிலை மிகவும் முக்கியம். குறிப்பிட்ட TNAU பாசன மக்காச்சோள முறையில் விதைத்த பின் சுமார் 45–65 நாட்கள் முக்கியமாகக் குறிப்பிடப்படுகின்றன. உண்மையான வளர்ச்சி நிலையைச் சரிபார்க்கவும்.",
+        "tanglish": "Flowering critical. Reference irrigated maize-la 45-65 DAS important; actual stage check. Dry stress and excess water avoid."
+      },
+      "clarificationFields": [
+        "sowing date",
+        "variety",
+        "stage",
+        "soil moisture"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR08",
+      "domain": "irrigation",
+      "cropId": "rice",
+      "speciesScope": [],
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Rice water-sensitive stages",
+        "ta": "நெல் நீர் தேவை நிலைகள்"
+      },
+      "sourceIds": [
+        "AI3_3_W06"
+      ],
+      "questions": {
+        "en": "At which rice stages is water especially important?",
+        "ta": "நெல்லுக்கு எந்த வளர்ச்சி நிலைகளில் நீர் முக்கியம்?",
+        "tanglish": "Nel-ku endha stages-la thanni mukkiyam?"
+      },
+      "answers": {
+        "en": "The TNAU rice guidance highlights active tillering and reproductive stages including panicle initiation, booting, heading and flowering. Match the water plan to the establishment method and local conditions.",
+        "ta": "தூர் பிடித்தல், கதிர் உருவாதல், கதிர் வெளிவரும் முன் நிலை, கதிர் வெளிவருதல் மற்றும் பூத்தல் முக்கியம். நடவு முறை மற்றும் உள்ளூர் சூழலுக்கு ஏற்ற நீர்த் திட்டம் தேவை.",
+        "tanglish": "Tillering and panicle initiation, booting, heading, flowering stages important. Planting method and local field base panni schedule."
+      },
+      "clarificationFields": [
+        "rice system",
+        "stage",
+        "field water level",
+        "soil"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR09",
+      "domain": "irrigation",
+      "cropId": "rice",
+      "speciesScope": [],
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Paddy water budget",
+        "ta": "நெல் வயல் நீர் கணக்கு"
+      },
+      "sourceIds": [
+        "AI3_3_W02"
+      ],
+      "questions": {
+        "en": "Can I calculate paddy irrigation from ET only?",
+        "ta": "ET மட்டும் வைத்து நெல் பாசனம் கணக்கிடலாமா?",
+        "tanglish": "Paddy irrigation ET mattum vechu calculate pannalama?"
+      },
+      "answers": {
+        "en": "For flooded paddy, water budgeting must also consider establishment and seepage or percolation, in addition to effective rainfall and crop water use. Do not use a simple dryland ET formula for all rice systems.",
+        "ta": "நீர் நிறுத்தும் நெல் வயலில் பயிர் நீர்த் தேவையுடன் நிலத் தயாரிப்பு, ஊடுருவல் இழப்புகள் மற்றும் பயனுள்ள மழையையும் கணக்கிட வேண்டும். எல்லா நெல் முறைக்கும் உலர் நிலச் சமன்பாட்டைப் பயன்படுத்த வேண்டாம்.",
+        "tanglish": "Flooded paddy-ku ET plus establishment and seepage/percolation, effective rain consider. Dryland formula universal illa."
+      },
+      "clarificationFields": [
+        "rice system",
+        "field water budget",
+        "actual rainfall",
+        "seepage"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR10",
+      "domain": "irrigation",
+      "cropId": "groundnut",
+      "speciesScope": [],
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Groundnut irrigation stages",
+        "ta": "நிலக்கடலை பாசன நிலைகள்"
+      },
+      "sourceIds": [
+        "AI3_3_W08"
+      ],
+      "questions": {
+        "en": "When is groundnut irrigation especially important?",
+        "ta": "நிலக்கடலைக்கு எந்த நிலையில் பாசனம் முக்கியம்?",
+        "tanglish": "Groundnut-ku eppo irrigation mukkiyam?"
+      },
+      "answers": {
+        "en": "Flowering, pegging and pod development are moisture-sensitive phases in the referenced groundnut guide. Use actual stage and soil conditions, not a universal day-based pump command.",
+        "ta": "பூத்தல், விழுது இறங்குதல், காய் வளர்ச்சி ஆகியவை ஈரம் முக்கியமான நிலைகள். உண்மையான வளர்ச்சி நிலை மற்றும் மண் சூழலைப் பார்க்கவும்.",
+        "tanglish": "Flowering, pegging, pod development moisture critical. Actual stage and soil check; fixed day pump command illa."
+      },
+      "clarificationFields": [
+        "stage",
+        "soil",
+        "recent rain",
+        "irrigation method"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR11",
+      "domain": "irrigation",
+      "cropId": "sugarcane",
+      "speciesScope": [],
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Sugarcane irrigation by growth phase",
+        "ta": "கரும்பு வளர்ச்சி நிலைப் பாசனம்"
+      },
+      "sourceIds": [
+        "AI3_3_W07"
+      ],
+      "questions": {
+        "en": "Should sugarcane get the same irrigation all season?",
+        "ta": "கரும்புக்கு எல்லாப் பருவத்திலும் ஒரே நீர் அளவா?",
+        "tanglish": "Sugarcane-ku full season same irrigation-ah?"
+      },
+      "answers": {
+        "en": "No. The reference distinguishes establishment, tillering, grand growth and maturity, and differentiates sandy from clay soil irrigation intervals. Adjust to field evidence and supply.",
+        "ta": "இல்லை. ஆரம்ப வளர்ச்சி, தூர் பிடித்தல், தீவிர வளர்ச்சி மற்றும் முதிர்ச்சி நிலைகளும் மணல் மற்றும் களிமண் சூழலும் வேறுபடும். வயல் தரவுக்கு ஏற்ற பாசனம் தேவை.",
+        "tanglish": "Illa. Establishment, tillering, grand growth, maturity-ku water needs vary; sandy/clay soil-um different. Field check."
+      },
+      "clarificationFields": [
+        "stage",
+        "soil texture",
+        "water supply",
+        "rainfall"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_IR12",
+      "domain": "irrigation",
+      "cropId": null,
+      "speciesScope": [],
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Water volume and pump runtime",
+        "ta": "நீர் அளவு மற்றும் மோட்டார் நேரம்"
+      },
+      "sourceIds": [
+        "AI3_3_W02",
+        "AI3_3_W03"
+      ],
+      "questions": {
+        "en": "How do I calculate water volume or pump time?",
+        "ta": "நீர் அளவு அல்லது மோட்டார் நேரத்தை எப்படி கணக்கிடுவது?",
+        "tanglish": "Water litres pump runtime epdi calculate panradhu?"
+      },
+      "answers": {
+        "en": "A uniform depth of 1 mm over 1 m2 equals 1 litre. For a known approved gross volume, estimated runtime in minutes is litres divided by measured system litres per minute. This is unit arithmetic, not permission to start a pump or a crop water prescription.",
+        "ta": "1 சதுர மீட்டருக்கு 1 மி.மீ. நீர் என்பது 1 லிட்டர். ஏற்கெனவே உறுதிசெய்யப்பட்ட மொத்த நீர் அளவை அளவிடப்பட்ட நிமிட லிட்டரால் வகுத்தால் நேரம் கிடைக்கும். இது கணக்கு மட்டுமே; மோட்டார் இயக்க அனுமதி அல்ல.",
+        "tanglish": "1 mm x 1 m2 = 1 litre. Approved gross litres / measured L per min = estimated minutes. Idhu arithmetic mattum; pump start permission illa."
+      },
+      "clarificationFields": [
+        "approved volume",
+        "measured flow",
+        "system state",
+        "area"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    }
+  ]
+}

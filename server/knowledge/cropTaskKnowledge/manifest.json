@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.1.0",
+  "knowledgeVersion": "0.2.0-phase-c",
+  "supportedCrops": [
+    "turmeric",
+    "tomato",
+    "potato",
+    "carrot",
+    "garlic",
+    "onion"
+  ],
+  "lastUpdatedAt": "2026-12-21T09:27:24.198Z",
+  "researchVersion": "phase-c.2",
+  "sourceCount": 19,
+  "cultivationRuleCount": 4,
+  "adaptiveRuleCount": 2,
+  "recoveryRuleCount": 1,
+  "enabledRuleCount": 0,
+  "validationStatus": "STRUCTURAL_CHECKS_ONLY",
+  "researchCandidateCounts": {
+    "cultivation_rule": 4,
+    "adaptive_rule": 2,
+    "recovery_rule": 1,
+    "task_conflict": 1
+  },
+  "researchSourceCount": 19,
+  "cropProfileCount": 6,
+  "conflictRuleCount": 1,
+  "materializedRuleCount": 8,
+  "productionApprovedCount": 0
+}

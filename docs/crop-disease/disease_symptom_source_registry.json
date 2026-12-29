@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-27",
+  "sources": [
+    {
+      "sourceId": "TNAU_POTATO",
+      "authority": "Tamil Nadu Agricultural University (TNAU)",
+      "name": "TNAU Agritech Portal — Potato Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato.html",
+      "coveredDiseases": ["potato_early_blight", "potato_late_blight"]
+    },
+    {
+      "sourceId": "TNAU_TOMATO",
+      "authority": "Tamil Nadu Agricultural University (TNAU)",
+      "name": "TNAU Agritech Portal — Tomato Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+      "coveredDiseases": ["tomato_early_blight", "tomato_late_blight"]
+    },
+    {
+      "sourceId": "UCIPM_POTATO_EB",
+      "authority": "UC IPM (University of California)",
+      "name": "Potato Early Blight Pest Management Guidelines",
+      "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+      "coveredDiseases": ["potato_early_blight"]
+    },
+    {
+      "sourceId": "UCIPM_POTATO_LB",
+      "authority": "UC IPM (University of California)",
+      "name": "Potato Late Blight Pest Management Guidelines",
+      "url": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+      "coveredDiseases": ["potato_late_blight"]
+    },
+    {
+      "sourceId": "UCIPM_TOMATO_EB",
+      "authority": "UC IPM (University of California)",
+      "name": "Tomato Early Blight Pest Management Guidelines",
+      "url": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/",
+      "coveredDiseases": ["tomato_early_blight"]
+    },
+    {
+      "sourceId": "UCIPM_TOMATO_LB",
+      "authority": "UC IPM (University of California)",
+      "name": "Tomato Late Blight Pest Management Guidelines",
+      "url": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+      "coveredDiseases": ["tomato_late_blight"]
+    }
+  ]
+}

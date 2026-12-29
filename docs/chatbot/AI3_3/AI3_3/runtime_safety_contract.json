@@ -1,0 +1,61 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "automaticActuationAllowed": false,
+  "automaticRationFormulationAllowed": false,
+  "automaticVeterinaryPrescriptionAllowed": false,
+  "automaticVaccineSchedulingAllowed": false,
+  "dynamicData": {
+    "irrigation": [
+      "authorized plot",
+      "calibration and unit",
+      "observed rain vs forecast",
+      "measurement time",
+      "crop and stage"
+    ],
+    "inventory": [
+      "authorized animal or farm",
+      "usable stock",
+      "consumption on same mass basis",
+      "timestamp"
+    ],
+    "herd": [
+      "authorized animal",
+      "observed heat",
+      "recorded service",
+      "confirmed pregnancy",
+      "actual calving",
+      "veterinarian-confirmed vaccination"
+    ]
+  },
+  "arithmeticOnly": [
+    {
+      "id": "volume",
+      "expression": "depth_mm * area_m2",
+      "unit": "L",
+      "requiresApprovedDepth": true
+    },
+    {
+      "id": "estimatedRuntime",
+      "expression": "approved_gross_litres / measured_system_L_per_min",
+      "unit": "min",
+      "guards": [
+        "positive measured flow",
+        "approved gross volume",
+        "no actuation"
+      ]
+    },
+    {
+      "id": "stockDays",
+      "expression": "usable_quantity / verified_daily_consumption",
+      "unit": "days",
+      "guards": [
+        "same units and basis",
+        "positive consumption",
+        "fresh records",
+        "no ration change"
+      ]
+    }
+  ],
+  "urgentPolicy": "If emergency or qualifying severe signs, referral comes before clarifying questions; no dosing, procedural treatment, or delayed diagnosis. Do not suggest waiting for connectivity."
+}

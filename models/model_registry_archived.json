@@ -1,0 +1,67 @@
+{
+  "archivedAt": "2026-12-27",
+  "reason": "CD1.1 V3 scope migration — retired out-of-scope or blocked models. Weights preserved on disk until explicit deletion approval.",
+  "archivedModels": [
+    {
+      "model_id": "M01",
+      "repository": "Kashif-Mahmood007/peanut-leaf-disease-classifiers",
+      "local_path": "models/groundnut_resnet50/",
+      "weight_file": "models/groundnut_resnet50/fold0.safetensors",
+      "weight_size_bytes": 49254898,
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "notes": "Groundnut is outside V3 six-crop scope."
+    },
+    {
+      "model_id": "M02",
+      "repository": "Huyt/rice-leaf-disease-efficientnet-b0",
+      "local_path": "models/rice_efficientnet_b0/",
+      "weight_file": "models/rice_efficientnet_b0/model.safetensors",
+      "weight_size_bytes": 16318452,
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "notes": "Rice is outside V3 six-crop scope."
+    },
+    {
+      "model_id": "M03",
+      "repository": "LishaV01/agriculture-crop-disease-detection",
+      "local_path": "models/agriculture_vit/",
+      "weight_file": "models/agriculture_vit/model.safetensors",
+      "weight_size_bytes": 22135824,
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "notes": "Sugarcane/Rice/Maize/Wheat outside primary V3 scope; excluded from automatic loading."
+    },
+    {
+      "model_id": "M06",
+      "repository": "ixrbhii/multicrop-disease-models",
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "download_status": "WEIGHTS_UNAVAILABLE"
+    },
+    {
+      "model_id": "M07",
+      "repository": "prajwalbax/MilletDiseaseDetect-DenseNet121",
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "download_status": "BLOCKED"
+    },
+    {
+      "model_id": "M08",
+      "repository": "turmeric-leaf-disease/turmeric-final",
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "download_status": "BLOCKED",
+      "notes": "Turmeric removed from V3 disease scope."
+    },
+    {
+      "model_id": "M09",
+      "repository": "leaf-chalmers/pearl-millet-il2bp",
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "download_status": "BLOCKED"
+    },
+    {
+      "model_id": "M11",
+      "repository": "ixrbhii/cucumber-disease-convnext",
+      "local_path": "models/cucumber_convnext/",
+      "weight_file": "models/cucumber_convnext/model.safetensors",
+      "weight_size_bytes": 98955504,
+      "v3_classification": "RETIRED_OUT_OF_SCOPE",
+      "notes": "Cucumber is outside V3 six-crop scope."
+    }
+  ]
+}

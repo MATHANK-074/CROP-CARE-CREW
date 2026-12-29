@@ -26,6 +26,7 @@ router.post('/recommend', async (req, res) => {
   try {
     const userId = getUserIdFromHeader(req) || req.body.userId || null;
     const recommendationResult = evaluateFertilizerRecommendation(req.body);
+    if (!recommendationResult.success) return res.json(recommendationResult);
 
     // Save historical record for farmer traceability
     const record = new FertilizerRecommendation({

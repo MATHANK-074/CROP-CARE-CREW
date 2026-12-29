@@ -1,0 +1,117 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "sources": [
+    {
+      "sourceId": "AI3_2_S01",
+      "title": "Soil Health Card FAQ",
+      "publisher": "Government of India",
+      "url": "https://soilhealth.dac.gov.in/files/FAQ_Final_English.pdf#page=2",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_S02",
+      "title": "Soil constraints and their management",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_reosurcemgt_soil_soilcontraints.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_S03",
+      "title": "Soil fertility ratings and STCR-IPNS, tables 2 and 3",
+      "publisher": "TNAU-hosted agricultural reference",
+      "url": "https://agritech.tnau.ac.in/pdf/2.pdf#page=3",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_S04",
+      "title": "Mineral nutrient deficiency and excess symptoms",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_def_symptoms.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_S05",
+      "title": "Diagnosing plant disorders",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_min_nutri_diagnosis.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_F01",
+      "title": "Nutrient content of solid fertilisers",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_nutrientcontent.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_F02",
+      "title": "English training manual: STCR approach and example, printed pp. 22-24",
+      "publisher": "TNAU-hosted training manual",
+      "url": "https://agritech.tnau.ac.in/pdf/ifpri%20merfs/Final%20English%20Manual.pdf#page=31",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O01",
+      "title": "Organic manures",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_manure.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O02",
+      "title": "Crop residue composting",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_crop.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O03",
+      "title": "Vermicompost production methodology",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_vermicompost.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O04",
+      "title": "Green manuring",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_green%20manure.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O05",
+      "title": "Biofertilizers",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/farm_enterprises/Farm%20enterprises_%20biofertilizer.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O06",
+      "title": "Organic tomato soil fertility practices",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_tomato_soil.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_2_O07",
+      "title": "National Mission on Natural Farming guidelines, Part A",
+      "publisher": "Government of India, hosted by TNAU",
+      "url": "https://agritech.tnau.ac.in/org_farm/pdf/Final_Guidelines%20GOI%20natural%20farming_241127_112029.pdf#page=3",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    }
+  ]
+}

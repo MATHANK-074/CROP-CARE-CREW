@@ -1,0 +1,1868 @@
+{
+  "schemaVersion": "1.0",
+  "knowledgeVersion": "1.0.0-prototype",
+  "project": "KrishiGuard",
+  "reviewDate": "2026-12-27",
+  "intendedUse": "Source-backed symptom screening. Not image classification, field-validated diagnosis, or fertilizer prescription.",
+  "scopeDecision": "Six originally discussed farm crops, independent of Mesabo disease model coverage. No crop inference or cross-crop rule reuse. Confirm actual project crop IDs during integration.",
+  "crops": [
+    {
+      "id": "tomato",
+      "label": {
+        "en": "Tomato",
+        "ta": "தக்காளி"
+      },
+      "scientificName": "Solanum lycopersicum"
+    },
+    {
+      "id": "potato",
+      "label": {
+        "en": "Potato",
+        "ta": "உருளைக்கிழங்கு"
+      },
+      "scientificName": "Solanum tuberosum"
+    },
+    {
+      "id": "onion",
+      "label": {
+        "en": "Onion",
+        "ta": "வெங்காயம்"
+      },
+      "scientificName": "Allium cepa"
+    },
+    {
+      "id": "garlic",
+      "label": {
+        "en": "Garlic",
+        "ta": "பூண்டு"
+      },
+      "scientificName": "Allium sativum"
+    },
+    {
+      "id": "carrot",
+      "label": {
+        "en": "Carrot",
+        "ta": "கேரட்"
+      },
+      "scientificName": "Daucus carota"
+    },
+    {
+      "id": "turmeric",
+      "label": {
+        "en": "Turmeric",
+        "ta": "மஞ்சள்"
+      },
+      "scientificName": "Curcuma longa"
+    }
+  ],
+  "nutrients": {
+    "N": {
+      "en": "Nitrogen",
+      "ta": "தழைச்சத்து (நைட்ரஜன்)"
+    },
+    "P": {
+      "en": "Phosphorus",
+      "ta": "மணிச்சத்து (பாஸ்பரஸ்)"
+    },
+    "K": {
+      "en": "Potassium",
+      "ta": "சாம்பல் சத்து (பொட்டாசியம்)"
+    },
+    "Mg": {
+      "en": "Magnesium",
+      "ta": "மக்னீசியம்"
+    },
+    "Fe": {
+      "en": "Iron",
+      "ta": "இரும்புச் சத்து"
+    },
+    "Ca": {
+      "en": "Calcium",
+      "ta": "கால்சியம்"
+    }
+  },
+  "sources": {
+    "tnau_general": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Diagnosis of nutritional disorders",
+      "url": "https://www.agritech.tnau.ac.in/agriculture/pdf/Diagnosis%20of%20nutritional%20disorders.pdf",
+      "reviewedOn": "2026-12-27",
+      "scope": "Generalized symptoms table and diagnostic limitations (PDF pp. 2–4)"
+    },
+    "tnau_tomato_n": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Tomato: Nitrogen",
+      "url": "https://agritech.tnau.ac.in/horticulture/plant_nutri/tomato_nitrogen.html",
+      "reviewedOn": "2026-12-27",
+      "scope": "Deficiency Symptoms"
+    },
+    "tnau_tomato_mg": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Tomato: Magnesium",
+      "url": "https://agritech.tnau.ac.in/horticulture/plant_nutri/tomato_magnes.html",
+      "reviewedOn": "2026-12-27",
+      "scope": "Deficiency Symptoms"
+    },
+    "kau_tomato": {
+      "publisher": "Kerala Agricultural University",
+      "title": "Tomato — Nutrient Deficiency",
+      "url": "https://www.celkau.in/Crops/Vegetables/tomato/deficiency.php",
+      "reviewedOn": "2026-12-27",
+      "scope": "Nutrient-specific Symptoms sections"
+    },
+    "kau_potato": {
+      "publisher": "Kerala Agricultural University",
+      "title": "Potato — Nutrient Deficiency",
+      "url": "https://www.celkau.in/crops/vegetables/potato/deficiency.php",
+      "reviewedOn": "2026-12-27",
+      "scope": "Nutrient-specific Symptoms sections"
+    },
+    "kau_onion": {
+      "publisher": "Kerala Agricultural University",
+      "title": "Onion — Nutrient Deficiency",
+      "url": "https://www.celkau.in/Crops/Vegetables/onion/deficiency.php",
+      "reviewedOn": "2026-12-27",
+      "scope": "Nutrient-specific Symptoms sections"
+    },
+    "kau_turmeric": {
+      "publisher": "Kerala Agricultural University",
+      "title": "Turmeric — Nutrient Deficiency",
+      "url": "https://www.celkau.in/Crops/spices/turmeric/deficiency.php",
+      "reviewedOn": "2026-12-27",
+      "scope": "Nutrient-specific Symptoms sections"
+    },
+    "kau_carrot": {
+      "publisher": "Kerala Agricultural University",
+      "title": "Carrot — Nutrient Deficiency",
+      "url": "https://celkau.in/ecropdoctor/vegetables/carrot/deficiency.php",
+      "reviewedOn": "2026-12-27",
+      "scope": "Nutrient-specific Symptoms sections; no Fe section available"
+    },
+    "nhrdf_allium": {
+      "publisher": "National Horticultural Research and Development Foundation",
+      "title": "Nutrient Deficiency and their Management in Onion and Garlic",
+      "url": "https://www.nhrdf.org/pdf/TB15-Nutrient%20Deficiency%20and%20their%20Management%20in%20Onion%20and%20Garlic_27-05-2022.pdf",
+      "reviewedOn": "2026-12-27",
+      "scope": "Printed pp. 3–6, nutrient symptom sections; PDF multi-column extraction interpreted conservatively"
+    },
+    "umn_water": {
+      "publisher": "University of Minnesota Extension",
+      "title": "Irrigation strategies for vegetables",
+      "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/irrigation-strategies-for-vegetables",
+      "reviewedOn": "2026-12-27",
+      "scope": "Blossom end rot and water-related disorders"
+    }
+  },
+  "questions": [
+    {
+      "id": "onsetAge",
+      "kind": "single",
+      "prompt": {
+        "en": "Which leaves showed symptoms FIRST?",
+        "ta": "எந்த இலைகளில் முதலில் பாதிப்பு தெரிந்தது?"
+      },
+      "options": [
+        {
+          "id": "older",
+          "label": {
+            "en": "Older/lower leaves first",
+            "ta": "முதிர்ந்த அல்லது கீழ் இலைகளில் முதலில்"
+          }
+        },
+        {
+          "id": "mature",
+          "label": {
+            "en": "Fully expanded leaves first",
+            "ta": "முழுவதும் விரிந்த இலைகளில் முதலில்"
+          }
+        },
+        {
+          "id": "young",
+          "label": {
+            "en": "New/top leaves first",
+            "ta": "புதிய அல்லது மேலுள்ள இலைகளில் முதலில்"
+          }
+        },
+        {
+          "id": "all",
+          "label": {
+            "en": "All ages at once",
+            "ta": "எல்லா வயது இலைகளிலும் ஒரே நேரத்தில்"
+          }
+        },
+        {
+          "id": "unknown",
+          "label": {
+            "en": "Not sure",
+            "ta": "தெரியவில்லை"
+          }
+        }
+      ]
+    },
+    {
+      "id": "patterns",
+      "kind": "multi",
+      "prompt": {
+        "en": "What does the affected area look like?",
+        "ta": "பாதித்த பகுதி எப்படி உள்ளது?"
+      },
+      "options": [
+        {
+          "id": "uniform_pale",
+          "label": {
+            "en": "Whole leaf pale or yellow, veins also pale",
+            "ta": "நரம்புகள் உட்பட இலை முழுவதும் வெளிர் அல்லது மஞ்சள் நிறம்"
+          }
+        },
+        {
+          "id": "purple",
+          "label": {
+            "en": "Purple tint, especially underside or stalk",
+            "ta": "குறிப்பாக இலையின் அடிப்பக்கம் அல்லது காம்பில் ஊதா நிறம்"
+          }
+        },
+        {
+          "id": "margin_scorch",
+          "label": {
+            "en": "Dry brown or burnt leaf margins/tips",
+            "ta": "இலை ஓரம் அல்லது நுனி உலர்ந்து பழுப்பு நிறம்"
+          }
+        },
+        {
+          "id": "interveinal_yellow",
+          "label": {
+            "en": "Yellow between veins, veins still green",
+            "ta": "நரம்புகள் பச்சையாகவும் இடைப்பகுதி மஞ்சளாகவும் உள்ளது"
+          }
+        },
+        {
+          "id": "new_tip_damage",
+          "label": {
+            "en": "New leaves or growing tip damaged or dying",
+            "ta": "புதிய இலை அல்லது வளரும் நுனி பாதிப்பு அல்லது கருகுதல்"
+          }
+        },
+        {
+          "id": "tip_dieback_no_yellow",
+          "label": {
+            "en": "Leaf tip dries without earlier yellowing",
+            "ta": "முன்னதாக மஞ்சள் நிறமாகாமல் இலை நுனி உலர்கிறது"
+          }
+        },
+        {
+          "id": "tip_yellow",
+          "label": {
+            "en": "Yellowing from leaf tips",
+            "ta": "இலை நுனியில் தொடங்கும் மஞ்சள் நிறம்"
+          }
+        },
+        {
+          "id": "white_tips",
+          "label": {
+            "en": "White leaf tips",
+            "ta": "இலை நுனி வெள்ளை நிறம்"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these patterns",
+            "ta": "இந்த அறிகுறிகள் இல்லை"
+          }
+        },
+        {
+          "id": "unknown",
+          "label": {
+            "en": "Not sure",
+            "ta": "தெரியவில்லை"
+          }
+        }
+      ]
+    },
+    {
+      "id": "support",
+      "kind": "multi",
+      "prompt": {
+        "en": "What other changes have you noticed?",
+        "ta": "வேறு என்ன மாற்றங்களைக் கவனித்தீர்கள்?"
+      },
+      "options": [
+        {
+          "id": "slow_growth",
+          "label": {
+            "en": "Growth slower than comparable plants",
+            "ta": "மற்ற செடிகளை விட வளர்ச்சி குறைவு"
+          }
+        },
+        {
+          "id": "thin_shoots",
+          "label": {
+            "en": "Thin shoots or small leaves",
+            "ta": "மெல்லிய தண்டு அல்லது சிறிய இலைகள்"
+          }
+        },
+        {
+          "id": "curl_crinkle",
+          "label": {
+            "en": "Leaves curl, wrinkle or droop",
+            "ta": "இலைகள் சுருண்டு, மடங்கி அல்லது தொங்குகின்றன"
+          }
+        },
+        {
+          "id": "new_leaf_distortion",
+          "label": {
+            "en": "New leaves distorted or small",
+            "ta": "புதிய இலைகள் வடிவம் மாறியுள்ளன அல்லது சிறிதாக உள்ளன"
+          }
+        },
+        {
+          "id": "growing_point_dieback",
+          "label": {
+            "en": "Growing tip dying",
+            "ta": "செடியின் வளரும் நுனி கருகுகிறது"
+          }
+        },
+        {
+          "id": "small_storage_organ",
+          "label": {
+            "en": "Bulb, root, tuber or rhizome small for stage",
+            "ta": "வளர்ச்சி நிலைக்கு ஏற்ப கிழங்கு அல்லது வேர் அளவு குறைவு"
+          }
+        },
+        {
+          "id": "dark_dull_green",
+          "label": {
+            "en": "Dull or unusually dark green before injury",
+            "ta": "பாதிப்புக்கு முன் மங்கலான அல்லது அடர் பச்சை நிறம்"
+          }
+        },
+        {
+          "id": "progress_upward",
+          "label": {
+            "en": "Symptoms spread upwards from older leaves",
+            "ta": "பழைய இலைகளிலிருந்து மேலே அறிகுறிகள் பரவுகின்றன"
+          }
+        },
+        {
+          "id": "veins_green",
+          "label": {
+            "en": "Veins stay conspicuously green on affected leaves",
+            "ta": "பாதித்த இலைகளின் நரம்புகள் தெளிவாக பச்சை நிறத்தில் உள்ளன"
+          }
+        },
+        {
+          "id": "bleaching",
+          "label": {
+            "en": "Pale areas nearly white",
+            "ta": "வெளிர் பகுதிகள் ஏறத்தாழ வெள்ளை நிறமாகின்றன"
+          }
+        },
+        {
+          "id": "papery_wilt",
+          "label": {
+            "en": "Tips wilt then become wrinkled and papery",
+            "ta": "நுனி வாடி பின்னர் காகிதம் போல சுருங்குகிறது"
+          }
+        },
+        {
+          "id": "no_earlier_yellowing",
+          "label": {
+            "en": "No yellowing before dry-tip damage",
+            "ta": "இலை நுனி உலரும் முன் மஞ்சள் நிறம் இல்லை"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None observed",
+            "ta": "எதுவும் காணவில்லை"
+          }
+        },
+        {
+          "id": "unknown",
+          "label": {
+            "en": "Not sure",
+            "ta": "தெரியவில்லை"
+          }
+        }
+      ]
+    },
+    {
+      "id": "confounders",
+      "kind": "multi",
+      "prompt": {
+        "en": "Could any of these explain the damage?",
+        "ta": "பாதிப்புக்கு இவற்றில் ஏதேனும் காரணமாக இருக்குமா?"
+      },
+      "options": [
+        {
+          "id": "water_stress",
+          "label": {
+            "en": "Recent drought, standing water or irregular watering",
+            "ta": "அண்மையில் வறட்சி, நீர் தேக்கம் அல்லது சீரற்ற நீர்ப்பாசனம்"
+          }
+        },
+        {
+          "id": "pests_or_lesions",
+          "label": {
+            "en": "Insects, feeding damage or distinct spreading spots",
+            "ta": "பூச்சி, கடித்த தடம் அல்லது தனித்தனியாகப் பரவும் புள்ளிகள்"
+          }
+        },
+        {
+          "id": "chemical_or_salt",
+          "label": {
+            "en": "Recent spray injury or suspected salt damage",
+            "ta": "சமீபத்திய தெளிப்பு பாதிப்பு அல்லது உப்புத்தன்மை பாதிப்பு"
+          }
+        },
+        {
+          "id": "root_damage",
+          "label": {
+            "en": "Root injury, rot or sudden wilting",
+            "ta": "வேர் பாதிப்பு, அழுகல் அல்லது திடீர் வாடல்"
+          }
+        },
+        {
+          "id": "cold_heat",
+          "label": {
+            "en": "Recent unusual cold or heat",
+            "ta": "சமீபத்திய அதிக குளிர் அல்லது வெப்பம்"
+          }
+        },
+        {
+          "id": "natural_maturity",
+          "label": {
+            "en": "Normal ageing or harvest-stage leaf drying may explain it",
+            "ta": "இயல்பான முதிர்ச்சி அல்லது அறுவடை நேர இலை உலர்தல் இருக்கலாம்"
+          }
+        },
+        {
+          "id": "none_observed",
+          "label": {
+            "en": "None noticed",
+            "ta": "எதுவும் கவனிக்கவில்லை"
+          }
+        },
+        {
+          "id": "unknown",
+          "label": {
+            "en": "Not sure",
+            "ta": "தெரியவில்லை"
+          }
+        }
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "tomato_n",
+      "cropId": "tomato",
+      "nutrientId": "N",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "uniform_pale"
+        ],
+        "supportAny": [
+          "thin_shoots",
+          "slow_growth",
+          "progress_upward"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_tomato",
+          "section": "Nitrogen"
+        },
+        {
+          "sourceId": "tnau_tomato_n",
+          "section": "Nitrogen"
+        }
+      ],
+      "reviewNote": "Older onset plus whole-leaf pallor; normal senescence and sulphur-related pallor can resemble it.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "tomato_p",
+      "cropId": "tomato",
+      "nutrientId": "P",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "purple"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "thin_shoots"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_tomato",
+          "section": "Phosphorus"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Purpling is not unique to P; cold and root stress must be checked.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "tomato_k",
+      "cropId": "tomato",
+      "nutrientId": "K",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "curl_crinkle",
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_tomato",
+          "section": "Potassium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "tomato_mg",
+      "cropId": "tomato",
+      "nutrientId": "Mg",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "progress_upward",
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_tomato",
+          "section": "Magnesium"
+        },
+        {
+          "sourceId": "tnau_tomato_mg",
+          "section": "Magnesium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "KAU describes first signs near full expansion; TNAU emphasizes older foliage. Both age categories accepted.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "tomato_fe",
+      "cropId": "tomato",
+      "nutrientId": "Fe",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "bleaching",
+          "thin_shoots"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_tomato",
+          "section": "Iron"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Mn, Zn, Cu and uptake disorders may look similar; only possible Fe-related stress.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "tomato_ca",
+      "cropId": "tomato",
+      "nutrientId": "Ca",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "new_tip_damage"
+        ],
+        "supportAny": [
+          "new_leaf_distortion",
+          "growing_point_dieback"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_tomato",
+          "section": "Calcium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Boron and other growing-point injuries can resemble Ca. Fruit blossom-end lesions are separate observation-only guidance.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "potato_n",
+      "cropId": "potato",
+      "nutrientId": "N",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "uniform_pale"
+        ],
+        "supportAny": [
+          "curl_crinkle",
+          "slow_growth",
+          "progress_upward"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_potato",
+          "section": "Nitrogen"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Uniform pallor is crop-specific; older onset and slow growth are corroborated by general plant nutrition guidance.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "potato_p",
+      "cropId": "potato",
+      "nutrientId": "P",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "purple"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "dark_dull_green"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_potato",
+          "section": "Phosphorus"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "potato_k",
+      "cropId": "potato",
+      "nutrientId": "K",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "curl_crinkle"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_potato",
+          "section": "Potassium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "KAU notes young and mature leaf involvement. Older/mature onset is the conservative pilot screening subset.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "potato_mg",
+      "cropId": "potato",
+      "nutrientId": "Mg",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "veins_green"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_potato",
+          "section": "Magnesium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Advanced interveinal injury can resemble K; source emphasizes mature leaves, general guide emphasizes older leaves. Green veins describe the same interveinal pattern; for potato Mg use reference-only until an independent distinguishing observation is established.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "potato_fe",
+      "cropId": "potato",
+      "nutrientId": "Fe",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "bleaching"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_potato",
+          "section": "Iron"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Mn deficiency can initially look very similar.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "potato_ca",
+      "cropId": "potato",
+      "nutrientId": "Ca",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "new_tip_damage"
+        ],
+        "supportAny": [
+          "new_leaf_distortion",
+          "growing_point_dieback"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_potato",
+          "section": "Calcium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Sprout tip injury is suggestive but internal tuber defects alone are not sufficient.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "turmeric_n",
+      "cropId": "turmeric",
+      "nutrientId": "N",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "uniform_pale"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "thin_shoots",
+          "progress_upward"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_turmeric",
+          "section": "Nitrogen"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "turmeric_p",
+      "cropId": "turmeric",
+      "nutrientId": "P",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "purple"
+        ],
+        "supportAny": [
+          "dark_dull_green",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_turmeric",
+          "section": "Phosphorus"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Cool conditions and root damage may cause purple pigmentation.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "turmeric_k",
+      "cropId": "turmeric",
+      "nutrientId": "K",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_turmeric",
+          "section": "Potassium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "turmeric_mg",
+      "cropId": "turmeric",
+      "nutrientId": "Mg",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "progress_upward",
+          "curl_crinkle",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_turmeric",
+          "section": "Magnesium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "turmeric_fe",
+      "cropId": "turmeric",
+      "nutrientId": "Fe",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "bleaching",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_turmeric",
+          "section": "Iron"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "KAU explicitly describes similarity to sulphur stress; Mn symptoms also overlap.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "turmeric_ca",
+      "cropId": "turmeric",
+      "nutrientId": "Ca",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "new_tip_damage"
+        ],
+        "supportAny": [
+          "new_leaf_distortion",
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_turmeric",
+          "section": "Calcium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "Boron and root injury remain possible.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "carrot_n",
+      "cropId": "carrot",
+      "nutrientId": "N",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "uniform_pale"
+        ],
+        "supportAny": [
+          "thin_shoots",
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_carrot",
+          "section": "Nitrogen"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "carrot_p",
+      "cropId": "carrot",
+      "nutrientId": "P",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "purple"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_carrot",
+          "section": "Phosphorus"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "carrot_k",
+      "cropId": "carrot",
+      "nutrientId": "K",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "curl_crinkle",
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_carrot",
+          "section": "Potassium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "carrot_mg",
+      "cropId": "carrot",
+      "nutrientId": "Mg",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_carrot",
+          "section": "Magnesium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "carrot_ca",
+      "cropId": "carrot",
+      "nutrientId": "Ca",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "new_tip_damage"
+        ],
+        "supportAny": [
+          "growing_point_dieback",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_carrot",
+          "section": "Calcium"
+        },
+        {
+          "sourceId": "tnau_general",
+          "section": "Generalized nutrient symptom table"
+        }
+      ],
+      "reviewNote": "",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "carrot_fe",
+      "cropId": "carrot",
+      "nutrientId": "Fe",
+      "status": "NOT_SOURCE_SUPPORTED",
+      "match": null,
+      "evidence": [
+        {
+          "sourceId": "kau_carrot",
+          "section": "Coverage gap"
+        }
+      ],
+      "reviewNote": "No Fe symptoms section in the reviewed carrot page. General Fe symptoms are not promoted into crop-specific rules.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "onion_n",
+      "cropId": "onion",
+      "nutrientId": "N",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "uniform_pale",
+          "tip_yellow"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_onion",
+          "section": "Nitrogen"
+        },
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Nitrogen"
+        }
+      ],
+      "reviewNote": "N and Mg/S can overlap; maturity reports differ across sources and are not used.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "onion_p",
+      "cropId": "onion",
+      "nutrientId": "P",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "tip_dieback_no_yellow"
+        ],
+        "supportAny": [
+          "dark_dull_green",
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_onion",
+          "section": "Phosphorus"
+        },
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Phosphorus"
+        }
+      ],
+      "reviewNote": "Conservative subset of NHRDF symptoms; K and other tip-dry disorders may mimic this.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "onion_k",
+      "cropId": "onion",
+      "nutrientId": "K",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature"
+        ],
+        "patternAny": [
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "papery_wilt",
+          "curl_crinkle"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_onion",
+          "section": "Potassium"
+        },
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Potassium"
+        }
+      ],
+      "reviewNote": "Tip scorch alone is insufficient.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "onion_mg",
+      "cropId": "onion",
+      "nutrientId": "Mg",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "uniform_pale",
+          "tip_yellow",
+          "white_tips"
+        ],
+        "supportAny": [
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_onion",
+          "section": "Magnesium"
+        },
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Magnesium"
+        }
+      ],
+      "reviewNote": "Uniform old-leaf yellowing substantially overlaps N.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "onion_ca",
+      "cropId": "onion",
+      "nutrientId": "Ca",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature",
+          "young",
+          "all"
+        ],
+        "patternAny": [
+          "new_tip_damage",
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "growing_point_dieback",
+          "curl_crinkle"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_onion",
+          "section": "Calcium"
+        },
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Calcium"
+        }
+      ],
+      "reviewNote": "NHRDF describes field Ca deficiency as uncommon; KAU reports leaf-tip injury. No standalone visual diagnosis.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "onion_fe",
+      "cropId": "onion",
+      "nutrientId": "Fe",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "young"
+        ],
+        "patternAny": [
+          "interveinal_yellow"
+        ],
+        "supportAny": [
+          "bleaching",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "kau_onion",
+          "section": "Iron"
+        },
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Iron"
+        }
+      ],
+      "reviewNote": "KAU reports symptoms, but NHRDF reports normally no field symptoms in onion/garlic. Withhold automatic output.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "garlic_n",
+      "cropId": "garlic",
+      "nutrientId": "N",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature",
+          "young",
+          "all"
+        ],
+        "patternAny": [
+          "uniform_pale"
+        ],
+        "supportAny": [
+          "slow_growth",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Nitrogen"
+        }
+      ],
+      "reviewNote": "Uniform pallor and small plants/bulbs overlap Mg; source does not specify onset age.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "garlic_p",
+      "cropId": "garlic",
+      "nutrientId": "P",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older",
+          "mature",
+          "young",
+          "all"
+        ],
+        "patternAny": [
+          "tip_dieback_no_yellow"
+        ],
+        "supportAny": [
+          "dark_dull_green",
+          "slow_growth",
+          "small_storage_organ"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Phosphorus"
+        }
+      ],
+      "reviewNote": "Source does not specify precise onset age; dry tips and dull green described for onion/garlic.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "garlic_k",
+      "cropId": "garlic",
+      "nutrientId": "K",
+      "status": "SCREENING_ELIGIBLE",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "margin_scorch"
+        ],
+        "supportAny": [
+          "papery_wilt"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Potassium"
+        }
+      ],
+      "reviewNote": "NHRDF describes wilting of old tips, then wrinkling and papery injury; requires that sequence.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "garlic_mg",
+      "cropId": "garlic",
+      "nutrientId": "Mg",
+      "status": "REFERENCE_ONLY",
+      "match": {
+        "onsetAgeAny": [
+          "older"
+        ],
+        "patternAny": [
+          "uniform_pale",
+          "tip_yellow"
+        ],
+        "supportAny": [
+          "slow_growth"
+        ],
+        "minimumSupport": 1
+      },
+      "evidence": [
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Magnesium"
+        }
+      ],
+      "reviewNote": "Older foliage yellows throughout; N is a plausible look-alike.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "garlic_ca",
+      "cropId": "garlic",
+      "nutrientId": "Ca",
+      "status": "REFERENCE_ONLY",
+      "match": null,
+      "evidence": [
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Calcium"
+        }
+      ],
+      "reviewNote": "Field occurrence described as rare; visual signs insufficient for a rule.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    },
+    {
+      "id": "garlic_fe",
+      "cropId": "garlic",
+      "nutrientId": "Fe",
+      "status": "NOT_SOURCE_SUPPORTED",
+      "match": null,
+      "evidence": [
+        {
+          "sourceId": "nhrdf_allium",
+          "section": "Iron"
+        }
+      ],
+      "reviewNote": "NHRDF reports that field symptoms usually do not appear; no usable garlic-specific visual signature established.",
+      "diagnosticStatus": "NOT_FIELD_VALIDATED",
+      "fertilizerDose": null
+    }
+  ],
+  "decisionPolicy": {
+    "validation": [
+      "Reject unknown crop and option IDs. Missing answers become unknown; never impute symptoms.",
+      "Use one consistent affected plant and symptom onset. Never combine symptoms from unrelated plants.",
+      "none/unknown choices are exclusive; reject contradictory arrays."
+    ],
+    "candidateEligibility": "Exact crop match, allowed onsetAge, at least one patternAny, at least minimumSupport distinct supportAny. Apply also to REFERENCE_ONLY rows with a non-null match to detect ambiguity. Do not treat a missing support fact as a negative.",
+    "statusLogic": [
+      {
+        "status": "unsupported_crop",
+        "when": "Crop is absent from crops."
+      },
+      {
+        "status": "inconclusive",
+        "when": "Any required field unknown/missing, no pattern, no supporting observation, or any confounder other than none_observed is selected."
+      },
+      {
+        "status": "inconclusive",
+        "when": "No matching screening rule, multiple screening rules, or a matching reference-only rule. Return matching possibilities separately with limitations."
+      },
+      {
+        "status": "possible_nutrient_stress",
+        "when": "Exactly one SCREENING_ELIGIBLE rule matches and no reference-only rule matches; no reported confounder. Never claim confirmation."
+      }
+    ],
+    "confounderSourceIds": [
+      "tnau_general",
+      "umn_water"
+    ],
+    "severity": "not_estimated",
+    "confidencePercent": null,
+    "soilTestPolicy": "Optional same-farm/plot sample with date, units and lab interpretation; show independently, no arbitrary thresholds/mixing of soil and tissue units; do not make missing tests imply deficiency. Recommend soil and tissue testing with agricultural extension support before fertilizer changes.",
+    "photoPolicy": "Optional observation photo only; no claim of automatic visual nutrient AI. Mesabo disease probability or rejection must never be used as nutrient evidence.",
+    "outputLabels": {
+      "possible_nutrient_stress": {
+        "en": "Possible nutrient-related stress",
+        "ta": "ஊட்டச்சத்து தொடர்பான பாதிப்பு இருக்கலாம்"
+      },
+      "inconclusive": {
+        "en": "Cause not clear — more checks needed",
+        "ta": "காரணம் தெளிவாகவில்லை — மேலும் பரிசோதனை தேவை"
+      },
+      "unsupported_crop": {
+        "en": "Crop not supported yet",
+        "ta": "இந்தப் பயிருக்கு இன்னும் ஆதரவு இல்லை"
+      }
+    },
+    "confirmationAdvice": {
+      "en": "Check the affected plant, root condition and recent field history. Confirm with a suitable soil and/or plant tissue test and local agricultural advice before changing fertilizer.",
+      "ta": "பாதித்த செடி, வேர் நிலை, சமீபத்திய வயல் நிலவரத்தைச் சரிபார்க்கவும். உரத்தை மாற்றும் முன் மண் அல்லது தாவரத் திசுப் பரிசோதனையும் வேளாண் நிபுணர் ஆலோசனையும் பெறவும்."
+    },
+    "additionalDifferentials": [
+      {
+        "pattern": "uniform_pale",
+        "consider": [
+          "sulphur",
+          "normal ageing",
+          "root/water stress"
+        ],
+        "sourceIds": [
+          "tnau_general"
+        ]
+      },
+      {
+        "pattern": "purple",
+        "consider": [
+          "cold",
+          "root injury",
+          "other stress"
+        ],
+        "sourceIds": [
+          "tnau_general"
+        ]
+      },
+      {
+        "pattern": "margin_scorch",
+        "consider": [
+          "salt/spray injury",
+          "disease",
+          "water stress",
+          "advanced magnesium stress"
+        ],
+        "sourceIds": [
+          "tnau_general",
+          "kau_potato"
+        ]
+      },
+      {
+        "pattern": "interveinal_yellow",
+        "consider": [
+          "manganese",
+          "zinc",
+          "copper",
+          "root/pH-related uptake problems"
+        ],
+        "sourceIds": [
+          "tnau_general",
+          "kau_tomato",
+          "kau_potato"
+        ]
+      },
+      {
+        "pattern": "new_tip_damage",
+        "consider": [
+          "boron",
+          "root or growing-point injury"
+        ],
+        "sourceIds": [
+          "tnau_general",
+          "kau_tomato"
+        ]
+      }
+    ],
+    "tomatoBlossomEndObservation": {
+      "label": {
+        "en": "Dark sunken patch at blossom end of tomato fruit",
+        "ta": "தக்காளிப் பழத்தின் பூ இருந்த முனையில் கருமையான பள்ளம்"
+      },
+      "guidance": {
+        "en": "Possible blossom-end rot; calcium delivery to fruit and uneven moisture may be involved. Do not assume low soil calcium or prescribe calcium from this alone.",
+        "ta": "பழ முனை அழுகல் இருக்கலாம். பழத்திற்குச் செல்லும் கால்சியம் மற்றும் சீரற்ற ஈரப்பதம் காரணமாக இருக்கலாம். இதை மட்டும் வைத்து மண்ணில் கால்சியம் குறைவு என்றோ கால்சியம் உரம் தேவை என்றோ முடிவு செய்ய வேண்டாம்."
+      },
+      "sourceIds": [
+        "kau_tomato",
+        "umn_water"
+      ],
+      "automaticallyClassify": false
+    }
+  },
+  "limitations": [
+    "Source review is not independent agronomist approval or diagnostic accuracy testing.",
+    "Questionnaire conditions are conservative software design heuristics, not experimentally established symptom cutoffs.",
+    "Single possible result does not rule out other nutrients or simultaneous disease; no healthy result is produced.",
+    "No field-validated accuracy percentage, fertilizer rates, pH cutoffs, or lab thresholds included.",
+    "Not all varieties, growth stages, or nutrient deficiencies are covered. S, B, Mn, Zn and Cu are differential considerations only. Tamil wording needs farmer/agronomist usability review."
+  ],
+  "exampleCases": [
+    {
+      "name": "Tomato whole-leaf yellowing",
+      "cropId": "tomato",
+      "onsetAge": "older",
+      "patterns": [
+        "uniform_pale"
+      ],
+      "support": [
+        "thin_shoots"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "possible_nutrient_stress",
+      "expectedRule": "tomato_n"
+    },
+    {
+      "name": "Tomato young interveinal bleaching",
+      "cropId": "tomato",
+      "onsetAge": "young",
+      "patterns": [
+        "interveinal_yellow"
+      ],
+      "support": [
+        "bleaching"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "possible_nutrient_stress",
+      "expectedRule": "tomato_fe"
+    },
+    {
+      "name": "Purple potato leaves but cold reported",
+      "cropId": "potato",
+      "onsetAge": "older",
+      "patterns": [
+        "purple"
+      ],
+      "support": [
+        "slow_growth"
+      ],
+      "confounders": [
+        "cold_heat"
+      ],
+      "expectedStatus": "inconclusive"
+    },
+    {
+      "name": "Allium uniform yellowing overlaps",
+      "cropId": "onion",
+      "onsetAge": "older",
+      "patterns": [
+        "uniform_pale"
+      ],
+      "support": [
+        "slow_growth"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "inconclusive"
+    },
+    {
+      "name": "Garlic old papery wilt and scorch",
+      "cropId": "garlic",
+      "onsetAge": "older",
+      "patterns": [
+        "margin_scorch"
+      ],
+      "support": [
+        "papery_wilt"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "possible_nutrient_stress",
+      "expectedRule": "garlic_k"
+    },
+    {
+      "name": "Carrot Fe coverage gap",
+      "cropId": "carrot",
+      "onsetAge": "young",
+      "patterns": [
+        "interveinal_yellow"
+      ],
+      "support": [
+        "bleaching"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "inconclusive"
+    },
+    {
+      "name": "Two turmeric patterns",
+      "cropId": "turmeric",
+      "onsetAge": "older",
+      "patterns": [
+        "uniform_pale",
+        "margin_scorch"
+      ],
+      "support": [
+        "slow_growth"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "inconclusive"
+    },
+    {
+      "name": "Not sure",
+      "cropId": "tomato",
+      "onsetAge": "unknown",
+      "patterns": [
+        "unknown"
+      ],
+      "support": [
+        "unknown"
+      ],
+      "confounders": [
+        "unknown"
+      ],
+      "expectedStatus": "inconclusive"
+    },
+    {
+      "name": "Unsupported crop",
+      "cropId": "maize",
+      "onsetAge": "older",
+      "patterns": [
+        "uniform_pale"
+      ],
+      "support": [
+        "slow_growth"
+      ],
+      "confounders": [
+        "none_observed"
+      ],
+      "expectedStatus": "unsupported_crop"
+    }
+  ],
+  "summary": {
+    "cropCount": 6,
+    "nutrientCount": 6,
+    "ruleRecordCount": 36,
+    "countsByStatus": {
+      "SCREENING_ELIGIBLE": 26,
+      "REFERENCE_ONLY": 8,
+      "NOT_SOURCE_SUPPORTED": 2
+    },
+    "sourceCount": 10
+  },
+  "validationSummary": {
+    "type": "local_structural_and_synthetic_checks_only",
+    "structuralChecksPassed": true,
+    "syntheticExamplesPassed": 9,
+    "screeningRulesReachable": 26,
+    "fieldAccuracy": null
+  }
+}

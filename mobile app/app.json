@@ -1,0 +1,81 @@
+{
+  "expo": {
+    "name": "KrishiGuard",
+    "slug": "krishiguard-mobile",
+    "scheme": "krishiguard",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/b3514a4f-fd2c-496c-baf3-e3f4a8cec0d9",
+      "fallbackToCacheTimeout": 0
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B1B0D",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.krishiguard.mobile",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1B0D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B1B0D",
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-secure-store",
+      "@react-native-google-signin/google-signin",
+      "@maplibre/maplibre-react-native",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": false,
+          "locationWhenInUsePermission": "KrishiGuard uses your location only when you choose to mark your farm, so you can receive farm-specific weather and guidance.",
+          "isAndroidBackgroundLocationEnabled": false,
+          "isAndroidForegroundServiceEnabled": false
+        }
+      ],
+      "expo-sqlite",
+      "expo-background-task",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "KrishiGuard accesses your photo library only when you choose a profile photo.",
+          "cameraPermission": "KrishiGuard accesses your camera only when you take a profile photo."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b3514a4f-fd2c-496c-baf3-e3f4a8cec0d9"
+      }
+    }
+  }
+}

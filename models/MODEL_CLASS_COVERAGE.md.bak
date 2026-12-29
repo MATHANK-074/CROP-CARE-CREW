@@ -1,0 +1,18 @@
+# KrishiGuard 2.0 — Model Class Coverage Report
+
+## Summary of Class Mapping Verification
+
+| Model ID | Name | Classifier Classes | Mapping Status | Source |
+|---|---|---|---|---|
+| **M01** | Groundnut ResNet50 | `0` (in `config.json`) | `CLASS_MAPPING_MISSING` | `config.json` has no `id2label` |
+| **M02** | Rice EfficientNet-B0 | `17` | `CLASS_MAPPING_MISSING` | `config.json` has no `id2label` |
+| **M03** | Agriculture ViT-Tiny | `20` | `VERIFIED` | `models/agriculture_vit/config.json` (`id2label`) |
+| **M04** | AgroMind NFNet-F1 | `88` | `CLASS_MAPPING_MISSING` | `config.json` (`num_classes=88`) mismatches `labels.txt` (`38` lines) |
+| **M05** | Mesabo ResNet50 | `38` | `VERIFIED` | `models/mesabo_resnet50/config.json` (`id2label`) |
+
+## Tamil Nadu Target Crop Coverage (Verified from `config.json`)
+- **Maize (Corn):** Supported by **M03** and **M05**.
+- **Rice:** Supported by **M03** (and **M02**, pending class mapping).
+- **Sugarcane:** Supported by **M03**.
+- **Groundnut:** **M01** (pending class mapping).
+- **Turmeric, Sorghum, Finger Millet, Pearl Millet:** **Not supported** by M03 or M05 (and unverified in M04 due to missing 88-class mapping).

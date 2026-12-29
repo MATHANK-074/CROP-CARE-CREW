@@ -1,0 +1,1277 @@
+{
+  "exportedAt": "2026-12-28T04:22:16.272Z",
+  "registries": {
+    "cropSuitabilitySources": {
+      "TNAU_TURMERIC": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Turmeric cultivation",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_turmeric.html",
+        "section": "Soil, season, crop stages, varieties",
+        "accessed_on": "2026-12-27"
+      },
+      "PPQS_TURMERIC": {
+        "publisher": "Government of India PPQS",
+        "title": "IPM Package of Practices for Turmeric",
+        "url": "https://ppqs.gov.in/sites/default/files/ipm_pop-turmeric.pdf#page=7",
+        "section": "Climatic and soil requirements, p.1",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_SUGARCANE": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Sugarcane crop production",
+        "url": "https://agritech.tnau.ac.in/agriculture/sugarcrops_sugarcane.html",
+        "section": "Season and planting; varietal characteristics",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_CANE_CLIMATE": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Sugarcane botany and climate",
+        "url": "https://agritech.tnau.ac.in/expert_system/sugar/botany&climate.html",
+        "section": "Rainfall and temperature",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_GROUNDNUT": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Groundnut production",
+        "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Oilseeds/oilseeds_groundnut01.html",
+        "section": "Season, varieties and crop duration",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_GROUNDNUT_ZONE": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Groundnut crop improvement",
+        "url": "https://agritech.tnau.ac.in/agriculture/Crop-improvement%20-1.html",
+        "section": "Climate, district seasons and varieties",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_RICE": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Rice season and varieties",
+        "url": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_rice.html",
+        "section": "Rice seasons and district/zone variety table",
+        "accessed_on": "2026-12-27"
+      },
+      "CPG_RICE": {
+        "publisher": "Tamil Nadu Agricultural University / Directorate of Agriculture",
+        "title": "Crop Production Guide 2020 – Rice",
+        "url": "https://agritech.tnau.ac.in/pdf/AGRICULTURE.pdf#page=13",
+        "section": "Rice climate requirements",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_MAIZE": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Maize production",
+        "url": "https://agritech.tnau.ac.in/CropProduction/Millets/millets_maize.html",
+        "section": "Varieties and duration (grain maize only)",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_MAIZE_ZONE": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Maize season and varieties",
+        "url": "https://agritech.tnau.ac.in/agriculture/agri_maize_season_varieties.html",
+        "section": "Agroecological zones",
+        "accessed_on": "2026-12-27"
+      },
+      "CPG_MAIZE": {
+        "publisher": "Tamil Nadu Agricultural University / Directorate of Agriculture",
+        "title": "Crop Production Guide 2020 – Maize",
+        "url": "https://agritech.tnau.ac.in/pdf/AGRICULTURE.pdf#page=115",
+        "section": "Climate requirements",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_SORGHUM": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Sorghum production",
+        "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Millets/millets_sorghum.html",
+        "section": "Season and varieties, rainfed and irrigated",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_PEARL": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Pearl millet production",
+        "url": "https://agritech.tnau.ac.in/agriculture/millets_cumbu.html",
+        "section": "Seasons and varietal characteristics",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_RAGI": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Finger millet season and varieties",
+        "url": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_ragi.html",
+        "section": "Season and variety",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_SAMAI": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Little millet production",
+        "url": "https://agritech.tnau.ac.in/agriculture/minormillets_samai.html",
+        "section": "Districts, season and varieties",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_THINAI": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Foxtail millet production",
+        "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Millets/minormillets_tenai.html",
+        "section": "Season and varieties",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_VARAGU": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Kodo millet production",
+        "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Millets/minormillets_varagu.html",
+        "section": "Season and varieties",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_BARNYARD": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Barnyard millet season and varieties",
+        "url": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_kudiraivali.html",
+        "section": "Districts, sowing and CO 1 duration",
+        "accessed_on": "2026-12-27"
+      },
+      "IIMR_PEARL": {
+        "publisher": "ICAR-IIMR",
+        "title": "Millets Chalisa – Pearl millet",
+        "url": "https://www.millets.res.in/farmer/2025/Millets_chalisa/English/1Millets_chalisa_pearl_millet.pdf#page=2",
+        "section": "Climate and soils",
+        "accessed_on": "2026-12-27"
+      },
+      "IIMR_GAP": {
+        "publisher": "ICAR-IIMR",
+        "title": "Good Agricultural Practices Manual for Sustainable Millets Production",
+        "url": "https://www.millets.res.in/pub/2026/GAP-English.pdf",
+        "section": "Chapters on sorghum, finger, foxtail, little, kodo and barnyard millet",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_SURFACE_WATER": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Surface irrigation water requirement",
+        "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html",
+        "section": "Average water requirement under surface irrigation",
+        "accessed_on": "2026-12-27"
+      },
+      "TNAU_PADDY_WATER": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Paddy water management",
+        "url": "https://agritech.tnau.ac.in/expert_system/paddy/cultivationpractices3.html",
+        "section": "Water requirements by cultivation method",
+        "accessed_on": "2026-12-27"
+      }
+    },
+    "pestKnowledgeV2Sources": {
+      "S1": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_1.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S2": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_2.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S3": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_4.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S4": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/potato-aphid/",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International biology reference; local prevalence and treatment not established"
+      },
+      "S5": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_2.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S6": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_6.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S7": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_1.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S8": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/onion/onion_1.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S9": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/leafminers/",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International biology reference; local prevalence and treatment not established"
+      },
+      "S10": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/crop_pdf/garlic.pdf#page=7",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S11": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/bulb-mites/",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International biology reference; local prevalence and treatment not established"
+      },
+      "S12": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/carrot/aphids/",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International biology reference; local prevalence and treatment not established"
+      },
+      "S13": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/carrot/nematodes/",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International biology reference; local prevalence and treatment not established"
+      },
+      "S14": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/turmeric_ginger/turmeric_ginger_1.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "S15": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/turmeric_ginger/turmeric_ginger_2.html",
+        "scope": "crop-specific reference",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference"
+      },
+      "T3": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_3.html",
+        "scope": "Tomato leaf-eating caterpillar",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "T5": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_5.html",
+        "scope": "Tomato thrips",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "T6": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_6.html",
+        "scope": "Tomato striped mealybug",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "T7": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_7.html",
+        "scope": "Tomato red spider mite",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "T8": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_8.html",
+        "scope": "Tomato pinworm",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "P3": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_3.html",
+        "scope": "Potato white grub",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "P4": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insect_veg_potato_pest&disease.html",
+        "scope": "Potato pests including tobacco caterpillar",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "P5": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_5.html",
+        "scope": "Potato green leafhopper",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "P7": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_7.html",
+        "scope": "Potato whitefly",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "TU4": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/turmeric_ginger/turmeric_ginger_4.html",
+        "scope": "Turmeric thrips",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "NI_O": {
+        "publisher": "NIPHM",
+        "url": "https://niphm.gov.in/IPMPackages/Onion.pdf",
+        "scope": "National and regional onion pest inventory; description and IPM sections",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Indian extension host evidence; state/district prevalence requires confirmation"
+      },
+      "NI_G": {
+        "publisher": "NIPHM",
+        "url": "https://niphm.gov.in/IPMPackages/Garlic.pdf",
+        "scope": "National and regional garlic pest inventory; description and IPM sections",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Indian extension host evidence; state/district prevalence requires confirmation"
+      },
+      "NI_TU": {
+        "publisher": "NIPHM",
+        "url": "https://niphm.gov.in/IPMPackages/Turmeric.pdf",
+        "scope": "National and regional turmeric pest inventory; description and IPM sections",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Indian extension host evidence; state/district prevalence requires confirmation"
+      },
+      "UC_TH": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/hornworms/",
+        "scope": "North American hornworms",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_TS": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/stink-bugs/",
+        "scope": "Tomato stink bug complex",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_TF": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/flea-beetles/",
+        "scope": "Tomato flea beetles",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_TR": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-russet-mite/",
+        "scope": "Tomato russet mite",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_TW": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/wireworms/",
+        "scope": "Tomato wireworms",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_PW": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/wireworms/",
+        "scope": "Potato wireworms",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_PF": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/flea-beetles/",
+        "scope": "Potato flea beetles",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_PP": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/potato-psyllid/",
+        "scope": "Potato psyllid",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_OM": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/maggots/",
+        "scope": "Onion and seedcorn maggots",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_CA": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/carrot/crown-and-root-aphids/",
+        "scope": "Carrot crown and root aphids",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_OT": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/thrips/",
+        "scope": "Onion and garlic thrips",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_CR": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/carrot-rust-fly/",
+        "scope": "Carrot rust fly root damage",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_CF": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/legacy_assets/PDF/PMG/pmgcarrot.pdf#page=9",
+        "scope": "Carrot flea beetles",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_B": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/beneficial-predators/",
+        "scope": "Predator conservation",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "UC_NE": {
+        "publisher": "UC IPM",
+        "url": "https://ipm.ucanr.edu/home-and-landscape/natural-enemies/",
+        "scope": "Natural enemies of aphids",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "International host and biology reference; Indian occurrence not established by this source"
+      },
+      "EPPO_CPB": {
+        "publisher": "EPPO",
+        "url": "https://gd.eppo.int/taxon/LPTNDE/datasheet",
+        "scope": "Host, morphology, India reported absent",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "India reported absent in EPPO datasheet; not proof of current individual observation"
+      },
+      "TN_CAR": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_carrot.html",
+        "scope": "Carrot root knot host evidence",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "TN_SURVEY": {
+        "publisher": "TNAU",
+        "url": "https://www.agritech.tnau.ac.in/crop_protection/pdf/2020/PSR%20January%202020.pdf#page=5",
+        "scope": "Historical Tamil Nadu survey for tomato pinworm and fruit borer; red spider mite",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension host evidence; not current farm prevalence"
+      },
+      "TU3": {
+        "publisher": "TNAU",
+        "url": "https://agritech.tnau.ac.in/crop_protection/turmeric_ginger/turmeric_ginger_3.html",
+        "scope": "Turmeric leaf roller; host and identification",
+        "reviewedDate": "2026-12-27",
+        "localApplicability": "Tamil Nadu extension reference, no current farm prevalence claim"
+      }
+    },
+    "nutrientDeficiencySources": {
+      "tnau_general": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Diagnosis of nutritional disorders",
+        "url": "https://www.agritech.tnau.ac.in/agriculture/pdf/Diagnosis%20of%20nutritional%20disorders.pdf",
+        "reviewedOn": "2026-12-27",
+        "scope": "Generalized symptoms table and diagnostic limitations (PDF pp. 2–4)"
+      },
+      "tnau_tomato_n": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Tomato: Nitrogen",
+        "url": "https://agritech.tnau.ac.in/horticulture/plant_nutri/tomato_nitrogen.html",
+        "reviewedOn": "2026-12-27",
+        "scope": "Deficiency Symptoms"
+      },
+      "tnau_tomato_mg": {
+        "publisher": "Tamil Nadu Agricultural University",
+        "title": "Tomato: Magnesium",
+        "url": "https://agritech.tnau.ac.in/horticulture/plant_nutri/tomato_magnes.html",
+        "reviewedOn": "2026-12-27",
+        "scope": "Deficiency Symptoms"
+      },
+      "kau_tomato": {
+        "publisher": "Kerala Agricultural University",
+        "title": "Tomato — Nutrient Deficiency",
+        "url": "https://www.celkau.in/Crops/Vegetables/tomato/deficiency.php",
+        "reviewedOn": "2026-12-27",
+        "scope": "Nutrient-specific Symptoms sections"
+      },
+      "kau_potato": {
+        "publisher": "Kerala Agricultural University",
+        "title": "Potato — Nutrient Deficiency",
+        "url": "https://www.celkau.in/crops/vegetables/potato/deficiency.php",
+        "reviewedOn": "2026-12-27",
+        "scope": "Nutrient-specific Symptoms sections"
+      },
+      "kau_onion": {
+        "publisher": "Kerala Agricultural University",
+        "title": "Onion — Nutrient Deficiency",
+        "url": "https://www.celkau.in/Crops/Vegetables/onion/deficiency.php",
+        "reviewedOn": "2026-12-27",
+        "scope": "Nutrient-specific Symptoms sections"
+      },
+      "kau_turmeric": {
+        "publisher": "Kerala Agricultural University",
+        "title": "Turmeric — Nutrient Deficiency",
+        "url": "https://www.celkau.in/Crops/spices/turmeric/deficiency.php",
+        "reviewedOn": "2026-12-27",
+        "scope": "Nutrient-specific Symptoms sections"
+      },
+      "kau_carrot": {
+        "publisher": "Kerala Agricultural University",
+        "title": "Carrot — Nutrient Deficiency",
+        "url": "https://celkau.in/ecropdoctor/vegetables/carrot/deficiency.php",
+        "reviewedOn": "2026-12-27",
+        "scope": "Nutrient-specific Symptoms sections; no Fe section available"
+      },
+      "nhrdf_allium": {
+        "publisher": "National Horticultural Research and Development Foundation",
+        "title": "Nutrient Deficiency and their Management in Onion and Garlic",
+        "url": "https://www.nhrdf.org/pdf/TB15-Nutrient%20Deficiency%20and%20their%20Management%20in%20Onion%20and%20Garlic_27-05-2022.pdf",
+        "reviewedOn": "2026-12-27",
+        "scope": "Printed pp. 3–6, nutrient symptom sections; PDF multi-column extraction interpreted conservatively"
+      },
+      "umn_water": {
+        "publisher": "University of Minnesota Extension",
+        "title": "Irrigation strategies for vegetables",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/irrigation-strategies-for-vegetables",
+        "reviewedOn": "2026-12-27",
+        "scope": "Blossom end rot and water-related disorders"
+      }
+    },
+    "cropTaskSourceRegistry": {
+      "sources": [
+        {
+          "sourceId": "TNAU-TUR-01",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "turmeric"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TUR-01"
+        },
+        {
+          "sourceId": "TNAU-TOM-01",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "tomato"
+          ],
+          "verificationStatus": "UNVERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TOM-01"
+        },
+        {
+          "sourceId": "TNAU-ONI-01",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "onion"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-ONI-01",
+          "applicableSubtypes": [
+            "small_aggregatum_onion"
+          ]
+        },
+        {
+          "sourceId": "TNAU-GAR-01",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "garlic"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-GAR-01"
+        },
+        {
+          "sourceId": "TNAU-POT-01",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "potato"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-POT-01"
+        },
+        {
+          "sourceId": "TNAU-CAR-01",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "carrot"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-CAR-01"
+        },
+        {
+          "sourceId": "TNAU-TOM-02",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "tomato"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TOM-02"
+        },
+        {
+          "sourceId": "TNAU-TUR-02",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "turmeric"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TUR-02"
+        },
+        {
+          "sourceId": "TNAU-TUR-03",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "turmeric"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TUR-03"
+        },
+        {
+          "sourceId": "IISR-TUR-01",
+          "organization": "ICAR-IISR",
+          "applicableCrops": [
+            "turmeric"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#IISR-TUR-01"
+        },
+        {
+          "sourceId": "TN-TUR-01",
+          "organization": "Tamil Nadu Agriculture Department / TN Agrisnet",
+          "applicableCrops": [
+            "turmeric"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TN-TUR-01"
+        },
+        {
+          "sourceId": "TNAU-TOM-03",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "tomato"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TOM-03"
+        },
+        {
+          "sourceId": "TNAU-ONI-02",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "onion"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-ONI-02",
+          "applicableSubtypes": [
+            "large_common_bulb_onion"
+          ]
+        },
+        {
+          "sourceId": "TNAU-ONI-03",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "onion"
+          ],
+          "verificationStatus": "CONDITIONALLY_APPLICABLE",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-ONI-03",
+          "applicableSubtypes": [
+            "small_aggregatum_onion",
+            "large_common_bulb_onion"
+          ]
+        },
+        {
+          "sourceId": "TN-POT-01",
+          "organization": "Tamil Nadu Agriculture Department / TN Agrisnet",
+          "applicableCrops": [
+            "potato"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TN-POT-01"
+        },
+        {
+          "sourceId": "ICAR-POT-01",
+          "organization": "ICAR",
+          "applicableCrops": [
+            "potato"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#ICAR-POT-01"
+        },
+        {
+          "sourceId": "ICAR-TOM-01",
+          "organization": "ICAR",
+          "applicableCrops": [
+            "tomato"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#ICAR-TOM-01"
+        },
+        {
+          "sourceId": "TNAU-POT-02",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "potato"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-POT-02"
+        },
+        {
+          "sourceId": "TNAU-CAR-02",
+          "organization": "TNAU Agritech Portal",
+          "applicableCrops": [
+            "carrot"
+          ],
+          "verificationStatus": "SOURCE_VERIFIED",
+          "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-CAR-02"
+        }
+      ]
+    },
+    "diseaseSymptomSourceRegistry": {
+      "schemaVersion": "1.0.0",
+      "updatedAt": "2026-12-27",
+      "sources": [
+        {
+          "sourceId": "TNAU_POTATO",
+          "authority": "Tamil Nadu Agricultural University (TNAU)",
+          "name": "TNAU Agritech Portal — Potato Crop Protection",
+          "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato.html",
+          "coveredDiseases": [
+            "potato_early_blight",
+            "potato_late_blight"
+          ]
+        },
+        {
+          "sourceId": "TNAU_TOMATO",
+          "authority": "Tamil Nadu Agricultural University (TNAU)",
+          "name": "TNAU Agritech Portal — Tomato Crop Protection",
+          "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+          "coveredDiseases": [
+            "tomato_early_blight",
+            "tomato_late_blight"
+          ]
+        },
+        {
+          "sourceId": "UCIPM_POTATO_EB",
+          "authority": "UC IPM (University of California)",
+          "name": "Potato Early Blight Pest Management Guidelines",
+          "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+          "coveredDiseases": [
+            "potato_early_blight"
+          ]
+        },
+        {
+          "sourceId": "UCIPM_POTATO_LB",
+          "authority": "UC IPM (University of California)",
+          "name": "Potato Late Blight Pest Management Guidelines",
+          "url": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+          "coveredDiseases": [
+            "potato_late_blight"
+          ]
+        },
+        {
+          "sourceId": "UCIPM_TOMATO_EB",
+          "authority": "UC IPM (University of California)",
+          "name": "Tomato Early Blight Pest Management Guidelines",
+          "url": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/",
+          "coveredDiseases": [
+            "tomato_early_blight"
+          ]
+        },
+        {
+          "sourceId": "UCIPM_TOMATO_LB",
+          "authority": "UC IPM (University of California)",
+          "name": "Tomato Late Blight Pest Management Guidelines",
+          "url": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+          "coveredDiseases": [
+            "tomato_late_blight"
+          ]
+        }
+      ]
+    },
+    "cropRecommendationSourceRegistry": {
+      "sources": [
+        {
+          "id": "TNAU_AGRO_CLIMATIC",
+          "name": "TNAU Agritech Portal — Agro-Climatic Zones of Tamil Nadu",
+          "url": "https://agritech.tnau.ac.in/agriculture/agri_agroclimatic_zones.html"
+        },
+        {
+          "id": "TNAU_CROP_PROD",
+          "name": "TNAU Crop Production Guide",
+          "url": "https://agritech.tnau.ac.in/agriculture/agri_index.html"
+        },
+        {
+          "id": "TN_AGRI_DEPT",
+          "name": "Tamil Nadu Department of Agriculture",
+          "url": "https://www.tnagrisnet.tn.gov.in/"
+        }
+      ]
+    },
+    "farmResearchSourceRegistry": [
+      {
+        "id": "TNAU-TUR-01",
+        "org": "TNAU Agritech Portal",
+        "crop": "turmeric",
+        "documentTitle": "Horticulture :: Plant protection",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_spice_turmeric_varieties.html",
+        "section": "Turmeric BSR 3",
+        "publicationDate": null,
+        "lastUpdated": "2022-12",
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Turmeric BSR 3",
+        "subtype": "BSR 3",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "rhizome cultivation",
+        "conditions": "May-June planting and 240-250 day duration in variety description",
+        "limitations": "Coimbatore, Tirupur, Erode, Salem, Dharmapuri and Krishnagiri suitability list. No irrigation threshold or universal duration.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-TOM-01",
+        "org": "TNAU Agritech Portal",
+        "crop": "tomato",
+        "documentTitle": null,
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_tomato_Soil.html",
+        "section": null,
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": null,
+        "evidenceLocator": null,
+        "subtype": null,
+        "region": null,
+        "method": null,
+        "conditions": null,
+        "limitations": "Both host variants inaccessible. Preserve original ID, use TOM-02 only within documented scope.",
+        "status": "UNVERIFIED",
+        "attemptedOn": "2026-12-21"
+      },
+      {
+        "id": "TNAU-TOM-02",
+        "org": "TNAU Agritech Portal",
+        "crop": "tomato",
+        "documentTitle": "ICT-AAS-tomato",
+        "url": "https://agritech.tnau.ac.in/govt_schemes_services/aas/tomato.html",
+        "section": "HYBRID TOMATO / Nursery preparation, Field preparation and planting, Irrigation",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Nursery preparation, Field preparation and planting, Irrigation",
+        "subtype": "COTH 1 and COTH 2",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "nursery transplants on ridges with furrows",
+        "conditions": "Guide describes transplanting at 25 days and irrigation on third day of planting",
+        "limitations": "Counting convention unresolved. No universal drip duration or cracking trigger.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-POT-01",
+        "org": "TNAU Agritech Portal",
+        "crop": "potato",
+        "documentTitle": "Horticulture :: Fruit Crops :: Veg crops",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_veg_fert_potato.html",
+        "section": "Potato / first paragraph",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "first paragraph",
+        "subtype": "unspecified",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "split fertilization",
+        "conditions": "FYM and bioinputs plus split N/P/K baseline in Phase B summary are documented",
+        "limitations": "Source uses sowing as timing anchor. No soil-specific equation or field authorization.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-CAR-01",
+        "org": "TNAU Agritech Portal",
+        "crop": "carrot",
+        "documentTitle": "Horticulture :: Fruit Crops :: Veg crops",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_veg_fert_carrot.html",
+        "section": "Carrot / first paragraph before Beet root",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "first paragraph before Beet root",
+        "subtype": "unspecified",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "sown crop",
+        "conditions": "Basal FYM, NPK and zinc and subsequent 45:45:45 kg/ha NPK after 45 days from sowing",
+        "limitations": "After 45 days does not establish an exact day, vegetative stage or personalized dose.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-GAR-01",
+        "org": "TNAU Agritech Portal",
+        "crop": "garlic",
+        "documentTitle": "Horticulture :: Vegetables:: Garlic",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_garlic.html",
+        "section": "Ooty 1 / Preparation and planting / Irrigation / Application of fertilizers / Harvest",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Harvest",
+        "subtype": "Ooty 1 duration only, otherwise guide scope",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "clove planting",
+        "conditions": "Ooty 1 duration 120-130 days. Third-day irrigation and weekly interval described. Yellowing or browning tops beginning to dry indicate harvest. FYM and basal NPK summary supported.",
+        "limitations": "MgSO4 unit unclear. Summary omits later nitrogen. No automated dose.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-ONI-01",
+        "org": "TNAU Agritech Portal",
+        "crop": "onion",
+        "documentTitle": "Horticulture :: Vegetables::Small onion",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_small%20onion.html",
+        "section": "Season / transplanting / Irrigation / Harvest and Yield",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Harvest and Yield",
+        "subtype": "small_aggregatum_onion",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "bulbs or seedlings, irrigation text refers to seedlings",
+        "conditions": "Seedling irrigation at planting, third day and weekly thereafter. Withhold 10 days before harvest. Drooping green tops indicate harvest. Heavy rain can impair germination and bulb formation.",
+        "limitations": "No large onion extrapolation, no general cancellation authority. Harvest date must be established independently.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-TUR-02",
+        "org": "TNAU Agritech Portal",
+        "crop": "turmeric",
+        "documentTitle": "Horticulture :: Plant protection",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_turmeric.html",
+        "section": "Soil / Season",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Season",
+        "subtype": "unspecified",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "field cultivation",
+        "conditions": "May-June window and well-drained soil",
+        "limitations": "No rainfall threshold inferred.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-TUR-03",
+        "org": "TNAU Agritech Portal",
+        "crop": "turmeric",
+        "documentTitle": "TNAU Agritech Portal :: Indigenous Farming",
+        "url": "https://agritech.tnau.ac.in/itk/itk_crop_spices_Manjal.html",
+        "section": "Manjal - Turmeric / first paragraph",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "first paragraph",
+        "subtype": "unnamed local variety",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "traditional organic",
+        "conditions": "October-November (Puratasi, Iypasi) reported with higher rainfall tolerance",
+        "limitations": "Traditional account only. District, rainfall amounts and transferability unknown. Harvest account varies with intercropping.",
+        "status": "CONDITIONALLY_APPLICABLE"
+      },
+      {
+        "id": "IISR-TUR-01",
+        "org": "ICAR-IISR",
+        "crop": "turmeric",
+        "documentTitle": "Turmeric– Good Agricultural Practices",
+        "url": "https://spices.res.in/storage/app/public/pdfs/TURMERIC/1ENG.pdf",
+        "section": "Rhizome rot / Management and Shoot borer",
+        "publicationDate": "2019-09",
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Management and Shoot borer",
+        "subtype": "unspecified",
+        "region": "India",
+        "method": "rainfed or irrigated",
+        "conditions": "Yellow margins and soft water-soaked collar described with rot near monsoon onset. Drainage advised. Bore holes with frass and a withered central shoot described for shoot borer.",
+        "limitations": "Observation cues only. No definitive diagnosis, immediate intervention timing or recovery clearance.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TN-TUR-01",
+        "org": "Tamil Nadu Agriculture Department / TN Agrisnet",
+        "crop": "turmeric",
+        "documentTitle": "XXVI. 3 : CROPPING SEASON FOR MAJOR HORTICULTURE AND PLANTATION CROPS",
+        "url": "https://www.tnagrisnet.tn.gov.in/dashboard/report/26_03.pdf",
+        "section": "XXVI.3 / spices row 4 Turmeric",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "spices row 4 Turmeric",
+        "subtype": "unspecified",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "unspecified",
+        "conditions": "May-June seasonal listing",
+        "limitations": "State calendar lacks site or cultivar conditions.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-TOM-03",
+        "org": "TNAU Agritech Portal",
+        "crop": "tomato",
+        "documentTitle": "Horticulture :: Vegetables::Tomato",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_tomato_fertigation.html",
+        "section": "Fertigation table / stages 1-3",
+        "publicationDate": null,
+        "lastUpdated": "2023-06",
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "stages 1-3",
+        "subtype": "hybrid tomato",
+        "region": "Tamil Nadu guidance context, district unspecified unless stated",
+        "method": "drip fertigation",
+        "conditions": "Table distinguishes establishment and flowering phases",
+        "limitations": "Schedule does not prove actual observed stage.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-ONI-02",
+        "org": "TNAU Agritech Portal",
+        "crop": "onion",
+        "documentTitle": "Horticulture :: Vegetables::Bellary onion",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_bellaryonion.html",
+        "section": "Bellary onion / Planting, Irrigation, Harvest before Yield",
+        "publicationDate": null,
+        "lastUpdated": "2013-08-26",
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Bellary onion / Planting, Irrigation, Harvest before Yield",
+        "subtype": "large_common_bulb_onion",
+        "region": "Tamil Nadu guidance context",
+        "method": "Bellary ridge transplant",
+        "conditions": "45-day seedlings, weekly irrigation after establishment. Stop one week before harvest. 75% leaf drying or top fall cited.",
+        "limitations": "Separate fertigation section differs. No generic onion cutoff.",
+        "status": "CONDITIONALLY_APPLICABLE"
+      },
+      {
+        "id": "TNAU-ONI-03",
+        "org": "TNAU Agritech Portal",
+        "crop": "onion",
+        "documentTitle": "Horticulture :: Vegetables::Bellary onion",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_bellaryonion.html",
+        "section": "Big onion and aggregatum onion production through fertigation / Harvesting and post harvest management",
+        "publicationDate": null,
+        "lastUpdated": "2013-08-26",
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Big onion and aggregatum onion production through fertigation / Harvesting and post harvest management",
+        "subtype": "large_common_bulb_onion and small_aggregatum_onion",
+        "region": "Tamil Nadu guidance context",
+        "method": "fertigation only",
+        "conditions": "Section describes 15 days withholding and harvest one week after 50% top fall.",
+        "limitations": "Mixed subtype scope. Do not combine with conventional guidance or import chemical treatments.",
+        "status": "CONDITIONALLY_APPLICABLE"
+      },
+      {
+        "id": "TN-POT-01",
+        "org": "Tamil Nadu Agriculture Department / TN Agrisnet",
+        "crop": "potato",
+        "documentTitle": "XXVI. 3 : CROPPING SEASON FOR MAJOR HORTICULTURE AND PLANTATION CROPS",
+        "url": "https://www.tnagrisnet.tn.gov.in/dashboard/report/26_03.pdf",
+        "section": "XXVI.3 / vegetables row 18",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "XXVI.3 / vegetables row 18",
+        "subtype": "unspecified",
+        "region": "Tamil Nadu guidance context",
+        "method": "hills versus plains",
+        "conditions": "Hills March-April or August-September versus plains October-November",
+        "limitations": "Calendar only. No stage model.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "ICAR-POT-01",
+        "org": "ICAR",
+        "crop": "potato",
+        "documentTitle": "Indian Horticulture, November–December 2019",
+        "titleScope": "Issue identified by archive filename. Exact late blight article title unresolved.",
+        "url": "https://www.icar.gov.in/sites/default/files/2022-06/IH-November-December-2019.pdf",
+        "section": "Indian Horticulture / late blight / Use of healthy seed",
+        "publicationDate": "2019-11/12 issue",
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Indian Horticulture / late blight / Use of healthy seed",
+        "subtype": "unspecified",
+        "region": "India, locality unspecified",
+        "method": "seed tubers",
+        "conditions": "Inconspicuous tuber lesions may escape sorting and carry infection into the next season.",
+        "limitations": "Observation gap only. No automated diagnosis.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "ICAR-TOM-01",
+        "org": "ICAR",
+        "crop": "tomato",
+        "documentTitle": "Selected Agricultural Technologies – A Compendium",
+        "titleScope": "Archive filename, title page unavailable. Opened section PLANT PROTECTION.",
+        "url": "https://icar.gov.in/sites/default/files/2023-02/Selected-Agricultural-Technologies-A%20Compendium.pdf",
+        "section": "Plant Protection / TOMATO, printed page 22",
+        "publicationDate": null,
+        "lastUpdated": null,
+        "accessDate": "2026-12-21",
+        "evidenceLocator": "Plant Protection / TOMATO, printed page 22",
+        "subtype": "unspecified",
+        "region": "India, locality unspecified",
+        "method": "IPM",
+        "conditions": "Fruit borer, whitefly, leaf curl and Alternaria blight identified in IIVR discussion.",
+        "limitations": "No local incidence, treatment or recovery threshold.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-POT-02",
+        "org": "TNAU Agritech Portal",
+        "crop": "potato",
+        "documentTitle": "Horticulture :: Vegetables:: Potato",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_potato.html",
+        "section": "Varieties, planting, irrigation, after cultivation and plant protection",
+        "evidenceLocator": "Sprouted tubers, tuber moth and brown rot paragraphs",
+        "publicationDate": null,
+        "lastUpdated": "2013-08-26",
+        "accessDate": "2026-12-21",
+        "region": "Tamil Nadu hills and plains, check local suitability",
+        "subtype": "Listed Kufri varieties",
+        "method": "Seed tuber planting",
+        "conditions": "Sprouted seed tubers, earthing up, drainage, tuber moth and late blight observations.",
+        "limitations": "Historic guide. No chemical, scheduling or diagnosis authority. No general maturity threshold.",
+        "status": "SOURCE_VERIFIED"
+      },
+      {
+        "id": "TNAU-CAR-02",
+        "org": "TNAU Agritech Portal",
+        "crop": "carrot",
+        "documentTitle": "Horticulture :: Vegetables:: Carrot",
+        "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_carrot.html",
+        "section": "Varieties, sowing, thinning, irrigation and plant protection",
+        "evidenceLocator": "Hills, thinning, root knot nematode and leaf spot paragraphs",
+        "publicationDate": null,
+        "lastUpdated": "2013-08-26",
+        "accessDate": "2026-12-21",
+        "region": "Tamil Nadu hills and plains, check local suitability",
+        "subtype": "Ooty-1 and Early Nantes in hills. New Korda spelling differs from draft.",
+        "method": "Direct sowing",
+        "conditions": "Sowing, terrain-specific thinning, irrigation, root knot nematodes and leaf spot.",
+        "limitations": "Historic guide. No chemical, scheduling or diagnosis authority. No general maturity threshold.",
+        "status": "SOURCE_VERIFIED"
+      }
+    ],
+    "fertilizerSourceRegistry": {
+      "sources": [
+        {
+          "id": "TNAU_SOIL",
+          "url": "https://agritech.tnau.ac.in/agriculture/agri_soil_soiltesting.html"
+        },
+        {
+          "id": "TNAU_ORG",
+          "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_index.html"
+        },
+        {
+          "id": "SHC_GOV",
+          "url": "https://soilhealth.dac.gov.in/"
+        }
+      ]
+    },
+    "modelsKnowledgeSourceRegistry": {
+      "version": "1.0.0",
+      "lastReviewed": "2026-12-25",
+      "sources": [
+        {
+          "id": "shc_da_fw_india",
+          "nameEn": "Soil Health Card Scheme — Dept. of Agriculture & Farmers Welfare, Govt. of India",
+          "nameTa": "மண் வள அட்டைத் திட்டம் — வேளாண்மை மற்றும் விவசாயிகள் நலத்துறை, இந்திய அரசு",
+          "shortName": "Govt. of India SHC",
+          "url": "https://soilhealth.dac.gov.in/",
+          "scope": "12-parameter standard soil testing, sampling protocol, EC/NPK/micronutrient critical limits",
+          "verified": true
+        },
+        {
+          "id": "tnau_agritech_soil",
+          "nameEn": "TNAU Agritech Portal — Soil Health & Nutrient Management",
+          "nameTa": "தமிழ்நாடு வேளாண்மைப் பல்கலைக்கழகம் (TNAU) — மண் வளம் மற்றும் ஊட்டச்சத்து மேலாண்மை",
+          "shortName": "TNAU Agritech",
+          "url": "https://agritech.tnau.ac.in/agriculture/agri_soil_index.html",
+          "scope": "Tamil Nadu soil classification, reclamation principles, organic/biofertilizer & split nutrient guidance",
+          "verified": true
+        },
+        {
+          "id": "tn_mannvalam",
+          "nameEn": "Tamil Mannvalam — Dept. of Agriculture, Govt. of Tamil Nadu",
+          "nameTa": "தமிழ் மண்வளம் — வேளாண்மைத் துறை, தமிழ்நாடு அரசு",
+          "shortName": "Tamil Mannvalam",
+          "url": "https://tnagriculture.in/",
+          "scope": "Tamil Nadu village-level soil fertility reference and soil testing lab network",
+          "verified": true
+        },
+        {
+          "id": "icar_iiss_stcr",
+          "nameEn": "ICAR-IISS AICRP on Soil Test Crop Response (STCR-IPNS)",
+          "nameTa": "ICAR-IISS மண் பரிசோதனை பயிர் விளைச்சல் (STCR-IPNS)",
+          "shortName": "ICAR-IISS STCR",
+          "url": "https://iiss.icar.gov.in/",
+          "scope": "Future STCR-IPNS equation interface (automatic dosage calculation currently disabled pending verified coefficients)",
+          "verified": true
+        }
+      ]
+    },
+    "cattleCareSources": {
+      "nddb_animal_nutrition": {
+        "organization": "National Dairy Development Board (NDDB)",
+        "title": "Animal Nutrition Booklet",
+        "url": "https://www.nddb.coop/sites/default/files/pdfs/Animal-Nutrition-booklet.pdf",
+        "section": "General Cattle Feeding & Water",
+        "publicationDate": null,
+        "validationStatus": "source_url_referenced_timing_unverified"
+      },
+      "nddb_rbp": {
+        "organization": "National Dairy Development Board (NDDB)",
+        "title": "Ration Balancing Programme",
+        "url": "https://www.nddb.coop/sites/default/files/pdfs/Ration_Balancing_Programme%5B1%5D.pdf",
+        "section": "Dairy Cattle Nutrition Overview",
+        "publicationDate": null,
+        "validationStatus": "source_url_referenced_timing_unverified"
+      },
+      "nddb_calf": {
+        "organization": "National Dairy Development Board (NDDB)",
+        "title": "Calf Nutrition",
+        "url": "https://www.nddb.coop/sites/default/files/pdfs/Calf_Nutrition%5B1%5D.pdf",
+        "section": "Calf Feeding & Management",
+        "publicationDate": null,
+        "validationStatus": "source_url_referenced_timing_unverified"
+      },
+      "tnau_forage": {
+        "organization": "Tamil Nadu Agricultural University (TNAU)",
+        "title": "Agritech Portal — Forage Crops",
+        "url": "https://agritech.tnau.ac.in/agriculture/foragecrops_cumbunapier.html",
+        "section": "Fodder Crops",
+        "publicationDate": null,
+        "validationStatus": "source_url_referenced_timing_unverified"
+      }
+    },
+    "tamilNaduCattleFeedSources": {
+      "napier": "https://agritech.tnau.ac.in/agriculture/foragecrops_cumbunapier.html",
+      "cowpea": "https://agritech.tnau.ac.in/agriculture/foragecrops_foddercowpea.html",
+      "cowpea5": "https://agritech.tnau.ac.in/agriculture/CropProduction/Forage%20Crops/foragecrops_foddercowpea.html",
+      "nddb": "https://www.nddb.coop/sites/default/files/pdfs/Animal-Nutrition-booklet.pdf",
+      "rbp": "https://www.nddb.coop/sites/default/files/pdfs/Ration_Balancing_Programme%5B1%5D.pdf",
+      "calf": "https://www.nddb.coop/sites/default/files/pdfs/Calf_Nutrition%5B1%5D.pdf"
+    }
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "version": "ai3_1_v1.0.0",
+  "domain": "disease",
+  "recordCount": 7,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_1_DIS01",
+      "domain": "disease",
+      "cropId": "tomato",
+      "title": {
+        "en": "Early blight screening",
+        "ta": "தக்காளி ஆரம்பக் கருகல் நோய் ஆய்வு"
+      },
+      "sourceIds": [
+        "D01"
+      ],
+      "questions": {
+        "en": "Why do lower tomato leaves have ringed spots?",
+        "ta": "தக்காளியின் கீழ் இலைகளில் வளையப் புள்ளிகள் ஏன்?",
+        "tanglish": "Thakkali keezha ilaila ring spots yen?"
+      },
+      "answers": {
+        "en": "Early blight is one possibility when lower foliage develops dark target-like lesions and surrounding yellowing. Remove infected debris safely and consider rotation away from related crops. A photo alone does not establish the cause.",
+        "ta": "கீழ் இலைகளில் வளையங்களுடன் கரும்புள்ளிகளும் சுற்றிலும் மஞ்சள் நிறமும் இருந்தால் ஆரம்பக் கருகல் ஒரு சாத்தியம். பாதிக்கப்பட்ட பயிர் எச்சங்களை பாதுகாப்பாக அகற்றி, தொடர்பில்லாத பயிர்களுடன் சுழற்சி முறையைப் பரிசீலிக்கவும். படம் மட்டும் நோயை உறுதிப்படுத்தாது.",
+        "tanglish": "Lower leaves-la ring spots, yellowing irundha early blight possibility. Infected debris safe-ah remove pannunga; crop rotation consider pannunga. Photo mattum confirmation illa."
+      },
+      "clarificationFields": "Leaf position, rings, recent humidity and photos.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_DIS02",
+      "domain": "disease",
+      "cropId": "tomato",
+      "title": {
+        "en": "Late blight screening",
+        "ta": "தக்காளி பிந்தைய கருகல் நோய் ஆய்வு"
+      },
+      "sourceIds": [
+        "D01"
+      ],
+      "questions": {
+        "en": "Tomato leaves turn brown quickly after rain. Why?",
+        "ta": "மழைக்குப் பிறகு தக்காளி இலைகள் வேகமாகக் கருகுவது ஏன்?",
+        "tanglish": "Mazhai apram thakkali ilai seekiram brown aagudhu yen?"
+      },
+      "answers": {
+        "en": "Late blight is a possible cause of spreading brown-purple lesions in damp weather. Avoid overhead watering and seek prompt agricultural inspection if damage is spreading rapidly. Check stems and fruit too.",
+        "ta": "ஈரமான சூழலில் பழுப்பு அல்லது ஊதா நிறப் பாதிப்பு பரவினால் பிந்தைய கருகல் ஒரு சாத்தியம். மேலிருந்து நீர் தெளிப்பதைத் தவிர்த்து, பாதிப்பு வேகமாகப் பரவினால் வேளாண் நிபுணரிடம் உடனே ஆலோசிக்கவும். தண்டு, பழத்தையும் பாருங்கள்.",
+        "tanglish": "Wet weather-la brown-purple lesions spread aana late blight possibility. Overhead watering avoid panni fast spread-na expert help seek pannunga."
+      },
+      "clarificationFields": "Recent rain, rate of spread, stem and fruit symptoms.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_DIS03",
+      "domain": "disease",
+      "cropId": "tomato",
+      "title": {
+        "en": "Bacterial wilt screening",
+        "ta": "தக்காளி பாக்டீரியா வாடல் ஆய்வு"
+      },
+      "sourceIds": [
+        "D01"
+      ],
+      "questions": {
+        "en": "Why is my tomato plant suddenly wilting?",
+        "ta": "தக்காளிச் செடி திடீரென வாடுவது ஏன்?",
+        "tanglish": "Thakkali sedi sudden-ah vaadudhu yen?"
+      },
+      "answers": {
+        "en": "Bacterial wilt is among the possible causes, especially if internal stem tissue is discoloured. Water stress and other wilts can look similar. Avoid moving contaminated soil or tools, and request diagnostic confirmation before treatment.",
+        "ta": "தண்டின் உட்பகுதியில் நிறமாற்றம் இருந்தால் பாக்டீரியா வாடல் ஒரு சாத்தியம். நீர்ப்பற்றாக்குறையும் பிற வாடல் நோய்களும் இதுபோல் இருக்கலாம். பாதிக்கப்பட்ட மண் அல்லது கருவிகளைப் பிற இடங்களுக்கு எடுத்துச் செல்லாதீர்கள். சிகிச்சைக்கு முன் நோயை உறுதிப்படுத்தவும்.",
+        "tanglish": "Stem inside discolouration irundha bacterial wilt possibility. Water stress or other wilt-um irukkalam. Soil/tools spread avoid panni confirmation edunga."
+      },
+      "clarificationFields": "Soil moisture, sudden or gradual wilt, stem changes.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_DIS04",
+      "domain": "disease",
+      "cropId": "onion",
+      "title": {
+        "en": "Purple blotch screening",
+        "ta": "வெங்காய ஊதா புள்ளி நோய் ஆய்வு"
+      },
+      "sourceIds": [
+        "D02"
+      ],
+      "questions": {
+        "en": "Onion leaves have purple ringed spots. What is it?",
+        "ta": "வெங்காய இலைகளில் ஊதா வளையப் புள்ளிகள் என்ன?",
+        "tanglish": "Vengaya ilaila purple ring spot enna?"
+      },
+      "answers": {
+        "en": "Purple blotch is a candidate when elongated lesions darken into concentric rings and leaf tips die back. Improve drainage and use healthy planting bulbs for future crops. Severe or uncertain cases need confirmation.",
+        "ta": "நீண்ட புள்ளிகளில் கருமையான வளையங்களும் நுனியிலிருந்து இலை வாடுதலும் இருந்தால் ஊதா புள்ளி நோய் ஒரு சாத்தியம். வடிகாலை மேம்படுத்தி, அடுத்த சாகுபடிக்கு நோயற்ற நடவுக் குமிழ்களைத் தேர்வு செய்யவும்.",
+        "tanglish": "Elongated dark ring spots, tip drying irundha purple blotch possibility. Drainage improve pannunga; healthy bulbs use pannunga. Expert confirmation edunga."
+      },
+      "clarificationFields": "Small or big onion, lesion shape, spread, moisture.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_DIS05",
+      "domain": "disease",
+      "cropId": "potato",
+      "title": {
+        "en": "Late blight screening",
+        "ta": "உருளைக்கிழங்கு பிந்தைய கருகல் ஆய்வு"
+      },
+      "sourceIds": [
+        "D03"
+      ],
+      "questions": {
+        "en": "What causes wet black spots on potato leaves?",
+        "ta": "உருளைக்கிழங்கு இலைகளில் ஈரமான கரும்புள்ளிகள் ஏன்?",
+        "tanglish": "Potato ilaila wet black spot yen?"
+      },
+      "answers": {
+        "en": "Late blight is suspected when initially wet-looking spots darken, with pale fungal-like growth underneath leaves in humidity. It can affect tubers and stems too. Get prompt field assessment, and keep visibly affected tubers separate from healthy ones.",
+        "ta": "ஈரமாகத் தோன்றும் புள்ளிகள் கருமையாகி, ஈரப்பதத்தில் இலையின் அடியில் வெளிர் வளர்ச்சி தெரிந்தால் பிந்தைய கருகல் சந்தேகம். தண்டு, கிழங்கும் பாதிக்கலாம். விரைவில் வயல் ஆய்வு செய்து, பாதிக்கப்பட்ட கிழங்குகளைத் தனியே வைக்கவும்.",
+        "tanglish": "Wet spots dark aagudhu, leaf underside white growth irundha late blight suspect. Stem/tuber check pannunga. Expert assessment seek panni affected tubers separate pannunga."
+      },
+      "clarificationFields": "Underside photos, humid weather, tuber and stem signs.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_DIS06",
+      "domain": "disease",
+      "cropId": "garlic",
+      "title": {
+        "en": "Garlic mosaic screening",
+        "ta": "பூண்டு மொசைக் நோய் ஆய்வு"
+      },
+      "sourceIds": [
+        "D04"
+      ],
+      "questions": {
+        "en": "Why do garlic leaves look mottled?",
+        "ta": "பூண்டு இலைகளில் நிறத்திட்டுகள் ஏன்?",
+        "tanglish": "Poondu ilaila mosaic maari colour yen?"
+      },
+      "answers": {
+        "en": "Mosaic virus is a possible explanation for patchy leaf colour. The TNAU reference associates transmission with an eriophyid mite. Check planting material and request diagnosis because nutrient or other stress may resemble mottling.",
+        "ta": "இலைகளில் திட்டுத்திட்டாக நிறமாற்றம் இருந்தால் மொசைக் வைரஸ் ஒரு சாத்தியம். மிகச் சிறிய சிலந்திப்பேன் மூலம் பரவலாம் என ஆதாரம் குறிப்பிடுகிறது. ஊட்டச்சத்து குறைபாடும் இதுபோல் தோன்றலாம்; நோயை உறுதிப்படுத்தவும்.",
+        "tanglish": "Patchy leaf colour-na mosaic virus possibility. Tiny mite transmission reference-la irukku. Nutrient stress-um similar; diagnosis edunga."
+      },
+      "clarificationFields": "Mottled pattern, planting material, affected plants and photos.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_DIS07",
+      "domain": "disease",
+      "cropId": "turmeric",
+      "title": {
+        "en": "Rhizome rot screening",
+        "ta": "மஞ்சள் கிழங்கு அழுகல் ஆய்வு"
+      },
+      "sourceIds": [
+        "D05"
+      ],
+      "questions": {
+        "en": "Turmeric leaves yellow and the base is soft. Why?",
+        "ta": "மஞ்சள் இலைகள் மஞ்சளாகி அடிப்பகுதி மென்மையாக உள்ளது ஏன்?",
+        "tanglish": "Manjal ilai yellow, base soft-ah irukku yen?"
+      },
+      "answers": {
+        "en": "Rhizome rot is plausible with lower-leaf yellowing, wet or soft basal tissue and decaying rhizomes. Check drainage, arrange inspection, and use clean rhizomes and rotation for prevention. Yellow leaves alone are insufficient for diagnosis.",
+        "ta": "கீழ் இலை மஞ்சளாதல், ஈரமான மென்மையான அடிப்பகுதி, கிழங்கு அழுகல் ஆகியவை இருந்தால் கிழங்கு அழுகல் ஒரு சாத்தியம். வடிகாலைச் சரிபார்த்து நிபுணர் ஆய்வு பெறவும். நோயற்ற கிழங்கு மற்றும் பயிர்ச் சுழற்சி தடுப்புக்கு உதவும்.",
+        "tanglish": "Lower leaf yellow, base wet/soft and rhizome rot irundha rot possibility. Drainage check, expert inspection, clean planting rhizome and rotation. Yellow leaf mattum proof illa."
+      },
+      "clarificationFields": "Basal tissue, rhizome condition, drainage, patch pattern.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    }
+  ]
+}

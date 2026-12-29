@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-20T11:05:44+05:30",
+  "candidates": [
+    {
+      "crop": "Cucumber",
+      "repo": "ixrbhii/cucumber-disease-convnext",
+      "url": "https://huggingface.co/ixrbhii/cucumber-disease-convnext",
+      "format": "safetensors",
+      "architecture": "ConvNeXt (timm)",
+      "license": "cc-by-4.0",
+      "status": "VERIFIED_DOWNLOADABLE_MODEL"
+    },
+    {
+      "crop": "Turmeric",
+      "repo": "loni-lolita/turmeric-disease-model",
+      "url": "https://huggingface.co/loni-lolita/turmeric-disease-model",
+      "format": "keras",
+      "architecture": "MobileNet",
+      "license": "MIT",
+      "status": "VERIFIED_DOWNLOADABLE_MODEL"
+    },
+    {
+      "crop": "Sorghum",
+      "repo": "rasulgoodway-droid/sorghum-crop-health-monitoring-or-sorghum-disease-detection-tflite-",
+      "format": "tflite",
+      "license": "MIT",
+      "status": "REQUIRES_FURTHER_VERIFICATION"
+    },
+    {
+      "crop": "Pearl Millet",
+      "repo": "srinivasanmurthy/PEARL-MILLET-DISEASE-DETECTION-CNN-MobileNetV2-",
+      "format": "keras/h5",
+      "license": "MIT",
+      "status": "REQUIRES_FURTHER_VERIFICATION"
+    },
+    {
+      "crop": "Cherry Leaf Spot",
+      "status": "UNAVAILABLE"
+    }
+  ]
+}

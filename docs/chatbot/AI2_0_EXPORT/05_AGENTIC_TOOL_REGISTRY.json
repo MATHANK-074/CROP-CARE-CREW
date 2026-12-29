@@ -1,0 +1,391 @@
+{
+  "exportedAt": "2026-12-28T04:22:16.273Z",
+  "totalTools": 13,
+  "tools": [
+    {
+      "toolName": "get_farm_weather",
+      "serviceOrRoute": "server/routes/weather.js",
+      "mobileAdapter": "mobile app/services/weather/weatherService.ts",
+      "method": "GET",
+      "endpoint": "/api/weather/farm/:farmId",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [
+        "forceRefresh"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite_or_web",
+      "exampleRequest": {
+        "farmId": "farm_demo_001"
+      },
+      "exampleResponse": {
+        "success": true,
+        "provider": "open_meteo",
+        "current": {
+          "tempC": 31,
+          "humidity": 64
+        }
+      }
+    },
+    {
+      "toolName": "list_user_farms",
+      "serviceOrRoute": "server/routes/farms.js",
+      "mobileAdapter": "mobile app/services/farmService.ts",
+      "method": "GET",
+      "endpoint": "/api/farms",
+      "requiredParams": [],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_async_storage",
+      "exampleRequest": {},
+      "exampleResponse": {
+        "success": true,
+        "farms": [
+          {
+            "farmId": "farm_demo_001",
+            "name": "Demo Farm",
+            "district": "Erode"
+          }
+        ]
+      }
+    },
+    {
+      "toolName": "list_active_crops",
+      "serviceOrRoute": "server/routes/farmModules.js",
+      "mobileAdapter": "mobile app/hooks/useActiveFarmCrops.ts",
+      "method": "GET",
+      "endpoint": "/api/farms/:farmId/cultivations",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [
+        "status"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "exampleRequest": {
+        "farmId": "farm_demo_001"
+      },
+      "exampleResponse": {
+        "success": true,
+        "cycles": [
+          {
+            "cycleId": "cyc_demo_01",
+            "cropName": "Tomato",
+            "status": "active"
+          }
+        ]
+      }
+    },
+    {
+      "toolName": "get_farm_tasks",
+      "serviceOrRoute": "server/routes/farmModules.js",
+      "mobileAdapter": "mobile app/services/farmModulesService.ts",
+      "method": "GET",
+      "endpoint": "/api/farms/:farmId/tasks",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "exampleRequest": {
+        "farmId": "farm_demo_001"
+      },
+      "exampleResponse": {
+        "success": true,
+        "summary": {
+          "pendingToday": 2,
+          "completedToday": 1
+        },
+        "tasks": []
+      }
+    },
+    {
+      "toolName": "create_confirmed_followup_task",
+      "serviceOrRoute": "server/routes/treatmentRecovery.js",
+      "mobileAdapter": "mobile app/services/treatmentRecoveryService.ts",
+      "method": "POST",
+      "endpoint": "/api/tools/treatment-recovery/follow-up-task",
+      "requiredParams": [
+        "farmId",
+        "title",
+        "confirmed"
+      ],
+      "optionalParams": [
+        "cropName",
+        "advisoryType"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "data_modifying",
+      "confirmationRequired": true,
+      "safetyRules": [
+        "Blocks chemical spray scheduling",
+        "Enforces confirmed === true",
+        "Deduplicates open tasks"
+      ],
+      "offlineAvailable": "online_only",
+      "exampleRequest": {
+        "farmId": "farm_demo_001",
+        "cropName": "Tomato",
+        "title": "Inspect tomato plants for Early Blight spread",
+        "confirmed": true
+      },
+      "exampleResponse": {
+        "success": true,
+        "deduplicated": false,
+        "task": {
+          "title": "Inspect tomato plants for Early Blight spread"
+        }
+      }
+    },
+    {
+      "toolName": "get_latest_soil_report",
+      "serviceOrRoute": "server/routes/soilHealth.js",
+      "mobileAdapter": "mobile app/services/soilHealthService.ts",
+      "method": "GET",
+      "endpoint": "/api/farms/:farmId/soil-reports",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_async_storage",
+      "exampleRequest": {
+        "farmId": "farm_demo_001"
+      },
+      "exampleResponse": {
+        "success": true,
+        "reports": [
+          {
+            "ph": 6.8,
+            "ec": 0.4,
+            "unit": "kg/ha"
+          }
+        ]
+      }
+    },
+    {
+      "toolName": "evaluate_crop_suitability",
+      "serviceOrRoute": "server/routes/tnCropRecommendations.js",
+      "mobileAdapter": "mobile app/services/cropSuitabilityService.ts",
+      "method": "POST",
+      "endpoint": "/api/tn-crop-recommendations",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [
+        "season",
+        "irrigationAvailability"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "full_on_device_core",
+      "exampleRequest": {
+        "farmId": "farm_demo_001",
+        "season": "kharif"
+      },
+      "exampleResponse": {
+        "success": true,
+        "recommendations": [
+          {
+            "cropId": "tomato",
+            "suitabilityBand": "SUITABLE"
+          }
+        ]
+      }
+    },
+    {
+      "toolName": "get_treatment_recovery_advisory",
+      "serviceOrRoute": "server/routes/treatmentRecovery.js",
+      "mobileAdapter": "mobile app/services/treatmentRecoveryService.ts",
+      "method": "POST",
+      "endpoint": "/api/tools/treatment-recovery/advisory",
+      "requiredParams": [
+        "advisoryType"
+      ],
+      "optionalParams": [
+        "farmId",
+        "cropId",
+        "diseaseId",
+        "pestId",
+        "confidence"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "bundled_directory_fallback",
+      "exampleRequest": {
+        "advisoryType": "CROP_PROTECTION",
+        "farmId": "farm_demo_001",
+        "cropId": "tomato",
+        "pestId": "tomato_fruit_borer"
+      },
+      "exampleResponse": {
+        "success": true,
+        "advisory": {
+          "verificationStatus": "PENDING_LABEL_REVIEW",
+          "recommendations": {
+            "chemicalGuidanceStatus": "WITHHELD_PENDING_LABEL_VERIFICATION"
+          }
+        }
+      }
+    },
+    {
+      "toolName": "analyze_plant_disease",
+      "serviceOrRoute": "server/routes/toolsDisease.js",
+      "mobileAdapter": "mobile app/services/toolsDiseaseService.ts",
+      "method": "POST",
+      "endpoint": "/api/tools/disease/predict",
+      "requiredParams": [
+        "farmId",
+        "cultivationId",
+        "image"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "data_modifying",
+      "confirmationRequired": false,
+      "offlineAvailable": "online_only",
+      "exampleRequest": {
+        "farmId": "farm_demo_001",
+        "cultivationId": "cyc_demo_01"
+      },
+      "exampleResponse": {
+        "success": true,
+        "diagnosis": {
+          "screeningStatus": "POSSIBLE_DISEASE",
+          "provider": "mesabo_local_resnet50"
+        }
+      }
+    },
+    {
+      "toolName": "identify_crop_pest",
+      "serviceOrRoute": "server/routes/toolsPest.js",
+      "mobileAdapter": "mobile app/services/toolsPestService.ts",
+      "method": "POST",
+      "endpoint": "/api/tools/pest/identify",
+      "requiredParams": [
+        "farmId",
+        "cropId"
+      ],
+      "optionalParams": [
+        "image",
+        "symptoms"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "data_modifying",
+      "confirmationRequired": false,
+      "offlineAvailable": "library_browse_offline",
+      "exampleRequest": {
+        "farmId": "farm_demo_001",
+        "cropId": "tomato"
+      },
+      "exampleResponse": {
+        "success": true,
+        "status": "SOURCE_BACKED_SCREENING"
+      }
+    },
+    {
+      "toolName": "get_livestock_summary",
+      "serviceOrRoute": "server/routes/livestock.js",
+      "mobileAdapter": "mobile app/services/livestockService.ts",
+      "method": "GET",
+      "endpoint": "/api/livestock",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "exampleRequest": {
+        "farmId": "farm_demo_001"
+      },
+      "exampleResponse": {
+        "success": true,
+        "totalCows": 3,
+        "milkTodayLiters": 18.5
+      }
+    },
+    {
+      "toolName": "get_market_prices",
+      "serviceOrRoute": "server/routes/market.js",
+      "mobileAdapter": "mobile app/services/market/marketSyncClient.ts",
+      "method": "GET",
+      "endpoint": "/api/market/prices",
+      "requiredParams": [],
+      "optionalParams": [
+        "commodity",
+        "district"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": false,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "exampleRequest": {
+        "commodity": "Onion",
+        "district": "Erode"
+      },
+      "exampleResponse": {
+        "success": true,
+        "records": [
+          {
+            "commodity": "Onion",
+            "market": "Erode",
+            "modalPricePerKg": 44
+          }
+        ]
+      }
+    },
+    {
+      "toolName": "get_notifications",
+      "serviceOrRoute": "server/routes/notifications.js",
+      "mobileAdapter": "mobile app/services/notificationService.ts",
+      "method": "GET",
+      "endpoint": "/api/notifications",
+      "requiredParams": [],
+      "optionalParams": [
+        "unreadOnly"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": false,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_async_storage",
+      "exampleRequest": {
+        "unreadOnly": true
+      },
+      "exampleResponse": {
+        "success": true,
+        "unreadCount": 2,
+        "notifications": []
+      }
+    }
+  ]
+}

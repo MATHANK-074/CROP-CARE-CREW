@@ -1,0 +1,34 @@
+{
+  "version": "ai3_1_v1.0.0",
+  "baselineCounts": {
+    "cropSuitability": 12,
+    "cropTaskProfiles": 6,
+    "plantDiseaseSymptoms": 5,
+    "diseaseRecoveryAdvisories": 11,
+    "pests": 62,
+    "beneficialOrganisms": 11
+  },
+  "newCuratedEntries": {
+    "cultivation": 6,
+    "disease": 7,
+    "pest": 7
+  },
+  "totalCuratedEntries": 20,
+  "questionAnswerLanguageVariants": 60,
+  "sourceCount": 15,
+  "checks": {
+    "uniqueIds": "PASS",
+    "validSourceIds": "PASS",
+    "threeLanguagesPresent": "PASS",
+    "chemicalGatePresent": "PASS",
+    "chunkCountMatches": "PASS",
+    "sourceZipIntegrity": "PASS"
+  },
+  "limitations": [
+    "No independent agronomist or Tamil language reviewer.",
+    "Potential overlap with original records; deduplicate by domain, crop and canonical condition before merging.",
+    "Only six existing farm-profile crops targeted. Other suitability crops retain their original knowledge.",
+    "No API calls, model training, vector store or runtime tests performed.",
+    "No product label review."
+  ]
+}

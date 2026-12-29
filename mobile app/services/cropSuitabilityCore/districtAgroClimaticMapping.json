@@ -1,0 +1,12 @@
+{
+  "zones": {
+    "North Eastern": ["Chennai", "Chengalpattu", "Kanchipuram", "Tiruvallur", "Tiruvannamalai", "Vellore", "Ranipet", "Tirupattur", "Villupuram", "Kallakurichi", "Cuddalore"],
+    "North Western": ["Dharmapuri", "Krishnagiri", "Salem", "Namakkal"],
+    "Western": ["Coimbatore", "Tiruppur", "Erode", "Karur"],
+    "Cauvery Delta": ["Thanjavur", "Tiruvarur", "Nagapattinam", "Mayiladuthurai", "Tiruchirappalli", "Ariyalur", "Perambalur", "Pudukkottai"],
+    "Southern": ["Madurai", "Theni", "Dindigul", "Sivaganga", "Ramanathapuram", "Virudhunagar", "Tirunelveli", "Tenkasi", "Thoothukudi"],
+    "High Rainfall": ["Kanyakumari"],
+    "High Altitude & Hilly": ["Nilgiris"]
+  },
+  "total_districts": 38
+}

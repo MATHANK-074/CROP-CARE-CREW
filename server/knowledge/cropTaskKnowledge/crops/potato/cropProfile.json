@@ -1,0 +1,148 @@
+{
+  "cropId": "potato",
+  "scientificName": "Solanum tuberosum",
+  "commonName": "Potato",
+  "tamilName": "உருளைக்கிழங்கு",
+  "supportedVarieties": [
+    "Kufri Jyoti",
+    "Kufri Muthu",
+    "Kufri Swarna",
+    "Kufri Thangam",
+    "Kufri Malar",
+    "Kufri Soga",
+    "Kufri Giriraj"
+  ],
+  "cultivationMethods": [
+    "tuber_planting"
+  ],
+  "diseaseModelCoverage": "PARTIALLY_SUPPORTED",
+  "sourceIds": [
+    "TNAU-POT-01",
+    "TN-POT-01",
+    "ICAR-POT-01",
+    "TNAU-POT-02"
+  ],
+  "subTypes": [],
+  "varietyStatus": "PARTIAL",
+  "lifecycle": [
+    {
+      "id": "planting",
+      "indicator": "Sprouted seed tubers",
+      "method": "tuber_planting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-POT-02"
+      ]
+    },
+    {
+      "id": "harvest_observation",
+      "indicator": "Inspect harvested tubers. Maturity criteria unknown.",
+      "method": "tuber_planting",
+      "subtype": null,
+      "sourceIds": [
+        "ICAR-POT-01"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "late_blight",
+      "kind": "DISEASE",
+      "name": "Late blight",
+      "indicator": "Small tuber lesions may escape sorting",
+      "sourceIds": [
+        "ICAR-POT-01"
+      ]
+    },
+    {
+      "id": "tuber_moth",
+      "kind": "PEST",
+      "name": "Potato tuber moth",
+      "indicator": null,
+      "sourceIds": [
+        "TNAU-POT-02"
+      ]
+    }
+  ],
+  "environment": [
+    {
+      "field": "field.moisture",
+      "unit": "%",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "weather.rainfall",
+      "unit": "mm",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "field.waterlogging",
+      "unit": "qualitative",
+      "status": "UNKNOWN",
+      "value": null
+    }
+  ],
+  "observationChannels": [
+    "MANUAL",
+    "EXPERT_CONFIRMED"
+  ],
+  "predictionIsDiagnosis": false,
+  "contexts": [],
+  "topics": {
+    "routine": {
+      "summary": "Inspect exposed tubers and review earthing up.",
+      "sourceIds": [
+        "TNAU-POT-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "irrigationAssessment": {
+      "summary": "Check planting history and drainage.",
+      "sourceIds": [
+        "TNAU-POT-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "nutrientAssessment": {
+      "summary": "Review split nutrition context.",
+      "sourceIds": [
+        "TNAU-POT-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "environmentalStress": {
+      "summary": "Observe poor drainage.",
+      "sourceIds": [
+        "TNAU-POT-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "adaptivePlanning": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "recoveryMonitoring": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "harvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "postHarvest": {
+      "summary": "Inspect seed tubers during sorting.",
+      "sourceIds": [
+        "ICAR-POT-01"
+      ],
+      "status": "PARTIAL"
+    }
+  },
+  "ruleIds": [
+    "review-REC-GEN-001"
+  ]
+}

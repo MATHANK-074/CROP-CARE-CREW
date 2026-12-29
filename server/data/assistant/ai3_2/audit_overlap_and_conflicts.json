@@ -1,0 +1,334 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "v2BaselineCount": 203,
+  "ai32EntriesCount": 29,
+  "qaPairsCount": 87,
+  "ragChunksCount": 29,
+  "sourcesCount": 14,
+  "fertilizerGradesCount": 7,
+  "disabledStcrCandidatesCount": 1,
+  "stcrLegacyRulesCount": 5,
+  "missingSources": [],
+  "overlapsCount": 20,
+  "overlaps": [
+    {
+      "ai32Id": "AI3_2_SO01",
+      "domain": "soil_nutrients",
+      "title": "Soil Health Card parameters",
+      "overlapsWithV2Ids": [
+        "suitability_turmeric",
+        "suitability_sugarcane",
+        "suitability_groundnut",
+        "suitability_rice",
+        "suitability_maize",
+        "suitability_sorghum"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_SO02",
+      "domain": "soil_nutrients",
+      "title": "Soil pH and alkalinity",
+      "overlapsWithV2Ids": [
+        "suitability_turmeric",
+        "suitability_sugarcane",
+        "suitability_groundnut",
+        "suitability_rice",
+        "suitability_maize",
+        "suitability_sorghum"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_SO05",
+      "domain": "soil_nutrients",
+      "title": "Soil sampling and validity",
+      "overlapsWithV2Ids": [
+        "suitability_turmeric",
+        "suitability_sugarcane",
+        "suitability_groundnut",
+        "suitability_rice",
+        "suitability_maize",
+        "suitability_sorghum"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_SO06",
+      "domain": "soil_nutrients",
+      "title": "Available nutrient units",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_NU01",
+      "domain": "soil_nutrients",
+      "title": "Nitrogen deficiency screening",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_NU02",
+      "domain": "soil_nutrients",
+      "title": "Phosphorus deficiency screening",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_NU03",
+      "domain": "soil_nutrients",
+      "title": "Potassium deficiency screening",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_NU04",
+      "domain": "soil_nutrients",
+      "title": "Magnesium deficiency screening",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_NU05",
+      "domain": "soil_nutrients",
+      "title": "Iron deficiency screening",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_NU06",
+      "domain": "soil_nutrients",
+      "title": "Zinc deficiency screening",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_FE01",
+      "domain": "chemical_stcr",
+      "title": "Understanding fertilizer grades",
+      "overlapsWithV2Ids": [
+        "suitability_finger_millet",
+        "pest_tomato_leaf_eating_caterpillar",
+        "pest_tomato_stink_bug",
+        "pest_turmeric_burrowing_nematode",
+        "beneficial_beneficial_green_lacewing",
+        "nutrient_tomato_n"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_FE05",
+      "domain": "chemical_stcr",
+      "title": "NPK nutrient forms and units",
+      "overlapsWithV2Ids": [
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_FE06",
+      "domain": "chemical_stcr",
+      "title": "STCR and targeted yield",
+      "overlapsWithV2Ids": [
+        "stcr_maize",
+        "stcr_maize_138",
+        "stcr_tomato",
+        "stcr_tomato_140",
+        "stcr_rice"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_FE07",
+      "domain": "chemical_stcr",
+      "title": "Missing or unapproved STCR calculation",
+      "overlapsWithV2Ids": [
+        "stcr_maize",
+        "stcr_maize_138",
+        "stcr_tomato",
+        "stcr_tomato_140",
+        "stcr_rice"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_FE08",
+      "domain": "chemical_stcr",
+      "title": "Rice SRI equation reference scope",
+      "overlapsWithV2Ids": [
+        "suitability_rice",
+        "recovery_paddy_blast",
+        "pest_potato_psyllid",
+        "stcr_rice",
+        "livestock_feed_rice_bran",
+        "livestock_feed_broken_rice"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_OR02",
+      "domain": "organic_natural",
+      "title": "Composting crop residues",
+      "overlapsWithV2Ids": [
+        "suitability_turmeric",
+        "suitability_sugarcane",
+        "suitability_groundnut",
+        "suitability_rice",
+        "suitability_maize",
+        "suitability_sorghum"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_OR04",
+      "domain": "organic_natural",
+      "title": "Green manure",
+      "overlapsWithV2Ids": [
+        "pest_potato_aphid",
+        "pest_potato_green_leafhopper",
+        "beneficial_beneficial_green_lacewing",
+        "livestock_feed_napier_co4",
+        "livestock_feed_napier_co5",
+        "livestock_feed_napier_co6"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_OR07",
+      "domain": "organic_natural",
+      "title": "Organic inputs for tomato",
+      "overlapsWithV2Ids": [
+        "disease_sym_undefined_14",
+        "disease_sym_undefined_15",
+        "disease_sym_undefined_16",
+        "recovery_tomato_early-blight",
+        "pest_tomato_aphid",
+        "pest_tomato_flea_beetle"
+      ],
+      "overlapsWithNutrientRuleCount": 6,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_OR08",
+      "domain": "organic_natural",
+      "title": "Natural farming and organic farming",
+      "overlapsWithV2Ids": [
+        "beneficial_beneficial_lady_beetle",
+        "beneficial_beneficial_green_lacewing",
+        "beneficial_beneficial_hoverfly",
+        "beneficial_beneficial_spiders",
+        "beneficial_beneficial_parasitoid_wasps",
+        "beneficial_beneficial_minute_pirate_bug"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai32Id": "AI3_2_OR09",
+      "domain": "organic_natural",
+      "title": "Jeevamrit as natural farming input",
+      "overlapsWithV2Ids": [
+        "beneficial_beneficial_lady_beetle",
+        "beneficial_beneficial_green_lacewing",
+        "beneficial_beneficial_hoverfly",
+        "beneficial_beneficial_spiders",
+        "beneficial_beneficial_parasitoid_wasps",
+        "beneficial_beneficial_minute_pirate_bug"
+      ],
+      "overlapsWithNutrientRuleCount": 0,
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    }
+  ],
+  "conflictsCount": 3,
+  "conflicts": [
+    {
+      "id": "AI3_2_CONFLICT_STCR_NOYYAL",
+      "field": "stcr_research_candidate",
+      "detail": "Rice SRI Noyyal soil series (80 q/ha) coefficients are unvalidated research transcription; isolated with enabled=false and excluded from RAG.",
+      "severity": "BLOCKED_FROM_EXECUTION"
+    },
+    {
+      "id": "AI3_2_CONFLICT_GENERAL_VS_CROP_NUTRIENT",
+      "field": "nutrient_deficiency_scope",
+      "detail": "General nutrient deficiency symptoms (AI3_2_NU01..NU06) must never override crop-specific rules in krishiguard_nutrient_deficiency_knowledge_v1.json.",
+      "severity": "SCOPE_ISOLATION_REQUIRED"
+    },
+    {
+      "id": "AI3_2_CONFLICT_UNITS_AND_OXIDES",
+      "field": "npk_forms_and_units",
+      "detail": "Soil P/K (elemental, Olsen vs Bray, kg/ha vs ppm) must never be conflated with fertilizer P2O5/K2O grades or raw sensor NPK.",
+      "severity": "SAFETY_INVARIANT"
+    }
+  ]
+}

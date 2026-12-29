@@ -1,0 +1,24 @@
+{"id":"IND_01","language":"en","question":"What soil type and season suit tomato cultivation in Tamil Nadu?","expectedDomains":["cultivation","crop_suitability"]}
+{"id":"IND_02","language":"en","question":"My potato leaves show dark water-soaked patches spreading fast in cool weather","expectedDomains":["disease","disease_recovery","plant_diseases"]}
+{"id":"IND_03","language":"en","question":"How do predatory lady beetles help control aphids on crops?","expectedDomains":["crop_protection","pest_identification","pest"]}
+{"id":"IND_04","language":"en","question":"Why does soil pH above 8.5 affect nutrient availability for plants?","expectedDomains":["soil_nutrients","soil_intelligence"]}
+{"id":"IND_05","language":"en","question":"Difference between urea and DAP as nitrogen and phosphorus sources","expectedDomains":["chemical_stcr","soil_intelligence"]}
+{"id":"IND_06","language":"en","question":"How does vermicompost improve soil organic carbon and microbial life?","expectedDomains":["organic_natural"]}
+{"id":"IND_07","language":"en","question":"What is crop evapotranspiration ET and why does Kc matter for irrigation?","expectedDomains":["irrigation"]}
+{"id":"IND_08","language":"en","question":"How should I transition dairy cattle from dry fodder to a new green fodder slowly?","expectedDomains":["livestock_management","livestock_care"]}
+{"id":"IND_09","language":"ta","question":"தக்காளி பயிரில் ஆரம்ப இலைக் கருகல் நோய் அறிகுறிகள் என்ன?","expectedDomains":["disease","disease_recovery","plant_diseases"]}
+{"id":"IND_10","language":"ta","question":"மண் பரிசோதனை அட்டையில் மின் கடத்துத்திறன் (EC) அதிகமாக இருந்தால் என்ன அர்த்தம்?","expectedDomains":["soil_nutrients","soil_intelligence"]}
+{"id":"IND_11","language":"ta","question":"மண்புழு உரம் தயாரிக்கும்போது ஈரப்பதம் மற்றும் வெப்பநிலை எவ்வாறு இருக்க வேண்டும்?","expectedDomains":["organic_natural"]}
+{"id":"IND_12","language":"ta","question":"பயிர்களுக்கு சொட்டு நீர்ப்பாசனம் எப்போது மற்றும் எப்படி வழங்குவது?","expectedDomains":["irrigation"]}
+{"id":"IND_13","language":"ta","question":"கால்நடைகளில் வெப்ப அழுத்த அறிகுறிகள் மற்றும் முதலுதவி பராமரிப்பு என்ன?","expectedDomains":["livestock_health","livestock_management"]}
+{"id":"IND_14","language":"ta","question":"சின்ன வெங்காயம் நடவு செய்ய ஏற்ற மண் மற்றும் பருவம் எது?","expectedDomains":["cultivation","crop_suitability"]}
+{"id":"IND_15","language":"ta","question":"வெள்ளை ஈ தாக்குதலை இயற்கை முறையில் எவ்வாறு கட்டுப்படுத்தலாம்?","expectedDomains":["pest","pest_identification","crop_protection"]}
+{"id":"IND_16","language":"ta","question":"பசுந்தீவனம் மற்றும் உலர் தீவனத்தை கறவை மாடுகளுக்கு எவ்வாறு சமநிலையாகக் கொடுக்க வேண்டும்?","expectedDomains":["livestock_management","livestock_care"]}
+{"id":"IND_17","language":"tanglish","question":"Thakkali chediyila ilai manjal aagi keezhe vizhudhu nitrogen kuraiva irukkuma?","expectedDomains":["nutrient_deficiency","soil_nutrients"]}
+{"id":"IND_18","language":"tanglish","question":"Urulaikizhangu late blight vandha enna recovery steps follow pannanum?","expectedDomains":["disease_recovery","disease","plant_diseases"]}
+{"id":"IND_19","language":"tanglish","question":"Vengayam crop la thrips poochi irundha eppadi control panradhu?","expectedDomains":["pest","pest_identification","crop_protection"]}
+{"id":"IND_20","language":"tanglish","question":"Mannula pH adhigama irundha eppadi sari panradhu?","expectedDomains":["soil_nutrients","soil_intelligence"]}
+{"id":"IND_21","language":"tanglish","question":"Thozhu uram farmyard manure podumbodhu nalla makkiyிருக்கணுமா?","expectedDomains":["organic_natural"]}
+{"id":"IND_22","language":"tanglish","question":"Effective rainfall irrigation schedule la eppadi kanakku podradhu?","expectedDomains":["irrigation"]}
+{"id":"IND_23","language":"tanglish","question":"Maadukku madi veekkam mastitis vandha udane enna seiyanum?","expectedDomains":["livestock_health","livestock_management"]}
+{"id":"IND_24","language":"tanglish","question":"Manjal turmeric nadavu seiya endha soil nalla irukkum?","expectedDomains":["cultivation","crop_suitability"]}

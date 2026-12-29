@@ -1,0 +1,319 @@
+{
+  "source_benchmark": "docs/crop-disease/cd2_2_benchmark_results.json",
+  "scoring_policy": "STRICT_CROP_AND_DISEASE_MATCH_REQUIRED",
+  "potato_strict": {
+    "V3-M02_potato_224": {
+      "sample_count": 4,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_precision": 0.5,
+      "macro_recall": 0.5,
+      "macro_f1": 0.3333,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 0,
+      "unsupported_class_errors": 0,
+      "high_confidence_wrong_ge_0_70": 2,
+      "coverage_at_0_45": 1.0,
+      "accepted_accuracy_at_0_45": 0.5,
+      "unknown_image_false_acceptance_at_0_45": 1.0,
+      "per_class": {
+        "potato:early_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "potato:late_blight": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "potato:late_blight": {
+          "potato:late_blight": 2
+        },
+        "potato:early_blight": {
+          "potato:late_blight": 2
+        }
+      }
+    },
+    "V3-M02_potato_288": {
+      "sample_count": 4,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_precision": 0.5,
+      "macro_recall": 0.5,
+      "macro_f1": 0.3333,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 0,
+      "unsupported_class_errors": 0,
+      "high_confidence_wrong_ge_0_70": 0,
+      "coverage_at_0_45": 1.0,
+      "accepted_accuracy_at_0_45": 0.5,
+      "unknown_image_false_acceptance_at_0_45": 1.0,
+      "per_class": {
+        "potato:early_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "potato:late_blight": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "potato:late_blight": {
+          "potato:late_blight": 2
+        },
+        "potato:early_blight": {
+          "potato:late_blight": 2
+        }
+      }
+    },
+    "M04_agromind_512": {
+      "sample_count": 4,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "macro_precision": 1.0,
+      "macro_recall": 0.5,
+      "macro_f1": 0.6667,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 2,
+      "unsupported_class_errors": 2,
+      "high_confidence_wrong_ge_0_70": 0,
+      "coverage_at_0_45": 0.5,
+      "accepted_accuracy_at_0_45": 1.0,
+      "unknown_image_false_acceptance_at_0_45": 1.0,
+      "per_class": {
+        "potato:early_blight": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        },
+        "potato:late_blight": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "potato:late_blight": {
+          "pepper:healthy": 1,
+          "potato:late_blight": 1
+        },
+        "potato:early_blight": {
+          "potato:early_blight": 1,
+          "rice:neck_blast": 1
+        }
+      }
+    },
+    "M05_mesabo_224": {
+      "sample_count": 4,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "macro_precision": "UNAVAILABLE",
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 4,
+      "unsupported_class_errors": 4,
+      "high_confidence_wrong_ge_0_70": 0,
+      "coverage_at_0_45": 0.5,
+      "accepted_accuracy_at_0_45": 0.0,
+      "unknown_image_false_acceptance_at_0_45": 0.0,
+      "per_class": {
+        "potato:early_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "potato:late_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "potato:late_blight": {
+          "tomato:late_blight": 1,
+          "tomato:healthy": 1
+        },
+        "potato:early_blight": {
+          "tomato:late_blight": 2
+        }
+      }
+    }
+  },
+  "tomato_strict": {
+    "V3-M01_tomato_224": {
+      "sample_count": 3,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.6667,
+      "balanced_accuracy": 0.75,
+      "macro_precision": 0.75,
+      "macro_recall": 0.75,
+      "macro_f1": 0.6667,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 0,
+      "unsupported_class_errors": 0,
+      "high_confidence_wrong_ge_0_70": 1,
+      "coverage_at_0_45": 0.6667,
+      "accepted_accuracy_at_0_45": 0.5,
+      "unknown_image_false_acceptance_at_0_45": 0.0,
+      "per_class": {
+        "tomato:early_blight": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 1
+        },
+        "tomato:late_blight": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "tomato:late_blight": {
+          "tomato:early_blight": 1,
+          "tomato:late_blight": 1
+        },
+        "tomato:early_blight": {
+          "tomato:early_blight": 1
+        }
+      }
+    },
+    "V3-M01_tomato_288": {
+      "sample_count": 3,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.6667,
+      "balanced_accuracy": 0.75,
+      "macro_precision": 0.75,
+      "macro_recall": 0.75,
+      "macro_f1": 0.6667,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 0,
+      "unsupported_class_errors": 0,
+      "high_confidence_wrong_ge_0_70": 1,
+      "coverage_at_0_45": 0.6667,
+      "accepted_accuracy_at_0_45": 0.5,
+      "unknown_image_false_acceptance_at_0_45": 0.0,
+      "per_class": {
+        "tomato:early_blight": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 1
+        },
+        "tomato:late_blight": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "tomato:late_blight": {
+          "tomato:early_blight": 1,
+          "tomato:late_blight": 1
+        },
+        "tomato:early_blight": {
+          "tomato:early_blight": 1
+        }
+      }
+    },
+    "M04_agromind_512": {
+      "sample_count": 3,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "macro_precision": "UNAVAILABLE",
+      "macro_recall": 0.0,
+      "macro_f1": 0.0,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 3,
+      "unsupported_class_errors": 3,
+      "high_confidence_wrong_ge_0_70": 3,
+      "coverage_at_0_45": 1.0,
+      "accepted_accuracy_at_0_45": 0.0,
+      "unknown_image_false_acceptance_at_0_45": 1.0,
+      "per_class": {
+        "tomato:early_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "tomato:late_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "tomato:late_blight": {
+          "potato:late_blight": 1,
+          "sugarcane:healthy": 1
+        },
+        "tomato:early_blight": {
+          "potato:early_blight": 1
+        }
+      }
+    },
+    "M05_mesabo_224": {
+      "sample_count": 3,
+      "threshold_status": "EXPERIMENTAL_UNCALIBRATED",
+      "overall_accuracy": 0.3333,
+      "balanced_accuracy": 0.25,
+      "macro_precision": 1.0,
+      "macro_recall": 0.25,
+      "macro_f1": 0.3333,
+      "healthy_to_disease_fpr": "UNAVAILABLE",
+      "wrong_crop_errors": 2,
+      "unsupported_class_errors": 2,
+      "high_confidence_wrong_ge_0_70": 0,
+      "coverage_at_0_45": 0.6667,
+      "accepted_accuracy_at_0_45": 0.5,
+      "unknown_image_false_acceptance_at_0_45": 0.0,
+      "per_class": {
+        "tomato:early_blight": {
+          "precision": "UNAVAILABLE",
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "tomato:late_blight": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6667,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "tomato:late_blight": {
+          "potato:late_blight": 1,
+          "tomato:late_blight": 1
+        },
+        "tomato:early_blight": {
+          "grape:black_rot": 1
+        }
+      }
+    }
+  }
+}

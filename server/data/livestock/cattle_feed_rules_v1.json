@@ -1,0 +1,183 @@
+{
+  "version": "1.0.0",
+  "scientificallyValidatedRation": false,
+  "prototypeNotice": "Category-level guidance based on F1 Tamil Nadu feed catalogue and F2 classification. Not a veterinary-approved ration formulation.",
+  "rules": [
+    {
+      "ruleId": "RULE_NEWBORN_CALF",
+      "feedProfile": "NEWBORN_CALF",
+      "feedingObjective": "AGE_APPROPRIATE_NEWBORN_NUTRITION",
+      "candidateCategories": ["calf_feed"],
+      "excludedCategories": ["green_fodder", "dry_fodder", "protein_feed", "energy_feed", "silage", "commercial_feed"],
+      "eligibleFeedIds": ["colostrum", "whole_milk", "milk_replacer", "calf_starter"],
+      "requiredAnimalInputs": ["lifeStage", "age_or_dob"],
+      "priority": 10,
+      "explanation": {
+        "en": "Newborn calves require calf-specific milk/colostrum care; adult fodders, oilcakes, and silage are excluded.",
+        "ta": "புதிய கன்றுகளுக்கு சீம்பால் மற்றும் பால் சார்ந்த பராமரிப்பு மட்டுமே பொருந்தும்; பெரிய மாட்டுத் தீவனங்கள் தவிர்க்கப்படுகின்றன."
+      },
+      "sourceIds": ["calf"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_GROWING_CALF",
+      "feedProfile": "GROWING_CALF",
+      "feedingObjective": "GROWTH_AND_WEANING_NUTRITION",
+      "candidateCategories": ["calf_feed", "green_fodder", "energy_feed", "protein_feed", "supplement"],
+      "excludedCategories": ["silage"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["lifeStage", "weaningStatus"],
+      "priority": 20,
+      "explanation": {
+        "en": "Growing calves transition based on weaning status; confirm weaning stage and body weight before changing feeds.",
+        "ta": "வளரும் கன்றுகளுக்கு பால் குடி மறப்பு நிலை மற்றும் எடையின் அடிப்படையில் தீவனப் பிரிவுகள் தேர்ந்தெடுக்கப்படுகின்றன."
+      },
+      "sourceIds": ["calf", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_HEIFER_GROWTH",
+      "feedProfile": "HEIFER_GROWTH",
+      "feedingObjective": "GROWTH_AND_BODY_DEVELOPMENT",
+      "candidateCategories": ["green_fodder", "dry_fodder", "protein_feed", "energy_feed", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["lifeStage", "bodyWeightKg"],
+      "priority": 30,
+      "explanation": {
+        "en": "Growing heifers benefit from green and dry fodder alongside protein, energy, and mineral supplement categories.",
+        "ta": "இளம்பசுக்களுக்கு பசுந்தீவனம், உலர் தீவனம், புரதம், ஆற்றல் மற்றும் தாது உப்புக் கலவை பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["rbp", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_LACTATING_COW",
+      "feedProfile": "LACTATING_COW",
+      "feedingObjective": "MAINTENANCE_AND_MILK_PRODUCTION",
+      "candidateCategories": ["green_fodder", "dry_fodder", "protein_feed", "energy_feed", "commercial_feed", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["lactationStatus", "milkYieldLPerDay"],
+      "priority": 40,
+      "explanation": {
+        "en": "Lactating cows require green/dry fodder plus protein, energy, or commercial feed and mineral mixture.",
+        "ta": "பால் கறக்கும் பசுக்களுக்கு பசுந்தீவனம், உலர் தீவனம், புரத/ஆற்றல் தீவனம் அல்லது கலப்புத் தீவனம் மற்றும் தாது உப்பு பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["rbp", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_PREGNANT_COW",
+      "feedProfile": "PREGNANT_COW",
+      "feedingObjective": "PREGNANCY_NUTRITION",
+      "candidateCategories": ["green_fodder", "dry_fodder", "protein_feed", "energy_feed", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["pregnancyStatus"],
+      "priority": 45,
+      "explanation": {
+        "en": "Confirmed pregnancy requires review of protein, energy, green fodder, and mineral categories.",
+        "ta": "சினைப் பசுக்களுக்கு புரதம், ஆற்றல், பசுந்தீவனம் மற்றும் தாது உப்பு ஆகியவற்றை மதிப்பாய்வு செய்ய வேண்டும்."
+      },
+      "sourceIds": ["rbp", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_DRY_COW",
+      "feedProfile": "DRY_COW",
+      "feedingObjective": "MAINTENANCE_AND_BODY_CONDITION",
+      "candidateCategories": ["green_fodder", "dry_fodder", "energy_feed", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["lactationStatus"],
+      "priority": 50,
+      "explanation": {
+        "en": "Dry cows focus on maintenance with green fodder, dry fodder, energy support, and minerals.",
+        "ta": "பால் வற்றிய பசுக்களுக்கு பராமரிப்புக்காக பசுந்தீவனம், உலர் தீவனம் மற்றும் தாது உப்புப் பிரிவுகள் பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["rbp", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_ADULT_MAINTENANCE",
+      "feedProfile": "ADULT_MAINTENANCE",
+      "feedingObjective": "GENERAL_ADULT_MAINTENANCE",
+      "candidateCategories": ["green_fodder", "dry_fodder", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["lifeStage"],
+      "priority": 60,
+      "explanation": {
+        "en": "General adult maintenance relies on green fodder, dry fodder, and mineral supplementation.",
+        "ta": "வயது வந்த கால்நடை பராமரிப்புக்கு பசுந்தீவனம், உலர் தீவனம் மற்றும் தாது உப்புப் பிரிவுகள் பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_MALE_MAINTENANCE",
+      "feedProfile": "MALE_MAINTENANCE",
+      "feedingObjective": "ADULT_MALE_MAINTENANCE",
+      "candidateCategories": ["green_fodder", "dry_fodder", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["sex", "malePurpose"],
+      "priority": 65,
+      "explanation": {
+        "en": "Adult male maintenance uses green fodder, dry fodder, and mineral mixture.",
+        "ta": "காளை பராமரிப்புக்கு பசுந்தீவனம், உலர் தீவனம் மற்றும் தாது உப்புப் பிரிவுகள் பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_BREEDING_BULL",
+      "feedProfile": "BREEDING_BULL",
+      "feedingObjective": "BREEDING_CONDITION",
+      "candidateCategories": ["green_fodder", "dry_fodder", "protein_feed", "energy_feed", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["sex", "malePurpose"],
+      "priority": 55,
+      "explanation": {
+        "en": "Breeding bulls require green/dry fodder with protein, energy, and mineral support.",
+        "ta": "இனப்பெருக்கக் காளைகளுக்கு பசுந்தீவனம், உலர் தீவனம், புரதம், ஆற்றல் மற்றும் தாது உப்புப் பிரிவுகள் பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["rbp", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_WORKING_BULLOCK",
+      "feedProfile": "WORKING_BULLOCK",
+      "feedingObjective": "WORKLOAD_AND_MAINTENANCE",
+      "candidateCategories": ["green_fodder", "dry_fodder", "energy_feed", "protein_feed", "supplement"],
+      "excludedCategories": ["calf_feed"],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["sex", "malePurpose"],
+      "priority": 52,
+      "explanation": {
+        "en": "Working bullocks require energy-rich concentrates alongside green/dry fodder and minerals.",
+        "ta": "உழவு மற்றும் வேலைக் காளைகளுக்கு பசுந்தீவனம், உலர் தீவனத்துடன் ஆற்றல் மற்றும் புரதத் தீவனங்கள் பரிசீலிக்கப்படுகின்றன."
+      },
+      "sourceIds": ["rbp", "nddb"],
+      "validationStatus": "prototype_category_guidance"
+    },
+    {
+      "ruleId": "RULE_INSUFFICIENT_DATA",
+      "feedProfile": "INSUFFICIENT_DATA",
+      "feedingObjective": "REQUEST_MISSING_INFORMATION",
+      "candidateCategories": [],
+      "excludedCategories": [],
+      "eligibleFeedIds": [],
+      "requiredAnimalInputs": ["lifeStage", "sex"],
+      "priority": 1,
+      "explanation": {
+        "en": "Complete missing animal classification details before generating feed suggestions.",
+        "ta": "தீவனப் பரிந்துரைக்கு முன்பு விடுபட்ட கால்நடை விவரங்களை முழுமையாக உள்ளிடவும்."
+      },
+      "sourceIds": [],
+      "validationStatus": "prototype_category_guidance"
+    }
+  ]
+}

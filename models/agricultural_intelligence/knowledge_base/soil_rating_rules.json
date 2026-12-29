@@ -1,0 +1,173 @@
+{
+  "version": "1.0.0",
+  "ruleReviewPolicy": "explicit_approval_required",
+  "rules": [
+    {
+      "ruleId": "n_alkaline_permanganate_kg_ha",
+      "parameter": "n",
+      "unit": "kg/ha",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [
+        { "maxExclusive": 280, "rating": "low", "labelEn": "Low", "labelTa": "குறைவு" },
+        { "minInclusive": 280, "maxInclusive": 450, "rating": "medium", "labelEn": "Medium", "labelTa": "நடுத்தரம்" },
+        { "minExclusive": 450, "rating": "high", "labelEn": "High", "labelTa": "அதிகம்" }
+      ],
+      "noteEn": "TNAU / SHC alkaline permanganate N thresholds in kg/ha.",
+      "noteTa": "TNAU / SHC தரநிலைப்படி தழைச்சத்து (kg/ha) அளவுகோல்."
+    },
+    {
+      "ruleId": "p_olsen_bray_kg_ha",
+      "parameter": "p",
+      "unit": "kg/ha",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [
+        { "maxExclusive": 11, "rating": "low", "labelEn": "Low", "labelTa": "குறைவு" },
+        { "minInclusive": 11, "maxInclusive": 22, "rating": "medium", "labelEn": "Medium", "labelTa": "நடுத்தரம்" },
+        { "minExclusive": 22, "rating": "high", "labelEn": "High", "labelTa": "அதிகம்" }
+      ],
+      "noteEn": "TNAU / SHC available phosphorus thresholds in kg/ha.",
+      "noteTa": "TNAU / SHC தரநிலைப்படி மணிச்சத்து (kg/ha) அளவுகோல்."
+    },
+    {
+      "ruleId": "k_neutral_nh4oac_kg_ha",
+      "parameter": "k",
+      "unit": "kg/ha",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [
+        { "maxExclusive": 118, "rating": "low", "labelEn": "Low", "labelTa": "குறைவு" },
+        { "minInclusive": 118, "maxInclusive": 280, "rating": "medium", "labelEn": "Medium", "labelTa": "நடுத்தரம்" },
+        { "minExclusive": 280, "rating": "high", "labelEn": "High", "labelTa": "அதிகம்" }
+      ],
+      "noteEn": "TNAU / SHC available potassium thresholds in kg/ha.",
+      "noteTa": "TNAU / SHC தரநிலைப்படி சாம்பல் சத்து (kg/ha) அளவுகோல்."
+    },
+    {
+      "ruleId": "ec_salinity_ds_m",
+      "parameter": "ec",
+      "unit": "dS/m",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "shc_da_fw_india",
+      "bands": [
+        { "maxExclusive": 1.0, "rating": "normal", "labelEn": "Normal (Non-Saline)", "labelTa": "சாதாரணம் (உப்பு இல்லை)" },
+        { "minInclusive": 1.0, "maxInclusive": 2.0, "rating": "critical", "labelEn": "Slightly Saline (Critical)", "labelTa": "மிதமான உப்புத் தன்மை" },
+        { "minExclusive": 2.0, "rating": "high_saline", "labelEn": "Saline (Action Needed)", "labelTa": "அதிக உப்புத் தன்மை" }
+      ],
+      "noteEn": "SHC standard EC (dS/m) salinity bands.",
+      "noteTa": "மண் வள அட்டை (SHC) தரநிலைப்படி EC (dS/m) உப்பு அளவுகோல்."
+    },
+    {
+      "ruleId": "s_available_ppm",
+      "parameter": "s",
+      "unit": "ppm",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "shc_da_fw_india",
+      "bands": [
+        { "maxExclusive": 10, "rating": "deficient", "labelEn": "Deficient", "labelTa": "குறைபாடு" },
+        { "minInclusive": 10, "rating": "sufficient", "labelEn": "Sufficient", "labelTa": "போதுமானது" }
+      ],
+      "noteEn": "SHC critical limit for available Sulphur (10 ppm).",
+      "noteTa": "மண் வள அட்டை தரநிலைப்படி கந்தகச் சத்து எல்லை (10 ppm)."
+    },
+    {
+      "ruleId": "zn_dtpa_ppm",
+      "parameter": "zn",
+      "unit": "ppm",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [
+        { "maxExclusive": 1.2, "rating": "deficient", "labelEn": "Deficient", "labelTa": "குறைபாடு" },
+        { "minInclusive": 1.2, "rating": "sufficient", "labelEn": "Sufficient", "labelTa": "போதுமானது" }
+      ],
+      "noteEn": "TNAU DTPA-extractable Zinc critical limit (1.2 ppm).",
+      "noteTa": "TNAU DTPA துத்தநாகம் எல்லை (1.2 ppm)."
+    },
+    {
+      "ruleId": "b_hot_water_ppm",
+      "parameter": "b",
+      "unit": "ppm",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "shc_da_fw_india",
+      "bands": [
+        { "maxExclusive": 0.5, "rating": "deficient", "labelEn": "Deficient", "labelTa": "குறைபாடு" },
+        { "minInclusive": 0.5, "rating": "sufficient", "labelEn": "Sufficient", "labelTa": "போதுமானது" }
+      ],
+      "noteEn": "SHC hot-water soluble Boron critical limit (0.5 ppm).",
+      "noteTa": "மண் வள அட்டை போரான் எல்லை (0.5 ppm)."
+    },
+    {
+      "ruleId": "fe_dtpa_ppm",
+      "parameter": "fe",
+      "unit": "ppm",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [
+        { "maxExclusive": 3.7, "rating": "deficient", "labelEn": "Deficient (Non-Calcareous Limit)", "labelTa": "குறைபாடு (சாதாரண மண் எல்லை)" },
+        { "minInclusive": 3.7, "rating": "sufficient", "labelEn": "Sufficient (General DTPA)", "labelTa": "போதுமானது (பொது DTPA)" }
+      ],
+      "noteEn": "TNAU DTPA Iron critical limit: 3.7 ppm for non-calcareous soils (6.3 ppm for calcareous soils).",
+      "noteTa": "TNAU DTPA இரும்புச்சத்து எல்லை: சாதாரண மண்ணில் 3.7 ppm (சுண்ணாம்பு மண்ணில் 6.3 ppm)."
+    },
+    {
+      "ruleId": "mn_dtpa_ppm",
+      "parameter": "mn",
+      "unit": "ppm",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "shc_da_fw_india",
+      "bands": [
+        { "maxExclusive": 2.0, "rating": "deficient", "labelEn": "Deficient", "labelTa": "குறைபாடு" },
+        { "minInclusive": 2.0, "rating": "sufficient", "labelEn": "Sufficient", "labelTa": "போதுமானது" }
+      ],
+      "noteEn": "SHC DTPA Manganese critical limit (2.0 ppm).",
+      "noteTa": "மண் வள அட்டை மாங்கனீசு எல்லை (2.0 ppm)."
+    },
+    {
+      "ruleId": "cu_dtpa_ppm",
+      "parameter": "cu",
+      "unit": "ppm",
+      "reviewStatus": "approved",
+      "enabled": true,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [
+        { "maxExclusive": 1.2, "rating": "deficient", "labelEn": "Deficient", "labelTa": "குறைபாடு" },
+        { "minInclusive": 1.2, "rating": "sufficient", "labelEn": "Sufficient", "labelTa": "போதுமானது" }
+      ],
+      "noteEn": "TNAU DTPA Copper critical limit (1.2 ppm).",
+      "noteTa": "TNAU DTPA தாமிரம் எல்லை (1.2 ppm)."
+    },
+    {
+      "ruleId": "oc_tnau_ambiguous",
+      "parameter": "oc",
+      "unit": "%",
+      "reviewStatus": "pending_review",
+      "enabled": false,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [],
+      "ambiguityReasonEn": "Source table discrepancy: medium upper bound is printed as 7.5% while high starts above 0.75%. Automated rating is disabled pending agronomist confirmation.",
+      "ambiguityReasonTa": "மூல அட்டவணை முரண்பாடு: நடுத்தர மேல் எல்லை 7.5% எனவும் அதிக எல்லை 0.75% எனவும் உள்ளது. வேளாண் வல்லுநர் உறுதிப்படுத்தும் வரை தானியங்கி மதிப்பீடு நிறுத்தப்பட்டுள்ளது."
+    },
+    {
+      "ruleId": "ph_tnau_ambiguous",
+      "parameter": "ph",
+      "unit": "pH",
+      "reviewStatus": "pending_review",
+      "enabled": false,
+      "sourceId": "tnau_agritech_soil",
+      "bands": [],
+      "ambiguityReasonEn": "Source table gap: pH values between 8.5 and 8.9 are unmapped in the reference table. Automated pH band classification is disabled pending agronomist confirmation.",
+      "ambiguityReasonTa": "மூல அட்டவணை இடைவெளி: pH 8.5 முதல் 8.9 வரை உள்ள மதிப்புகள் தெளிவாக வரையறுக்கப்படவில்லை. வேளாண் வல்லுநர் உறுதிப்படுத்தும் வரை தானியங்கி pH பிரிவு நிறுத்தப்பட்டுள்ளது."
+    }
+  ]
+}
+

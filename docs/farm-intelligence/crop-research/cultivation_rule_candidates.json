@@ -1,0 +1,74 @@
+[
+  {
+    "candidateRuleId": "TOM-IRR-001",
+    "category": "irrigation",
+    "stage": "establishment",
+    "trigger": "3_days_after_transplanting",
+    "recommendedActivity": "Provide life irrigation on 3rd day after transplanting",
+    "enabled": false,
+    "cropId": "tomato",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "TNAU-TOM-02"
+    ],
+    "applicability": "COTH 1 or COTH 2, furrow transplant, third day counting unresolved",
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false
+  },
+  {
+    "candidateRuleId": "ONI-IRR-001",
+    "category": "irrigation",
+    "stage": "establishment",
+    "trigger": "3_days_after_planting",
+    "recommendedActivity": "Provide life irrigation on 3rd day after planting",
+    "enabled": false,
+    "cropId": "onion",
+    "subtype": "small_aggregatum_onion",
+    "methodRestriction": "Exclude fertigation and unknown methods pending review",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "TNAU-ONI-01"
+    ],
+    "applicability": "Seedling planting only, third day counting unresolved",
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false
+  },
+  {
+    "candidateRuleId": "ONI-HAR-001",
+    "category": "irrigation",
+    "stage": "pre_harvest",
+    "trigger": "10_days_before_harvest",
+    "recommendedActivity": "Withhold irrigation 10 days before harvest",
+    "enabled": false,
+    "cropId": "onion",
+    "subtype": "small_aggregatum_onion",
+    "methodRestriction": "Exclude fertigation and unknown methods pending review",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "TNAU-ONI-01"
+    ],
+    "applicability": "Requires reliable harvest date",
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false
+  },
+  {
+    "candidateRuleId": "CAR-NUT-001",
+    "category": "fertilization",
+    "stage": "vegetative",
+    "trigger": "45_days_after_sowing",
+    "recommendedActivity": "Top-dress 45:45:45 kg/ha NPK at 45 DAS",
+    "enabled": false,
+    "cropId": "carrot",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "TNAU-CAR-01"
+    ],
+    "applicability": "After 45 days from sowing, exact day and stage unresolved. No prescription.",
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false
+  }
+]

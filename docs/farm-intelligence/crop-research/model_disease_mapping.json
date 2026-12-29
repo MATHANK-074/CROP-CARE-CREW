@@ -1,0 +1,245 @@
+{
+  "turmeric": {
+    "status": "UNSUPPORTED",
+    "models": [],
+    "preferredRoutes": [],
+    "routing": "unsupported",
+    "validationStatus": "UNSUPPORTED",
+    "limitations": "No enabled target labels. Require manual review."
+  },
+  "carrot": {
+    "status": "UNSUPPORTED",
+    "models": [],
+    "preferredRoutes": [],
+    "routing": "unsupported",
+    "validationStatus": "UNSUPPORTED",
+    "limitations": "No enabled target labels. Require manual review."
+  },
+  "garlic": {
+    "status": "UNSUPPORTED",
+    "models": [],
+    "preferredRoutes": [],
+    "routing": "unsupported",
+    "validationStatus": "UNSUPPORTED",
+    "limitations": "No enabled target labels. Require manual review."
+  },
+  "onion": {
+    "status": "UNSUPPORTED",
+    "models": [],
+    "preferredRoutes": [],
+    "routing": "unsupported",
+    "validationStatus": "UNSUPPORTED",
+    "limitations": "No enabled target labels. Require manual review."
+  },
+  "tomato": {
+    "status": "PARTIALLY_SUPPORTED",
+    "models": [
+      {
+        "modelId": "M04",
+        "localDirectory": "models/agromind_nfnet_f1/",
+        "supportedCrop": "tomato",
+        "organ": null,
+        "mappingStatus": "VERIFIED",
+        "labels": [
+          {
+            "index": 74,
+            "label": "Tomato__bacterial_spot",
+            "healthy": false
+          },
+          {
+            "index": 75,
+            "label": "Tomato__early_blight",
+            "healthy": false
+          },
+          {
+            "index": 76,
+            "label": "Tomato__healthy",
+            "healthy": true
+          },
+          {
+            "index": 77,
+            "label": "Tomato__late_blight",
+            "healthy": false
+          },
+          {
+            "index": 78,
+            "label": "Tomato__leaf_mold",
+            "healthy": false
+          },
+          {
+            "index": 79,
+            "label": "Tomato__mosaic_virus",
+            "healthy": false
+          },
+          {
+            "index": 80,
+            "label": "Tomato__septoria_leaf_spot",
+            "healthy": false
+          },
+          {
+            "index": 81,
+            "label": "Tomato__spider_mites_(two_spotted_spider_mite)",
+            "healthy": false
+          },
+          {
+            "index": 82,
+            "label": "Tomato__target_spot",
+            "healthy": false
+          },
+          {
+            "index": 83,
+            "label": "Tomato__yellow_leaf_curl_virus",
+            "healthy": false
+          }
+        ]
+      },
+      {
+        "modelId": "M05",
+        "localDirectory": "models/mesabo_resnet50/",
+        "supportedCrop": "tomato",
+        "organ": null,
+        "mappingStatus": "VERIFIED",
+        "labels": [
+          {
+            "index": 28,
+            "label": "Tomato___Bacterial_spot",
+            "healthy": false
+          },
+          {
+            "index": 29,
+            "label": "Tomato___Early_blight",
+            "healthy": false
+          },
+          {
+            "index": 30,
+            "label": "Tomato___Late_blight",
+            "healthy": false
+          },
+          {
+            "index": 31,
+            "label": "Tomato___Leaf_Mold",
+            "healthy": false
+          },
+          {
+            "index": 32,
+            "label": "Tomato___Septoria_leaf_spot",
+            "healthy": false
+          },
+          {
+            "index": 33,
+            "label": "Tomato___Spider_mites Two-spotted_spider_mite",
+            "healthy": false
+          },
+          {
+            "index": 34,
+            "label": "Tomato___Target_Spot",
+            "healthy": false
+          },
+          {
+            "index": 35,
+            "label": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+            "healthy": false
+          },
+          {
+            "index": 36,
+            "label": "Tomato___Tomato_mosaic_virus",
+            "healthy": false
+          },
+          {
+            "index": 37,
+            "label": "Tomato___healthy",
+            "healthy": true
+          }
+        ]
+      }
+    ],
+    "preferredRoutes": [
+      "M05",
+      "M04"
+    ],
+    "routing": "explicit preference",
+    "validationStatus": "METADATA_ONLY",
+    "limitations": "Organ scope and field accuracy unverified. Unlisted diseases, tuber diagnosis and treatment decisions unsupported."
+  },
+  "potato": {
+    "status": "PARTIALLY_SUPPORTED",
+    "models": [
+      {
+        "modelId": "M03",
+        "localDirectory": "models/agriculture_vit/",
+        "supportedCrop": "potato",
+        "organ": null,
+        "mappingStatus": "VERIFIED",
+        "labels": [
+          {
+            "index": 4,
+            "label": "Potato___Early_Blight",
+            "healthy": false
+          },
+          {
+            "index": 5,
+            "label": "Potato___Healthy",
+            "healthy": true
+          },
+          {
+            "index": 6,
+            "label": "Potato___Late_Blight",
+            "healthy": false
+          }
+        ]
+      },
+      {
+        "modelId": "M04",
+        "localDirectory": "models/agromind_nfnet_f1/",
+        "supportedCrop": "potato",
+        "organ": null,
+        "mappingStatus": "VERIFIED",
+        "labels": [
+          {
+            "index": 44,
+            "label": "Potato__early_blight",
+            "healthy": false
+          },
+          {
+            "index": 45,
+            "label": "Potato__healthy",
+            "healthy": true
+          },
+          {
+            "index": 46,
+            "label": "Potato__late_blight",
+            "healthy": false
+          }
+        ]
+      },
+      {
+        "modelId": "M05",
+        "localDirectory": "models/mesabo_resnet50/",
+        "supportedCrop": "potato",
+        "organ": null,
+        "mappingStatus": "VERIFIED",
+        "labels": [
+          {
+            "index": 20,
+            "label": "Potato___Early_blight",
+            "healthy": false
+          },
+          {
+            "index": 21,
+            "label": "Potato___Late_blight",
+            "healthy": false
+          },
+          {
+            "index": 22,
+            "label": "Potato___healthy",
+            "healthy": true
+          }
+        ]
+      }
+    ],
+    "preferredRoutes": [],
+    "routing": "first enabled coverage match in file order (currently M03)",
+    "validationStatus": "METADATA_ONLY",
+    "limitations": "Organ scope and field accuracy unverified. Unlisted diseases, tuber diagnosis and treatment decisions unsupported."
+  }
+}

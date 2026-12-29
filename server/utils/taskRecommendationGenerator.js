@@ -38,7 +38,7 @@ const pendingRequests = new Map();
  * @returns {Array} - Array of task objects (not yet saved to database)
  */
 async function generateRecommendations(crop, weatherData, diseaseRisks = {}, options = {}) {
-  const cropId = crop._id.toString();
+  const cropId = crop.user + ':' + crop._id;
 
   // Check if there's an in-flight request for this crop
   if (pendingRequests.has(cropId)) {
@@ -121,7 +121,6 @@ async function _generateRecommendations(crop, weatherData, diseaseRisks = {}, op
 
         // For some task categories, we want to wait longer before suggesting again
         const daysToWait = {
-          'irrigation': 2,
           'fertilization': 14,
           'pest_control': 7,
           'disease_treatment': 5,
@@ -164,19 +163,7 @@ async function _generateRecommendations(crop, weatherData, diseaseRisks = {}, op
     // Add generic growth stage tasks if we don't have similar tasks already
     switch (currentStage) {
       case 'seedling':
-        if (!hasSimilarRecentTask('irrigation', ['water', 'irrigation', 'seedling'])) {
-          tasks.push({
-            title: `Water ${crop.name} seedlings carefully`,
-            description: `Newly planted ${crop.name} seedlings need gentle watering to establish roots. Avoid overwatering but keep soil consistently moist.`,
-            category: 'irrigation',
-            priority: 'high',
-            dueDate: new Date(today.getTime() + 24 * 60 * 60 * 1000), // Tomorrow
-            source: 'growth_stage',
-            generationFactors: {
-              cropStage: currentStage
-            }
-          });
-        }
+        // Irrigation checks are owned by dailyGeneration.
         break;
 
       case 'vegetative':
@@ -226,19 +213,7 @@ async function _generateRecommendations(crop, weatherData, diseaseRisks = {}, op
         break;
 
       case 'fruiting':
-        if (!hasSimilarRecentTask('irrigation', ['water', 'fruiting', 'consistent'])) {
-          tasks.push({
-            title: `Maintain consistent irrigation for ${crop.name} during fruiting`,
-            description: `${crop.name} plants need consistent moisture during fruit development to prevent issues like cracking and blossom end rot.`,
-            category: 'irrigation',
-            priority: 'high',
-            dueDate: new Date(today.getTime() + 1 * 24 * 60 * 60 * 1000), // 1 day from now
-            source: 'growth_stage',
-            generationFactors: {
-              cropStage: currentStage
-            }
-          });
-        }
+        // Irrigation checks are owned by dailyGeneration.
 
         if (!hasSimilarRecentTask('general', ['support', 'stake', 'fruit'])) {
           tasks.push({
@@ -279,7 +254,7 @@ async function _generateRecommendations(crop, weatherData, diseaseRisks = {}, op
     if (weatherData.temp > 32 && !hasSimilarRecentTask('weather_response', ['heat', 'temperature', 'shade'])) {
       tasks.push({
         title: `Protect ${crop.name} from high temperatures`,
-        description: `Temperatures are expected to exceed 32°C. Consider providing shade or additional irrigation to protect your ${crop.name} crop.`,
+        description: `Temperatures are expected to exceed 32°C. Consider providing shade to protect your ${crop.name} crop.`,
         category: 'weather_response',
         priority: 'high',
         dueDate: today, // Today
@@ -293,29 +268,6 @@ async function _generateRecommendations(crop, weatherData, diseaseRisks = {}, op
       });
     }
 
-    // Check for upcoming rain and adjust irrigation
-    const rainForecast = weatherData.daily?.find(d =>
-      d.values.precipitationProbability > 70 || d.values.precipitation > 5
-    );
-
-    if (rainForecast && !hasSimilarRecentTask('irrigation', ['rain', 'precipitation', 'adjust'])) {
-      const rainDate = new Date(rainForecast.time);
-
-      tasks.push({
-        title: `Adjust irrigation schedule due to forecast rain`,
-        description: `Heavy rain is forecast for ${rainDate.toLocaleDateString()}. Reduce or pause irrigation to prevent overwatering your ${crop.name} crop.`,
-        category: 'irrigation',
-        priority: 'medium',
-        dueDate: new Date(rainDate.getTime() - 24 * 60 * 60 * 1000), // Day before rain
-        source: 'weather_alert',
-        generationFactors: {
-          weather: {
-            conditions: 'forecasted precipitation',
-            rainfall: rainForecast.values.precipitation
-          }
-        }
-      });
-    }
 
     // Check for frost warning (temperature below 2°C)
     const frostForecast = weatherData.daily?.find(d =>
@@ -341,26 +293,6 @@ async function _generateRecommendations(crop, weatherData, diseaseRisks = {}, op
       });
     }
 
-    // Check for extended dry period
-    const dryPeriod = weatherData.daily?.every(d =>
-      d.values.precipitation < 2 && d.values.precipitationProbability < 30
-    );
-
-    if (dryPeriod && !hasSimilarRecentTask('irrigation', ['drought', 'dry', 'mulch'])) {
-      tasks.push({
-        title: `Apply mulch to retain moisture for ${crop.name}`,
-        description: `A dry period is expected for the next week. Apply mulch around ${crop.name} plants to conserve soil moisture and reduce watering needs.`,
-        category: 'irrigation',
-        priority: 'medium',
-        dueDate: new Date(today.getTime() + 2 * 24 * 60 * 60 * 1000), // 2 days from now
-        source: 'weather_alert',
-        generationFactors: {
-          weather: {
-            conditions: 'extended dry period'
-          }
-        }
-      });
-    }
   }
 
   // 3. Disease Risk Tasks
@@ -574,7 +506,9 @@ async function generateAllUserTaskRecommendations(userId, options = {}) {
  * @param {string} cropId - The ID of the crop
  */
 function clearCachedRecommendations(cropId) {
-  recommendationsCache.delete(cropId);
+  for (const key of recommendationsCache.keys()) {
+    if (key.endsWith(':' + cropId)) recommendationsCache.delete(key);
+  }
 }
 
 /**
@@ -716,7 +650,7 @@ async function generateAIRecommendations(crop, user) {
       6. **Harvest Optimization**: If near harvest, include quality and yield optimization tasks
       
       === TASK CATEGORIES TO PRIORITIZE ===
-      - **Critical/Urgent**: irrigation, disease_treatment, pest_control (if immediate action needed)
+      - **Critical/Urgent**: disease_treatment, pest_control (if immediate action needed)
       - **Important**: fertilization, soil_management, pruning (for optimal growth)
       - **Preventive**: weather_response, general monitoring (for long-term health)
       - **Harvest-Ready**: harvesting (only if crop is mature enough)
@@ -732,7 +666,7 @@ async function generateAIRecommendations(crop, user) {
       - Avoid recommending recently completed activities
       - Build upon previous work (e.g., if fertilized recently, focus on other needs)
       - Address any issues mentioned in pest/disease history
-      - Consider irrigation patterns and adjust watering recommendations
+      - Do not recommend watering, irrigation or pump actions. Soil checks are handled separately.
       - Factor in growth stage progression from growth records
       - Use treatment effectiveness data to improve future recommendations
 
@@ -743,13 +677,13 @@ async function generateAIRecommendations(crop, user) {
       
       - title: Specific, actionable task title (avoid generic terms)
       - description: Detailed scientific explanation with step-by-step instructions, benefits, and timing rationale
-      - category: One of [irrigation, fertilization, pest_control, disease_treatment, harvesting, planting, pruning, soil_management, weather_response, general]
+      - category: One of [fertilization, pest_control, disease_treatment, harvesting, planting, pruning, soil_management, weather_response, general]
       - dueDate: ISO date string (YYYY-MM-DD) - consider urgency and crop growth cycle
       - priority: One of [low, medium, high, urgent] based on impact on crop health and yield
 
       TASK PRIORITIZATION ORDER:
       1. **URGENT/CRITICAL**: Immediate threats to crop survival (disease, severe pest issues, drought stress)
-      2. **HIGH PRIORITY**: Time-sensitive activities for optimal growth (irrigation, fertilization at key stages)
+      2. **HIGH PRIORITY**: Time-sensitive activities for optimal growth (fertilization at key stages)
       3. **MEDIUM PRIORITY**: Important maintenance that supports healthy development
       4. **LOW PRIORITY**: Only include if fewer than ${maxTasksPerDay} higher priority tasks exist
 
@@ -770,7 +704,7 @@ async function generateAIRecommendations(crop, user) {
       - If pest/disease issues were treated, schedule follow-up monitoring
       - If fertilization was recent, consider micronutrient or organic supplements
       - If growth records show stress, prioritize recovery and health restoration
-      - Use activity patterns to optimize timing (e.g., if user typically waters mornings)
+      - Use activity patterns to optimize timing (e.g., if the farmer typically inspects in the morning)
 
       Return ONLY the JSON array, no additional text or explanations.
     `;
@@ -796,7 +730,10 @@ async function generateAIRecommendations(crop, user) {
     const parsedRecommendations = JSON.parse(jsonMatch[0]);
 
     // Generate unique IDs for recommendations to help track selections
-    const recommendations = parsedRecommendations.map((rec, index) => ({
+    // The daily generator owns irrigation assessments, including on hot days.
+    const recommendations = parsedRecommendations.filter(rec =>
+      !/irrigat|water|sprinkler|pump|drip|பாசன|நீர்|தண்ணீர்/i.test([rec.category, rec.title, rec.description].join(' '))
+    ).map((rec, index) => ({
       id: `rec-${Date.now()}-${index}`,
       ...rec
     }));

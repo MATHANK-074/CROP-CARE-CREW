@@ -3,25 +3,15 @@
     "id": "TNAU-MAIZE-RAINFED-IRUGUR-v1",
     "formulaVersion": "TNAU-MAIZE-RAINFED-IRUGUR-v1",
     "source": {
-      "name": "Tamil Nadu Agricultural University (TNAU)",
-      "url": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_maize.html"
+      "name": "TNAU STCR Annexure XIII",
+      "url": "https://tnau.ac.in/site/research/wp-content/uploads/sites/60/2020/02/Annexure-13-STCR.pdf",
+      "section": "Entry 22 and final unit note"
     },
     "crop": "maize",
     "productionSystem": "rainfed",
     "soilSeries": "Irugur",
     "region": "Tamil Nadu",
     "targetYieldUnit": "q/ha",
-    "formula": {
-      "N": {
-        "expression": "3.23*T - 0.42*SN - 0.52*ON"
-      },
-      "P2O5": {
-        "expression": "1.51*T - 1.98*SP - 0.94*OP"
-      },
-      "K2O": {
-        "expression": "1.73*T - 0.21*SK - 0.48*OK"
-      }
-    },
     "inputUnits": {
       "T": "q/ha",
       "SN": "kg/ha",
@@ -31,7 +21,38 @@
       "OP": "kg/ha",
       "OK": "kg/ha"
     },
-    "validated": true
+    "validated": false,
+    "productionApproved": false,
+    "evidenceStatus": "COEFFICIENTS_CONFIRMED",
+    "rangeSource": "https://agritech.tnau.ac.in/pdf/AGRICULTURE.pdf#page=124",
+    "targetRange": {
+      "min": 40,
+      "max": 50
+    },
+    "soilMethods": [
+      "alkaline KMnO4-N",
+      "Olsen-P",
+      "NH4OAc-K"
+    ],
+    "approvedDistricts": [],
+    "limitations": "Rainfed Irugur red sandy loam only. District, FYM and companion inputs require review.",
+    "coefficients": {
+      "N": [
+        3.23,
+        0.42,
+        0.52
+      ],
+      "P2O5": [
+        1.51,
+        1.98,
+        0.94
+      ],
+      "K2O": [
+        1.73,
+        0.21,
+        0.48
+      ]
+    }
   },
   {
     "id": "TNAU-MAIZE-IRRIGATED-RED-v1",
@@ -65,7 +86,9 @@
       "OP": "kg/ha",
       "OK": "kg/ha"
     },
-    "validated": true
+    "validated": false,
+    "productionApproved": false,
+    "evidenceStatus": "UNVERIFIED_EQUATION"
   },
   {
     "id": "TNAU-TOMATO-IRRIGATED-ALLUVIAL-v1",
@@ -99,7 +122,9 @@
       "OP": "kg/ha",
       "OK": "kg/ha"
     },
-    "validated": true
+    "validated": false,
+    "productionApproved": false,
+    "evidenceStatus": "UNVERIFIED_EQUATION"
   },
   {
     "id": "TNAU-TOMATO-IRRIGATED-IRUGUR-v1",
@@ -133,7 +158,9 @@
       "OP": "kg/ha",
       "OK": "kg/ha"
     },
-    "validated": true
+    "validated": false,
+    "productionApproved": false,
+    "evidenceStatus": "UNVERIFIED_EQUATION"
   },
   {
     "id": "TNAU-RICE-IRRIGATED-ALLUVIAL-v1",
@@ -167,6 +194,8 @@
       "OP": "kg/ha",
       "OK": "kg/ha"
     },
-    "validated": true
+    "validated": false,
+    "productionApproved": false,
+    "evidenceStatus": "UNVERIFIED_EQUATION"
   }
 ]

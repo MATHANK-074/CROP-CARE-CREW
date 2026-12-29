@@ -1,0 +1,15 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "authoritativeFactualIndexCount": 260,
+  "intentsCount": 34,
+  "developmentExamplesCount": 102,
+  "heldoutExamplesCount": 102,
+  "devHeldoutOverlapCount": 0,
+  "glossaryTermsCount": 81,
+  "faqAliasesCount": 24,
+  "faqLanguagePairsCount": 72,
+  "invalidFaqTargets": [],
+  "responseTemplatesCount": 20,
+  "toolCandidatesCount": 13,
+  "behaviorCasesCount": 36
+}

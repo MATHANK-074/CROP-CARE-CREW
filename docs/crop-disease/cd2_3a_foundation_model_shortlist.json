@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "createdAt": "2026-12-27",
+  "maxCandidates": 2,
+  "candidates": [
+    {
+      "id": "dinov2_small",
+      "repository": "facebook/dinov2-small",
+      "url": "https://huggingface.co/facebook/dinov2-small",
+      "architecture": "ViT-S/14 (Vision Transformer Small, patch 14x14)",
+      "parameters": "22.06M",
+      "embeddingDim": 384,
+      "estimatedWeightSizeMB": 88,
+      "license": "Apache-2.0",
+      "trainingProvenance": "LVD-142M self-supervised (Meta AI); PlantVillage overlap: UNKNOWN",
+      "runtimeCompatibility": "PyTorch, Transformers, ONNX/TFLite exportable; fast on CPU",
+      "suitability": {
+        "plantRecognition": "Strong general visual features for plant vs non-plant/soil OOD detection (requires calibration)",
+        "cropIdentification": "Suitable as frozen backbone for linear probe / k-NN crop gatekeeper",
+        "diseaseFeatureExtraction": "Strong fine-grained texture representation; requires labelled crop/disease calibration (cannot diagnose directly without validation)",
+        "visualSimilarityRetrieval": "384-d L2-normalized embeddings ideal for FAISS/NumPy similarity",
+        "unknownImageDetection": "Well-suited for cosine-distance / Mahalanobis OOD gating"
+      }
+    },
+    {
+      "id": "convnext_tiny_in22k",
+      "repository": "timm/convnext_tiny.fb_in22k_ft_in1k",
+      "url": "https://huggingface.co/timm/convnext_tiny.fb_in22k_ft_in1k",
+      "architecture": "ConvNeXt-Tiny",
+      "parameters": "28.6M",
+      "embeddingDim": 768,
+      "estimatedWeightSizeMB": 114,
+      "license": "Apache-2.0",
+      "trainingProvenance": "ImageNet-22k pretrained, ImageNet-1k fine-tuned (Meta AI / timm)",
+      "runtimeCompatibility": "timm, PyTorch, ONNX/TFLite friendly for future Android deployment (~2x faster than convnext_small on CPU)",
+      "suitability": {
+        "plantRecognition": "Good backbone for binary plant vs non-plant gatekeeper",
+        "cropIdentification": "Suitable for lightweight mobile crop router",
+        "diseaseFeatureExtraction": "Requires fine-tuning on verified Indian field datasets; cannot diagnose directly without training/validation",
+        "visualSimilarityRetrieval": "Usable 768-d pooled features",
+        "unknownImageDetection": "Requires energy/entropy/cosine OOD calibration"
+      }
+    }
+  ]
+}

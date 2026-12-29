@@ -1,0 +1,55 @@
+{
+  "exportedAt": "2026-12-28T04:22:16.274Z",
+  "note": "User-uploaded private soil report PDFs under server/uploads/soil-reports/ are intentionally excluded for privacy.",
+  "totalDocuments": 8,
+  "documents": [
+    {
+      "title": "KrishiGuard Soil Health Research",
+      "path": "docs/farm-intelligence/SOIL_HEALTH_SYSTEM_SPEC.md",
+      "domain": "soil_intelligence",
+      "verificationStatus": "REPO_SPEC"
+    },
+    {
+      "title": "Treatment & Crop Recovery TR4 Final Audit",
+      "path": "docs/treatment-recovery/TR4_FINAL_INDEPENDENT_AUDIT.md",
+      "domain": "treatment_and_recovery",
+      "verificationStatus": "VERIFIED_TR4"
+    },
+    {
+      "title": "Treatment & Crop Recovery Acceptance Matrix",
+      "path": "docs/treatment-recovery/TR4_FINAL_ACCEPTANCE_MATRIX.md",
+      "domain": "treatment_and_recovery",
+      "verificationStatus": "VERIFIED_TR4"
+    },
+    {
+      "title": "Crop Suitability CS2.5 Calibration Report",
+      "path": "docs/crop-suitability/CS2_1_CS2_2_CRITICAL_FIXES_REPORT.md",
+      "domain": "crop_suitability",
+      "verificationStatus": "VERIFIED_CS2"
+    },
+    {
+      "title": "Crop Disease Model Reuse Report",
+      "path": "CROP_DISEASE_MODEL_REUSE_REPORT.md",
+      "domain": "plant_diseases",
+      "verificationStatus": "TECHNICAL_AUDIT"
+    },
+    {
+      "title": "AI2 Knowledge Audit",
+      "path": "docs/assistant/AI2_KNOWLEDGE_AUDIT.md",
+      "domain": "chatbot_knowledge",
+      "verificationStatus": "AI2_COMPLETE"
+    },
+    {
+      "title": "AI2 Hardware Assessment",
+      "path": "docs/assistant/AI2_HARDWARE_ASSESSMENT.md",
+      "domain": "hardware_and_deployment",
+      "verificationStatus": "AI2_COMPLETE"
+    },
+    {
+      "title": "AI2 Evidence Gap Report",
+      "path": "docs/assistant/AI2_EVIDENCE_GAP_REPORT.md",
+      "domain": "knowledge_gaps",
+      "verificationStatus": "AI2_COMPLETE"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "Project-AgML/potato_leaf_disease_classification",
+    "citation": "Shabrina et al., Data in Brief 52 (2024) 109955",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dataset": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+    "citation": "InriaXagriscienceFM / Sri Lanka Field Eggplant Dataset",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dataset": "pratikkayal/PlantDoc-Dataset",
+    "citation": "Singh et al., ACM India CoDS-COMAD 2020",
+    "license": "CC BY 4.0"
+  },
+  {
+    "dataset": "Wikimedia Commons",
+    "citation": "Wikimedia Commons Contributors (per-file URLs in manifest)",
+    "license": "CC BY / CC0 / Public Domain"
+  }
+]

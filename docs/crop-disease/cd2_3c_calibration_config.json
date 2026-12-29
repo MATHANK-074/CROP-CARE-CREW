@@ -1,0 +1,18 @@
+{
+  "calibrationSplitCount": 188,
+  "kComparisonAccuracy": {
+    "K=1": 0.6522,
+    "K=3": 0.663,
+    "K=5": 0.6467
+  },
+  "calibrationCropIdAccuracyAtK3": 0.9076,
+  "frozenConfig": {
+    "k": 3,
+    "min_plant_sim": 0.55,
+    "min_crop_sim": 0.58,
+    "min_crop_margin": 0.02,
+    "min_condition_sim": 0.6,
+    "min_classifier_conf": 0.45
+  },
+  "note": "Thresholds frozen on calibration split only; experimental pending larger field datasets."
+}

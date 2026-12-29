@@ -1,0 +1,69 @@
+{
+  "potato_verified_cross_crop_errors": [],
+  "potato_ambiguous_cross_crop_errors": [
+    {
+      "imageId": "potato_early_blight_fungi_final_test_006",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.569355,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.569355
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_010",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.49271,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.49271
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_016",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.460992,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.460992
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_018",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.729387,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.729387
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_024",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.432547,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.432547
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_038",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.413993,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.413993
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_035",
+      "gt": "potato:early_blight_fungi",
+      "rawPred": "Tomato___Late_blight",
+      "rawScore": 0.487182,
+      "mappedTo": "Potato___Late_blight",
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "compatibleEvidence": 0.487182
+    }
+  ],
+  "tomato_exploratory_cross_crop_errors": []
+}

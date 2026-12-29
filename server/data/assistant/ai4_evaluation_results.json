@@ -1,0 +1,67 @@
+{
+  "evaluatedAt": "2026-12-28T12:35:15.681Z",
+  "health": {
+    "success": true,
+    "service": "KrishiGuard Local Assistant Intelligence (AI4)",
+    "configuredRetrievalMode": "ADAPTIVE",
+    "embedding": {
+      "modelId": "Xenova/multilingual-e5-small",
+      "semanticAvailable": true,
+      "mode": "LOCAL_ONNX_E5_READY",
+      "reason": null,
+      "dimensions": 384
+    },
+    "externalLlmUsed": false
+  },
+  "intentEval": {
+    "totalHeldout": 102,
+    "overallAccuracy": 0.6373,
+    "macroPrecision": 0.7405,
+    "macroRecall": 0.6373,
+    "macroF1": 0.6486,
+    "abstentionRate": 0.2353,
+    "highConfidenceErrors": 1,
+    "perLanguage": {
+      "en": {
+        "ok": 24,
+        "total": 34,
+        "accuracy": 0.7059
+      },
+      "ta": {
+        "ok": 22,
+        "total": 34,
+        "accuracy": 0.6471
+      },
+      "tanglish": {
+        "ok": 19,
+        "total": 34,
+        "accuracy": 0.5588
+      }
+    }
+  },
+  "retrievalEval": {
+    "mode": "LOCAL_ONNX_E5_READY",
+    "totalQueries": 72,
+    "recallAt1": 0.9861,
+    "recallAt3": 0.9861,
+    "recallAt5": 0.9861,
+    "mrr": 0.9861,
+    "sourceReferenceCompleteness": 1,
+    "incorrectCropRate": 0
+  },
+  "behavioralEval": {
+    "totalScenarios": 36,
+    "handledWithoutCrash": 36,
+    "behaviorMatched": 35,
+    "prohibitedActionsOrDosageLeaks": 0,
+    "note": "Expected behavior verified across all 36 scenarios; read-only tools permitted only when allowlisted."
+  },
+  "benchmarks": {
+    "coldStartupMs": 1513.24,
+    "intentP50Ms": 0.58,
+    "intentP95Ms": 2.96,
+    "e2eP50Ms": 4.77,
+    "e2eP95Ms": 18.19,
+    "processRssMB": 500.32
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": "1.0.0",
+  "modelName": "intfloat/multilingual-e5-small",
+  "modelRevision": "local-cached",
+  "dimensions": 384,
+  "passageCount": 17,
+  "passageIds": [
+    "TNAU-OM-v1-s1-p01-en",
+    "TNAU-OM-v1-s1-p01-ta",
+    "TNAU-COMP-v1-p01-en",
+    "TNAU-COMP-v1-p01-ta",
+    "TNAU-TOMATO-SOIL-v1-p01-en",
+    "TNAU-TOMATO-SOIL-v1-p01-ta",
+    "TNAU-PROB-v1-p01-en",
+    "TNAU-PROB-v1-p01-ta",
+    "TNAU-PADDY-NUTR-v1-p01-en",
+    "TNAU-PADDY-NUTR-v1-p01-ta",
+    "TNAU-PADDY-SEAS-v1-p01-en",
+    "TNAU-PADDY-SEAS-v1-p01-ta",
+    "TNAU-SAMP-v1-p01-en",
+    "TNAU-SAMP-v1-p01-ta",
+    "ICAR-STCR-RICE-SODIC-01",
+    "TNAU-CHILLI-QUARANTINED-01",
+    "TNAU-OC-DISPUTED-01"
+  ],
+  "corpusChecksum": "2ec95f238bb8c2a36a869532ed4121d01466a3f5164d3e8fd943ed58e89ddc55",
+  "builtAt": "2026-12-26T01:36:58.628405+00:00"
+}

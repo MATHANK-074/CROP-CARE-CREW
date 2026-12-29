@@ -1,0 +1,5 @@
+{
+  "generated_at": "2026-12-20T10:58:23+05:30",
+  "regression_tests": {"total": 19, "passed": 19, "failed": 0},
+  "note": "All enabled models remain ACCURACY_UNVALIDATED until evaluated on labeled field datasets."
+}

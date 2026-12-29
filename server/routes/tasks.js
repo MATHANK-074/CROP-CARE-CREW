@@ -1,3 +1,4 @@
+const { businessStart } = require('../utils/irrigationSafety');
 const express = require('express');
 const Task = require('../models/Task');
 const Crop = require('../models/Crop');
@@ -48,6 +49,9 @@ async function updateUserCompletionPatterns(userId, patternData) {
 
 // All routes below require authentication
 router.use(auth);
+if (process.env.ADAPTIVE_CROP_PREVIEW === 'true') {
+  router.use('/adaptive-preview', require('./adaptivePreview'));
+}
 
 /**
  * @route   GET /api/tasks/analytics
@@ -498,8 +502,7 @@ router.post('/:id/complete', async (req, res) => {
     }
 
     // Update the daily generation tracker record
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    const today = businessStart();
 
     await Task.updateOne(
       {
@@ -532,11 +535,10 @@ router.post('/:id/complete', async (req, res) => {
  */
 router.get('/today', async (req, res) => {
   try {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    const today = businessStart();
 
     const tomorrow = new Date(today);
-    tomorrow.setDate(tomorrow.getDate() + 1);
+    tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
 
     const query = {
       user: req.user._id,
@@ -568,11 +570,10 @@ router.get('/today', async (req, res) => {
  */
 router.get('/upcoming', async (req, res) => {
   try {
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
+    const today = businessStart();
 
     const nextWeek = new Date(today);
-    nextWeek.setDate(nextWeek.getDate() + 7);
+    nextWeek.setUTCDate(nextWeek.getUTCDate() + 7);
 
     const query = {
       user: req.user._id,

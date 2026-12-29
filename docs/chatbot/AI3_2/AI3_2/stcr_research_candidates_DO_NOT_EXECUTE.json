@@ -1,0 +1,77 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "automaticDosageGenerationEnabled": false,
+  "indexInRAG": false,
+  "candidates": [
+    {
+      "id": "AI3_2_STCR_RICE_SRI_NOYYAL_CANDIDATE",
+      "sourceId": "AI3_2_S03",
+      "sourceLocation": "Table 3, printed page 39 (PDF page 5)",
+      "cropId": "rice",
+      "productionSystem": "SRI",
+      "soilSeries": "Noyyal",
+      "soilTaxonomy": "Typic Haplustalf",
+      "season": "Kharif",
+      "documentedTargetYield": {
+        "value": 80,
+        "unit": "q/ha"
+      },
+      "coefficients": {
+        "N": {
+          "target": 4.33,
+          "soil": -0.53,
+          "organic": -0.68
+        },
+        "P2O5": {
+          "target": 2.08,
+          "soil": -3.18,
+          "organic": -0.7
+        },
+        "K2O": {
+          "target": 2.78,
+          "soil": -0.3,
+          "organic": -0.63
+        }
+      },
+      "formulaDescription": "F = target coefficient * T + soil coefficient * S + organic coefficient * O. Reference transcription only. T is target yield, S initial soil nutrient, O organic nutrient contribution; exact input methods and organic analytical basis need confirmation. Output nutrient units kg/ha, not product mass.",
+      "reportedSoilTestExamples": {
+        "N": [
+          200,
+          220,
+          240,
+          260,
+          280
+        ],
+        "P": [
+          18,
+          20,
+          22,
+          24,
+          26
+        ],
+        "K": [
+          300,
+          350,
+          400,
+          450,
+          500
+        ],
+        "unit": "kg/ha",
+        "isValidatedRange": false
+      },
+      "evidenceStatus": "PUBLISHED_EQUATION_CANDIDATE_REQUIRES_SCOPE_AND_METHOD_REVIEW",
+      "validated": false,
+      "productionApproved": false,
+      "enabled": false,
+      "indexInRAG": false,
+      "automaticDosageGenerationEnabled": false,
+      "requiredBeforeApproval": [
+        "verify original equation publication and exact page",
+        "confirm T, S, O units/methods and organic inputs",
+        "verify limits, caps, rounding, valid combinations and local relevance",
+        "independent agronomist approval and test cases"
+      ],
+      "note": "No executable fertilizer plan; do not use for farmers. The table shows specific examples and a maximum-dose note, not complete deployment rules."
+    }
+  ]
+}

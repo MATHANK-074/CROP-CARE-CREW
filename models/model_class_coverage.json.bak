@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-19T22:33:32+05:30",
+  "models": {
+    "M01": {
+      "name": "Groundnut ResNet50",
+      "num_classes": 0,
+      "mapping_status": "CLASS_MAPPING_MISSING",
+      "source": "models/groundnut_resnet50/config.json (id2label absent)",
+      "supported_crops": ["Groundnut / Peanut (from model card; exact class labels missing in config.json)"],
+      "id2label": {}
+    },
+    "M02": {
+      "name": "Rice EfficientNet-B0",
+      "num_classes": 17,
+      "mapping_status": "CLASS_MAPPING_MISSING",
+      "source": "models/rice_efficientnet_b0/config.json (id2label absent)",
+      "supported_crops": ["Rice (from model card; exact 17-class mapping missing in config.json)"],
+      "id2label": {}
+    },
+    "M03": {
+      "name": "Agriculture ViT-Tiny",
+      "num_classes": 20,
+      "mapping_status": "VERIFIED",
+      "source": "models/agriculture_vit/config.json (id2label)",
+      "supported_crops": ["Corn (Maize)", "Potato", "Rice", "Sugarcane", "Wheat"],
+      "unsupported_tamil_nadu_crops": ["Turmeric", "Groundnut", "Sorghum", "Finger Millet", "Pearl Millet"],
+      "id2label_present": true
+    },
+    "M04": {
+      "name": "AgroMind NFNet-F1",
+      "num_classes": 88,
+      "mapping_status": "CLASS_MAPPING_MISSING",
+      "source": "models/agromind_nfnet_f1/config.json (num_classes=88) vs labels.txt (38 lines)",
+      "supported_crops": ["Multi-crop (exact 88-class mapping unavailable; labels.txt has only 38 entries)"],
+      "id2label": {}
+    },
+    "M05": {
+      "name": "Mesabo ResNet50",
+      "num_classes": 38,
+      "mapping_status": "VERIFIED",
+      "source": "models/mesabo_resnet50/config.json (id2label)",
+      "supported_crops": ["Apple", "Blueberry", "Cherry", "Corn (Maize)", "Grape", "Orange", "Peach", "Pepper (Bell)", "Potato", "Raspberry", "Soybean", "Squash", "Strawberry", "Tomato"],
+      "unsupported_tamil_nadu_crops": ["Turmeric", "Groundnut", "Rice", "Sugarcane", "Sorghum", "Finger Millet", "Pearl Millet"],
+      "id2label_present": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-12-20T10:50:23+05:30",
+  "cherry_leaf_spot_reproduction": {
+    "model_id": "M05",
+    "status": "CROP_MISMATCH",
+    "top1": "Squash___Powdery_mildew",
+    "raw_score": 0.249195,
+    "root_cause": "Cherry Leaf Spot absent from M04 and M05 training classes"
+  },
+  "cucumber_coverage": {
+    "model_id": "M04",
+    "classes": ["Cucumber__diseased", "Cucumber__healthy"],
+    "angular_leaf_spot_supported": false
+  }
+}

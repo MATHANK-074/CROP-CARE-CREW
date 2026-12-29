@@ -1,0 +1,69 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "applicationRatesIncluded": false,
+  "grades": [
+    {
+      "name": "Urea",
+      "N": 46,
+      "P2O5": 0,
+      "K2O": 0,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    },
+    {
+      "name": "DAP",
+      "N": 18,
+      "P2O5": 46,
+      "K2O": 0,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    },
+    {
+      "name": "SSP 14%",
+      "N": 0,
+      "P2O5": 14,
+      "K2O": 0,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    },
+    {
+      "name": "SSP 16%",
+      "N": 0,
+      "P2O5": 16,
+      "K2O": 0,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    },
+    {
+      "name": "MOP",
+      "N": 0,
+      "P2O5": 0,
+      "K2O": 60,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    },
+    {
+      "name": "SOP",
+      "N": 0,
+      "P2O5": 0,
+      "K2O": 50,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    },
+    {
+      "name": "NPK 19-19-19",
+      "N": 19,
+      "P2O5": 19,
+      "K2O": 19,
+      "unit": "percent_mass",
+      "sourceId": "AI3_2_F01",
+      "status": "REFERENCE_GRADE_VERIFY_ACTUAL_LABEL"
+    }
+  ]
+}

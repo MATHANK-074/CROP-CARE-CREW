@@ -1,0 +1,60 @@
+{
+  "events": [
+    "CROP_REGISTERED",
+    "CROP_STAGE_UPDATED",
+    "DISEASE_DETECTED",
+    "DISEASE_OBSERVED",
+    "SOIL_REPORT_UPDATED",
+    "WEATHER_UPDATED",
+    "SENSOR_READING_UPDATED",
+    "TASK_COMPLETED",
+    "TASK_SKIPPED",
+    "CROP_HARVESTED",
+    "FIELD_INSPECTED",
+    "HARVEST_ESTIMATE_UPDATED",
+    "DISEASE_CONFIRMED",
+    "PEST_REPORTED",
+    "CROP_OBSERVATION_RECORDED",
+    "RECOVERY_CONFIRMED"
+  ],
+  "fields": [
+    "crop.stage",
+    "crop.method",
+    "crop.subtype",
+    "field.waterlogging",
+    "field.moisture",
+    "weather.rainfall",
+    "soil.report",
+    "history.irrigation",
+    "task.state",
+    "field.recovery",
+    "crop.plantingDate",
+    "crop.transplantDate",
+    "crop.harvestEstimate",
+    "condition.observation"
+  ],
+  "operators": [
+    "equals",
+    "notEquals",
+    "greaterThan",
+    "greaterThanOrEqual",
+    "lessThan",
+    "lessThanOrEqual",
+    "in",
+    "exists",
+    "all",
+    "any",
+    "not"
+  ],
+  "actionTypes": [
+    "ADD_TASK",
+    "REASSESS_TASK",
+    "REPRIORITIZE_TASK",
+    "POSTPONE_TASK",
+    "CANCEL_OBSOLETE_TASK",
+    "ADD_FOLLOWUP",
+    "RESUME_TASK",
+    "REQUEST_MANUAL_OBSERVATION",
+    "REQUEST_EXPERT_REVIEW"
+  ]
+}

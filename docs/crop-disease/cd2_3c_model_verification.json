@@ -1,0 +1,27 @@
+{
+  "repository": "facebook/dinov2-small",
+  "pinnedRevision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "license": "apache-2.0",
+  "architecture": "ViT-S/14 (Dinov2Model)",
+  "embeddingDim": 384,
+  "localPath": "models/v3_candidates/dinov2_small",
+  "files": {
+    "README.md": {
+      "bytes": 3033,
+      "sha256": "4C20DCA454A8E5C670E8DE5C7E6040F512AECA5438516F7623EEDC4E3B00599C"
+    },
+    "config.json": {
+      "bytes": 547,
+      "sha256": "1809F83E3BDB1609A501A610AD4A742F4FD8AE44D72CA4AA0DF52D1F2AC8628D"
+    },
+    "preprocessor_config.json": {
+      "bytes": 436,
+      "sha256": "14E780D86FA1861F8751F868D7F45425B5FEB55C38CA26F152CA5097AB30F828"
+    },
+    "model.safetensors": {
+      "bytes": 88249960,
+      "sha256": "AE1E99FCEFD534ED978CDEB8326F08030C96E28B7A81FFCBC98A857C84D14BE1"
+    }
+  },
+  "freeSpaceGB": 4.46
+}

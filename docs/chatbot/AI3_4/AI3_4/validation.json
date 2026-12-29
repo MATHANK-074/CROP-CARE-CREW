@@ -1,0 +1,33 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "counts": {
+    "intents": 34,
+    "developmentExamples": 102,
+    "heldoutExamples": 102,
+    "glossaryTerms": 81,
+    "faqAliases": 24,
+    "faqLanguagePairs": 72,
+    "responseTemplates": 20,
+    "responseTemplateLanguages": 60,
+    "toolCandidates": 13,
+    "behaviorCases": 36,
+    "priorCuratedRecordsReferenced": 77
+  },
+  "checks": {
+    "unique_normalized_utterances": "PASS",
+    "exact_development_heldout_disjointness": "PASS",
+    "tool_names_in_export": "PASS",
+    "faq_targets_and_source_ids_valid": "PASS",
+    "glossary_ids_unique": "PASS",
+    "all_tools_unverified_execution_blocked": "PASS",
+    "acceptance_cases_marked_not_run": "PASS"
+  },
+  "limitations": [
+    "Synthetic examples, not real farmers; manually constructed, heldout is not independent field validation.",
+    "Exact text separation does not guarantee semantic independence; do not tune on heldout.",
+    "No model training, runtime routing, backend tests, external API calls or current repo inspection.",
+    "Tamil, Tanglish and canonical aliases need review.",
+    "FAQ aliases are retrieval aids, not net-new facts.",
+    "Weather/market data and app capabilities are not verified by this pack."
+  ]
+}

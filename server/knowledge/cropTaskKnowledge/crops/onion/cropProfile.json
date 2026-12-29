@@ -1,0 +1,207 @@
+{
+  "cropId": "onion",
+  "scientificName": "Allium cepa",
+  "commonName": "Onion",
+  "tamilName": "வெங்காயம்",
+  "subTypes": [
+    "small_aggregatum_onion",
+    "large_common_bulb_onion"
+  ],
+  "supportedVarieties": [
+    "CO 1",
+    "CO 2",
+    "CO 3",
+    "CO 4",
+    "MDU 1",
+    "CO (On) 5"
+  ],
+  "cultivationMethods": [
+    "bulb_planting",
+    "nursery_sowing",
+    "transplanting"
+  ],
+  "diseaseModelCoverage": "UNSUPPORTED",
+  "sourceIds": [
+    "TNAU-ONI-01",
+    "TNAU-ONI-02",
+    "TNAU-ONI-03"
+  ],
+  "varietyStatus": "PARTIAL",
+  "lifecycle": [
+    {
+      "id": "establishment",
+      "indicator": "Seedlings transplanted",
+      "method": "transplanting",
+      "subtype": "small_aggregatum_onion",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ]
+    },
+    {
+      "id": "pre_harvest",
+      "indicator": null,
+      "method": "transplanting",
+      "subtype": "small_aggregatum_onion",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ]
+    },
+    {
+      "id": "small_harvest",
+      "indicator": "Drooping green tops",
+      "method": "transplanting",
+      "subtype": "small_aggregatum_onion",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ]
+    },
+    {
+      "id": "bellary_planting",
+      "indicator": "Seedlings transplanted on ridges",
+      "method": "transplanting",
+      "subtype": "large_common_bulb_onion",
+      "sourceIds": [
+        "TNAU-ONI-02"
+      ]
+    },
+    {
+      "id": "bellary_harvest",
+      "indicator": "Leaf drying or top fall under conventional management",
+      "method": "transplanting",
+      "subtype": "large_common_bulb_onion",
+      "sourceIds": [
+        "TNAU-ONI-02"
+      ]
+    }
+  ],
+  "conditions": [],
+  "environment": [
+    {
+      "field": "field.moisture",
+      "unit": "%",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "weather.rainfall",
+      "unit": "mm",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "field.waterlogging",
+      "unit": "qualitative",
+      "status": "UNKNOWN",
+      "value": null
+    }
+  ],
+  "observationChannels": [
+    "MANUAL",
+    "EXPERT_CONFIRMED"
+  ],
+  "predictionIsDiagnosis": false,
+  "contexts": [
+    {
+      "subtype": "small_aggregatum_onion",
+      "method": "bulb_planting",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ],
+      "scope": "Small onion bulb planting. Seedling timing cannot be assumed."
+    },
+    {
+      "subtype": "small_aggregatum_onion",
+      "method": "transplanting",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ],
+      "scope": "Small onion seedlings. Ten-day withholding passage excludes unresolved methods."
+    },
+    {
+      "subtype": "large_common_bulb_onion",
+      "method": "transplanting",
+      "sourceIds": [
+        "TNAU-ONI-02"
+      ],
+      "scope": "Bellary ridge transplant. One-week withholding passage."
+    },
+    {
+      "subtype": "small_aggregatum_onion",
+      "method": "transplanting",
+      "sourceIds": [
+        "TNAU-ONI-03"
+      ],
+      "scope": "Mixed fertigation section describes fifteen days. Review separately."
+    },
+    {
+      "subtype": "large_common_bulb_onion",
+      "method": "transplanting",
+      "sourceIds": [
+        "TNAU-ONI-03"
+      ],
+      "scope": "Mixed fertigation section describes fifteen days. Review separately."
+    }
+  ],
+  "topics": {
+    "routine": {
+      "summary": "Confirm bulb versus seedling establishment.",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "irrigationAssessment": {
+      "summary": "Verify subtype and fertigation before considering any timing.",
+      "sourceIds": [
+        "TNAU-ONI-01",
+        "TNAU-ONI-02",
+        "TNAU-ONI-03"
+      ],
+      "status": "CONFLICTING"
+    },
+    "nutrientAssessment": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "environmentalStress": {
+      "summary": "Small onion heavy rain sensitivity at germination and bulb formation.",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "adaptivePlanning": {
+      "summary": "Review small onion harvest conflicts without automatic cancellation.",
+      "sourceIds": [
+        "TNAU-ONI-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "recoveryMonitoring": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "harvest": {
+      "summary": "Top fall and drying cues vary by method.",
+      "sourceIds": [
+        "TNAU-ONI-01",
+        "TNAU-ONI-02",
+        "TNAU-ONI-03"
+      ],
+      "status": "CONFLICTING"
+    },
+    "postHarvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    }
+  },
+  "ruleIds": [
+    "review-ONI-IRR-001",
+    "review-ONI-HAR-001",
+    "review-REC-GEN-001",
+    "review-CONF-IRR-001"
+  ]
+}

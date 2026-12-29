@@ -52,21 +52,88 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 // Make io available to routes
 app.set('io', io);
 
-// Health check endpoint for client-side connection testing
+// Health check endpoints for client-side connection testing
+app.get('/api/health', (req, res) => {
+  res.status(200).json({
+    success: true,
+    service: 'KrishiGuard Backend',
+    status: 'healthy',
+  });
+});
+
 app.get('/api/health-check', (req, res) => {
   res.status(200).json({ status: 'ok', message: 'Server is running' });
 });
 
 // Connect to MongoDB
+const { startMarketScheduler, stopMarketScheduler } = require('./services/marketSchedulerService');
+const { reconcileActiveFeedAlerts } = require('./services/livestock/feedAlertService');
+const { reconcilePendingFeedFinance } = require('./services/livestock/feedFinanceService');
+const { reconcilePendingFeedUsage } = require('./services/livestock/feedInventoryService');
+const { processDuePushDeliveries } = require('./services/notifications/notificationWorker');
+const { reconcilePendingMilkFinance } = require('./services/livestock/milkProductionService');
+const { reconcileDairyFinance } = require('./services/livestock/dairyFinanceService');
 mongoose.connect(process.env.MONGODB_URI || process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true, family: 4 })
-  .then(() => console.log('MongoDB connected'))
+  .then(() => {
+    console.log('MongoDB connected');
+    startMarketScheduler({ readyState: mongoose.connection.readyState });
+    reconcileActiveFeedAlerts().catch((err) => {
+      console.error('Non-fatal startup feed alert reconciliation error:', err?.message || err);
+    });
+    reconcilePendingFeedFinance().catch((err) => {
+      console.error('Non-fatal startup feed finance reconciliation error:', err?.message || err);
+    });
+    reconcilePendingMilkFinance().catch((err) => {
+      console.error('Non-fatal startup milk finance reconciliation error:', err?.message || err);
+    });
+    reconcileDairyFinance().catch((err) => {
+      console.error('Non-fatal startup dairy finance reconciliation error:', err?.message || err);
+    });
+    reconcilePendingFeedUsage().catch((err) => {
+      console.error('Non-fatal startup feed usage reconciliation error:', err?.message || err);
+    });
+    processDuePushDeliveries().catch((err) => {
+      console.error('Non-fatal startup notification worker error:', err?.message || err);
+    });
+    const notifTimer = setInterval(() => {
+      processDuePushDeliveries().catch(() => {});
+    }, 60_000);
+    if (typeof notifTimer.unref === 'function') notifTimer.unref();
+  })
   .catch(err => console.error('MongoDB error:', err));
+
+process.on('SIGINT', () => {
+  stopMarketScheduler();
+  process.exit(0);
+});
+process.on('SIGTERM', () => {
+  stopMarketScheduler();
+  process.exit(0);
+});
 
 // Routes
 
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/app', require('./routes/appVersion'));
+app.use('/api/profile/account-security', require('./routes/accountSecurity'));
+app.use('/api/profile', require('./routes/profilePreferences'));
+app.use('/api/notifications', require('./routes/notifications'));
+app.use('/api/farms', require('./routes/farms'));
+app.use('/api/farms/:farmId/plots', require('./routes/plots'));
+app.use('/api/farms/:farmId', require('./routes/farmModules'));
+app.use('/api/weather', require('./routes/weather'));
+app.use('/api/farms', require('./routes/soilHealth'));
+app.use('/api/farms', require('./routes/riskAssessment'));
+app.use('/api/farms', require('./routes/farmAlerts'));
+app.use('/api', require('./routes/tnCropRecommendations'));
+app.use('/api', require('./routes/tnFertilizer'));
 app.use('/api/crops', require('./routes/crops'));
 app.use('/api/disease', require('./routes/disease'));
+app.use('/api/tools/disease', require('./routes/toolsDisease'));
+app.use('/api/tools/pest', require('./routes/toolsPest'));
+app.use('/api/tools/recovery', require('./routes/toolsRecovery'));
+app.use('/api/tools/nutrients', require('./routes/toolsNutrients'));
+app.use('/api/tools/treatment-recovery', require('./routes/treatmentRecovery'));
 app.use('/api/activities', require('./routes/activities'));
 // Market prices proxy
 app.use('/api/market', require('./routes/market'));
@@ -94,6 +161,8 @@ app.use('/api/hardware', require('./routes/hardware'));
 app.use('/api/sensor', require('./routes/sensor'));
 // Soil & Nutrient Advisory module
 app.use('/api/soil', require('./routes/soil'));
+app.use('/api/tools/soil', require('./routes/toolsSoilHealth'));
+app.use('/api/tools/agri-assistant', require('./routes/agriAssistant'));
 // Fertilizer Advisory module
 app.use('/api/fertilizer', require('./routes/fertilizer'));
 
@@ -189,28 +258,48 @@ app.post('/api/weather-analysis', async (req, res) => {
   }
 });
 
-// If a frontend build exists in ../app/dist or ../app/build, serve it (SPA fallback)
-const fs = require('fs');
-const pathStatic = require('path');
-const possibleBuildDirs = [pathStatic.join(__dirname, '..', 'app', 'dist'), pathStatic.join(__dirname, '..', 'app', 'build')];
-const existing = possibleBuildDirs.find(d => fs.existsSync(d));
+// Ensure unknown /api/* routes always return JSON instead of static HTML
+app.use('/api', (req, res) => {
+  return res.status(404).json({ success: false, message: 'API endpoint not found' });
+});
 
-if (existing) {
-  console.log('Serving frontend from', existing);
-  app.use(express.static(existing));
+// Root health fallback (legacy standalone web SPA removed; Expo mobile/web runs on port 8081)
+app.get('/', (req, res) => {
+  res.setHeader('Cache-Control', 'no-store');
+  res.send('Krish Care 360 Simple API Running');
+});
 
-  // SPA fallback: return index.html for any unknown GET route (must be after API routes)
-  app.get('*', (req, res) => {
-    const indexPath = pathStatic.join(existing, 'index.html');
-    if (fs.existsSync(indexPath)) {
-      return res.sendFile(indexPath);
-    }
-    return res.status(404).send('Frontend build not found');
+// Self-unregistering kill-switch for any legacy PWA Service Worker cached on localhost:5001
+app.get(['/sw.js', '/service-worker.js'], (req, res) => {
+  res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
+  res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+  res.setHeader('Clear-Site-Data', '"cache", "storage"');
+  res.status(200).send(
+    [
+      'self.addEventListener("install", () => self.skipWaiting());',
+      'self.addEventListener("activate", (event) => {',
+      '  event.waitUntil((async () => {',
+      '    const keys = await caches.keys();',
+      '    await Promise.all(keys.map((k) => caches.delete(k)));',
+      '    await self.registration.unregister();',
+      '    const clients = await self.clients.matchAll({ type: "window" });',
+      '    clients.forEach((client) => client.navigate(client.url));',
+      '  })());',
+      '});',
+    ].join('\n')
+  );
+});
+
+// JSON 404 fallback for any non-API route (including legacy /login, /register paths)
+app.use((req, res) => {
+  res.setHeader('Cache-Control', 'no-store');
+  res.setHeader('Clear-Site-Data', '"cache", "storage"');
+  return res.status(404).json({
+    success: false,
+    message: 'Route not found',
+    path: req.originalUrl,
   });
-} else {
-  // Fallback route when no frontend build is found
-  app.get('/', (req, res) => res.send('Krish Care 360 Simple API Running'));
-}
+});
 
 // Socket.io connection handling
 let connectionCount = 0;

@@ -1,0 +1,11 @@
+{
+  "dinov2_load_ms": 1048.84,
+  "tomato_convnext_load_ms": 2240.65,
+  "potato_convnext_load_ms": 2228.19,
+  "embedding_median_ms": 410.61,
+  "embedding_p95_ms": 507.54,
+  "retrieval_median_ms": 0.406,
+  "classifier_median_ms": 542.13,
+  "combined_median_ms": 953.14,
+  "process_rss_mb": 877.8
+}

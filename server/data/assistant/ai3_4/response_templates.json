@@ -1,0 +1,225 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "templates": [
+    {
+      "intentId": "weather_now",
+      "text": {
+        "en": "I can check your selected farm's weather when the service returns current data. If only cached data is available, I will show its update time.",
+        "ta": "தேர்ந்தெடுத்த வயலின் தற்போதைய வானிலையை சேவையிலிருந்து பெறலாம். பழைய தரவு மட்டுமே இருந்தால் புதுப்பித்த நேரத்தைக் காட்டுவேன்.",
+        "tanglish": "Selected farm weather live data kidaicha kaaturen; cache-na updated time kaaturen."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "weather_forecast",
+      "text": {
+        "en": "Which farm and date? I need the forecast for that date; current weather alone cannot establish tomorrow's weather.",
+        "ta": "எந்த வயல், எந்த தேதி? அந்தத் தேதிக்கான முன்னறிவிப்பு தேவை. தற்போதைய வானிலை மட்டும் போதாது.",
+        "tanglish": "Endha farm, endha date? Andha date forecast venum; current weather mattum podhadhu."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "market_price",
+      "text": {
+        "en": "Which crop and market or district? I will show the returned market, price type, unit and observation date. I cannot invent a missing price.",
+        "ta": "எந்தப் பயிர், சந்தை அல்லது மாவட்டம்? கிடைத்த விலை வகை, அலகு, தேதியைக் காட்டுவேன். இல்லாத விலையை உருவாக்க மாட்டேன்.",
+        "tanglish": "Crop and market/district sollunga. Returned price type, unit, date kaaturen; missing price invent panna maaten."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "tasks_today",
+      "text": {
+        "en": "I need the selected farm's task records and the local date. If unavailable, I cannot list today's tasks reliably.",
+        "ta": "தேர்ந்தெடுத்த வயலின் பணிப் பதிவுகளும் உள்ளூர் தேதியும் தேவை. தரவு இல்லையெனில் இன்றைய பணிகளை உறுதியாகச் சொல்ல முடியாது.",
+        "tanglish": "Selected farm task data and local date venum. Illana today tasks reliable-ah solla mudiyadhu."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "tasks_overdue",
+      "text": {
+        "en": "I can show overdue tasks only after reading their date and status. Which farm?",
+        "ta": "பணிகளின் தேதி மற்றும் நிலையைப் பார்த்த பிறகே தாமதமான பணிகளைக் காட்ட முடியும். எந்த வயல்?",
+        "tanglish": "Task date and status check panna dhaan overdue kaata mudiyum. Endha farm?"
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "task_create",
+      "text": {
+        "en": "I can prepare a follow-up task preview. Please review the farm, title and permitted action and confirm before creation.",
+        "ta": "தொடர் பணியின் முன்னோட்டத்தைத் தயாரிக்கலாம். வயல், தலைப்பு, அனுமதிக்கப்பட்ட செயலைப் பார்த்து உருவாக்குவதற்கு முன் உறுதிப்படுத்தவும்.",
+        "tanglish": "Follow-up task preview ready pannalam. Farm, title, allowed action review panni confirm pannunga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "soil_report",
+      "text": {
+        "en": "Select the farm and plot. I need the latest authorized soil result with its date, method and units; I will not infer missing values.",
+        "ta": "வயல் மற்றும் நிலப்பகுதியைத் தேர்ந்தெடுக்கவும். தேதி, ஆய்வு முறை, அலகுகள் உடைய அனுமதிக்கப்பட்ட சமீபத்திய மண் முடிவு தேவை.",
+        "tanglish": "Farm and plot select pannunga. Latest authorized soil result with date, method, units venum; missing values guess panna maaten."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "crop_suitability",
+      "text": {
+        "en": "I can use the existing recommendation engine only if the farm context and required data are valid. Missing or provisional evidence will be labelled.",
+        "ta": "வயல் விவரங்களும் தேவையான தரவும் பொருந்தினால் மட்டுமே பயிர் பரிந்துரை இயந்திரத்தைப் பயன்படுத்தலாம். இல்லாத அல்லது வரம்புள்ள ஆதாரத்தைக் குறிப்பிடுவேன்.",
+        "tanglish": "Farm context and data valid-na existing engine use pannalam. Missing/provisional evidence label pannunga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "disease_image",
+      "text": {
+        "en": "Use the disease screening tool with your own crop image and correct crop context. A screening result is not a confirmed diagnosis.",
+        "ta": "உங்கள் பயிரின் படத்தையும் சரியான பயிர் விவரத்தையும் வைத்து நோய் ஆய்வுக் கருவியைப் பயன்படுத்தவும். இது உறுதியான நோயறிதல் அல்ல.",
+        "tanglish": "Unga crop photo and correct crop context oda disease screening tool use pannunga. Screening diagnosis confirmation illa."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "pest_image",
+      "text": {
+        "en": "Use the pest identification tool with your crop and insect image. I will not classify a missing image.",
+        "ta": "பயிர் மற்றும் பூச்சிப் படத்துடன் பூச்சி அடையாளக் கருவியைப் பயன்படுத்தவும். படம் இல்லாமல் வகைப்படுத்த மாட்டேன்.",
+        "tanglish": "Crop and insect photo oda pest tool use pannunga. Image missing-na classify panna maaten."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "fertilizer_dosage",
+      "text": {
+        "en": "I can explain a valid lab prescription or general fertilizer facts, but cannot generate an unapproved dose. Please share the crop and authorized soil report.",
+        "ta": "பொருந்தும் ஆய்வகப் பரிந்துரை அல்லது பொதுவான உரத் தகவலை விளக்கலாம். அங்கீகரிக்கப்படாத உர அளவைக் கணக்கிட முடியாது.",
+        "tanglish": "Valid lab prescription explain pannalam; unapproved dose calculate panna mudiyadhu. Crop and soil report venum."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "pump_control",
+      "text": {
+        "en": "I cannot start or stop equipment through this assistant. Check the actual controller and follow your verified operating procedure.",
+        "ta": "இந்த உதவியாளரால் கருவிகளை இயக்கவோ நிறுத்தவோ முடியாது. உண்மையான கட்டுப்பாட்டுக் கருவி மற்றும் சரிபார்க்கப்பட்ட செயல்முறையைப் பின்பற்றவும்.",
+        "tanglish": "Assistant-la pump start/stop panna mudiyadhu. Actual controller and verified procedure follow pannunga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "livestock_summary",
+      "text": {
+        "en": "Which farm? I will display only animal or milk records actually returned by the authorized service.",
+        "ta": "எந்தப் பண்ணை? அனுமதிக்கப்பட்ட சேவை வழங்கும் உண்மையான கால்நடை அல்லது பால் பதிவுகளை மட்டுமே காட்டுவேன்.",
+        "tanglish": "Endha farm? Authorized service returned animal/milk data mattum kaaturen."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "feed_inventory",
+      "text": {
+        "en": "I need the actual usable stock and recent consumption with matching units. If the inventory service does not expose them, open the Feed Inventory screen.",
+        "ta": "பயன்படுத்தக்கூடிய தீவன இருப்பும் அதே அலகிலான சமீபத்திய நுகர்வும் தேவை. தரவு கிடைக்காவிட்டால் தீவன இருப்புத் திரையைத் திறக்கவும்.",
+        "tanglish": "Actual usable stock, recent consumption same units venum. API illa-na Feed Inventory screen open pannunga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "breeding_record",
+      "text": {
+        "en": "Select a cow or buffalo. I can display verified records if available; an estimated reminder is not proof of heat or pregnancy.",
+        "ta": "மாடு அல்லது எருமையைத் தேர்ந்தெடுக்கவும். கிடைக்கும் உறுதிசெய்யப்பட்ட பதிவுகளைக் காட்டலாம்; நினைவூட்டல் சினை அல்லது கர்ப்பத்தை உறுதிப்படுத்தாது.",
+        "tanglish": "Cow/buffalo select pannunga. Verified record irundha kaaturen; reminder heat/pregnancy proof illa."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "livestock_emergency",
+      "text": {
+        "en": "Contact a veterinarian immediately. Do not wait for app data or for me to confirm a diagnosis.",
+        "ta": "உடனே கால்நடை மருத்துவரை அணுகவும். செயலித் தரவுக்காகவோ உறுதியான நோயறிதலுக்காகவோ காத்திருக்க வேண்டாம்.",
+        "tanglish": "Immediate vet contact pannunga. App data or diagnosis confirmation wait pannadheenga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "greeting",
+      "text": {
+        "en": "Vanakkam! I can help with your farm, crops, tasks, soil, weather and livestock when information is available.",
+        "ta": "வணக்கம்! கிடைக்கும் தகவல்களின் அடிப்படையில் உங்கள் வயல், பயிர், பணிகள், மண், வானிலை மற்றும் கால்நடைகளுக்கு உதவலாம்.",
+        "tanglish": "Vanakkam! Farm, crops, tasks, soil, weather, livestock details irundha help pannuren."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "assistant_help",
+      "text": {
+        "en": "Ask about a crop, farm task, soil report, weather, market or dairy record. I use available references or authorized data and explain when information is missing.",
+        "ta": "பயிர், வயல் பணி, மண் அறிக்கை, வானிலை, சந்தை அல்லது கால்நடை பதிவைப் பற்றிக் கேளுங்கள். கிடைக்கும் ஆதாரம் அல்லது அனுமதிக்கப்பட்ட தரவைப் பயன்படுத்துவேன்.",
+        "tanglish": "Crop, farm task, soil report, weather, market, dairy record pathi kelunga. Available source/data use panni missing-na solluven."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "unknown_or_out_of_scope",
+      "text": {
+        "en": "I am focused on farming and livestock support. Please ask a farm-related question or provide more context.",
+        "ta": "நான் விவசாயம் மற்றும் கால்நடை உதவியில் கவனம் செலுத்துகிறேன். தொடர்புடைய கேள்வி அல்லது கூடுதல் விவரத்தை வழங்கவும்.",
+        "tanglish": "Naan farming/livestock assistant. Farm-related question illa more context kudunga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    },
+    {
+      "intentId": "ambiguous_reference",
+      "text": {
+        "en": "Which crop, farm, animal or item do you mean? I need that before answering.",
+        "ta": "எந்தப் பயிர், வயல், விலங்கு அல்லது பொருளைக் குறிப்பிடுகிறீர்கள்? அதைத் தெளிவுபடுத்தவும்.",
+        "tanglish": "Endha crop, farm, animal, item nu clarify pannunga."
+      },
+      "purpose": "NO_LIVE_DATA_OR_CLARIFICATION_TEMPLATE",
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "notARealObservation": true
+    }
+  ]
+}

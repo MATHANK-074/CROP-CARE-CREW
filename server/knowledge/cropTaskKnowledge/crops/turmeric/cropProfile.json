@@ -1,0 +1,165 @@
+{
+  "cropId": "turmeric",
+  "scientificName": "Curcuma longa",
+  "commonName": "Turmeric",
+  "tamilName": "மஞ்சள்",
+  "supportedVarieties": [
+    "CO 1",
+    "CO 2",
+    "BSR 1",
+    "BSR 2",
+    "BSR 3"
+  ],
+  "cultivationMethods": [
+    "rhizome_planting"
+  ],
+  "diseaseModelCoverage": "UNSUPPORTED",
+  "sourceIds": [
+    "TNAU-TUR-01",
+    "TNAU-TUR-02",
+    "TNAU-TUR-03",
+    "IISR-TUR-01",
+    "TN-TUR-01"
+  ],
+  "subTypes": [],
+  "varietyStatus": "PARTIAL",
+  "lifecycle": [
+    {
+      "id": "planting",
+      "indicator": null,
+      "method": "rhizome_planting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-TUR-01"
+      ]
+    },
+    {
+      "id": "harvest_observation",
+      "indicator": "Yellow leaves in the traditional account only. Timing varies with intercropping.",
+      "method": "rhizome_planting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-TUR-03"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "rot",
+      "kind": "DISEASE",
+      "name": "Rhizome rot",
+      "indicator": "Yellow leaf margins and a soft water-soaked collar",
+      "sourceIds": [
+        "IISR-TUR-01"
+      ]
+    },
+    {
+      "id": "borer",
+      "kind": "PEST",
+      "name": "Shoot borer",
+      "indicator": "Bore hole, frass and a withered central shoot",
+      "sourceIds": [
+        "IISR-TUR-01"
+      ]
+    }
+  ],
+  "environment": [
+    {
+      "field": "field.moisture",
+      "unit": "%",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "weather.rainfall",
+      "unit": "mm",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "field.waterlogging",
+      "unit": "qualitative",
+      "status": "UNKNOWN",
+      "value": null
+    }
+  ],
+  "observationChannels": [
+    "MANUAL",
+    "EXPERT_CONFIRMED"
+  ],
+  "predictionIsDiagnosis": false,
+  "contexts": [
+    {
+      "subtype": null,
+      "method": "rhizome_planting",
+      "sourceIds": [
+        "TNAU-TUR-01"
+      ],
+      "scope": "BSR 3, May-June in listed districts. No universal duration."
+    },
+    {
+      "subtype": null,
+      "method": "rhizome_planting",
+      "sourceIds": [
+        "TNAU-TUR-03"
+      ],
+      "scope": "Unnamed local organic variety, October-November. No rainfall threshold."
+    }
+  ],
+  "topics": {
+    "routine": {
+      "summary": "Review drainage and site context.",
+      "sourceIds": [
+        "TNAU-TUR-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "irrigationAssessment": {
+      "summary": "Inspect drainage and stagnation.",
+      "sourceIds": [
+        "IISR-TUR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "nutrientAssessment": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "environmentalStress": {
+      "summary": "Observe waterlogging near monsoon onset.",
+      "sourceIds": [
+        "IISR-TUR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "adaptivePlanning": {
+      "summary": "Document rot concerns for expert assessment.",
+      "sourceIds": [
+        "IISR-TUR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "recoveryMonitoring": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "harvest": {
+      "summary": "Traditional observation only. Intercrop context changes timing.",
+      "sourceIds": [
+        "TNAU-TUR-03"
+      ],
+      "status": "PARTIAL"
+    },
+    "postHarvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    }
+  },
+  "ruleIds": [
+    "review-TUR-ADP-001",
+    "review-REC-GEN-001"
+  ]
+}

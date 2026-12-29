@@ -1,0 +1,33 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "reportedPriorIndexCount": 232,
+  "originalExportLivestockCounts": {
+    "cattleCareTemplates": 28,
+    "cattleFeedRules": 11,
+    "tamilNaduCattleFeeds": 30
+  },
+  "newCuratedRecords": {
+    "irrigation": 12,
+    "livestock_management": 9,
+    "livestock_health": 7
+  },
+  "recordCount": 28,
+  "multilingualQAPairs": 84,
+  "ragChunks": 28,
+  "sourceCount": 21,
+  "checks": {
+    "unique_ids": "PASS",
+    "valid_source_ids": "PASS",
+    "three_language_fields": "PASS",
+    "no_actuation_no_prescriptions": "PASS",
+    "urgent_referral_flags": "PASS",
+    "rag_count": "PASS",
+    "baseline_zip_integrity": "PASS"
+  },
+  "limitations": [
+    "No independent Tamil, agronomy or veterinary review.",
+    "No original repo audit, live sensor calibration, clinical testing, API integration or model training.",
+    "General water and animal guidance is not a universal irrigation schedule, ration or clinical protocol.",
+    "No claim of net-new facts; deduplicate overlaps and common-source evidence."
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "exportedAt": "2026-12-28T04:22:16.273Z",
+  "diseaseModelRegistry": {
+    "generated_at": "2026-12-27T08:35:00+05:30",
+    "v3_scope_version": "1.0.0",
+    "notes": "CD1.1 cleanup: M01-M03, M06-M09, and M11 archived to model_registry_archived.json. Retained models M04, M05, M12 are BENCHMARK_ONLY / REQUIRES_PREPROCESSING_FIX and NOT production-validated.",
+    "models": [
+      {
+        "model_id": "M04",
+        "repository": "Arko007/agromind-plant-disease-nfnet",
+        "source_url": "https://huggingface.co/Arko007/agromind-plant-disease-nfnet",
+        "revision": "9f75151ac003478173d45c117b6904135cbea8ff",
+        "architecture": "NFNet-F1 (timm)",
+        "local_path": "models/agromind_nfnet_f1/",
+        "weight_file": "models/agromind_nfnet_f1/model.safetensors",
+        "weight_size_bytes": 519367080,
+        "weight_sha256": "69888B64D8991C85D2DF69C618B97DDCFE6E0F4A285B0FD7240E0F234CCEEEF4",
+        "supported_crops": [
+          "Tomato",
+          "Potato",
+          "Cassava",
+          "Chilli"
+        ],
+        "model_license": "apache-2.0",
+        "dataset_license": "Unverified",
+        "commercial_usage": "Allowed (Apache-2.0)",
+        "required_dependencies": [
+          "torch",
+          "timm",
+          "safetensors",
+          "pillow"
+        ],
+        "cpu_compatible": true,
+        "external_api_dependency": "None",
+        "v3_classification": "BENCHMARK_ONLY",
+        "active_runtime": false,
+        "inference_testing_status": "ACCURACY_UNVALIDATED"
+      },
+      {
+        "model_id": "M05",
+        "repository": "mesabo/agri-plant-disease-resnet50",
+        "source_url": "https://huggingface.co/mesabo/agri-plant-disease-resnet50",
+        "revision": "61aa6c309c8e023f1cef5761254039254fddebed",
+        "architecture": "ResNet50",
+        "local_path": "models/mesabo_resnet50/",
+        "weight_file": "models/mesabo_resnet50/model.safetensors",
+        "weight_size_bytes": 94598072,
+        "weight_sha256": "DAE1B37F3095CF6446BBAAAEE58E524AB755944FFA22DA9954E90D0B7AF3BE33",
+        "supported_crops": [
+          "Apple",
+          "Blueberry",
+          "Cherry",
+          "Corn (Maize)",
+          "Grape",
+          "Orange",
+          "Peach",
+          "Bell Pepper",
+          "Potato",
+          "Raspberry",
+          "Soybean",
+          "Squash",
+          "Strawberry",
+          "Tomato"
+        ],
+        "model_license": "apache-2.0",
+        "dataset_license": "PlantVillage",
+        "commercial_usage": "Allowed (Apache-2.0)",
+        "required_dependencies": [
+          "torch",
+          "transformers",
+          "safetensors",
+          "pillow"
+        ],
+        "cpu_compatible": true,
+        "external_api_dependency": "None",
+        "v3_classification": "PRIMARY_EXPERIMENTAL_SCREENING",
+        "gatekeeper_enabled": false,
+        "active_runtime": true,
+        "inference_testing_status": "EXPERIMENTAL_LOCAL_SCREENING"
+      },
+      {
+        "model_id": "M12",
+        "repository": "ixrbhii/potato-disease-convnext",
+        "source_url": "https://huggingface.co/ixrbhii/potato-disease-convnext",
+        "revision": "main",
+        "architecture": "convnext_small (timm)",
+        "local_path": "models/potato_convnext/",
+        "weight_file": "models/potato_convnext/model.safetensors",
+        "weight_size_bytes": 98947806,
+        "weight_sha256": "6B41C5F7D58120C7F8025F804A23699FDC8DBE2E2FCC9538DBC71664C0FAB063",
+        "supported_crops": [
+          "Potato"
+        ],
+        "model_license": "cc-by-4.0",
+        "dataset_license": "Unverified",
+        "required_dependencies": [
+          "torch",
+          "timm",
+          "safetensors",
+          "pillow"
+        ],
+        "cpu_compatible": true,
+        "external_api_dependency": "None",
+        "v3_classification": "REQUIRES_PREPROCESSING_FIX",
+        "active_runtime": false,
+        "inference_testing_status": "PROVISIONAL_PROTOTYPE_ACCURACY_UNVALIDATED"
+      }
+    ]
+  },
+  "crossCropCompatibilityRegistry": {
+    "schemaVersion": "1.0.0",
+    "registryVersion": "1.0.0-pilot",
+    "updatedAt": "2026-12-27",
+    "policy": "EXPLICIT_ALLOWLIST_ONLY_NO_FUZZY_MATCHING",
+    "rules": [
+      {
+        "ruleId": "RULE_EB_TOM_TO_POT",
+        "sourceCrop": "tomato",
+        "sourceModelLabel": "Tomato___Early_blight",
+        "targetCrop": "potato",
+        "targetCanonicalDiseaseId": "potato_early_blight",
+        "targetModelLabel": "Potato___Early_blight",
+        "diseaseConcept": "early_blight",
+        "pathogen": "Alternaria solani (and closely related Alternaria spp.)",
+        "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+        "referenceSource": "UC IPM Pest Management Guidelines: Tomato & Potato Early Blight",
+        "referenceUrl": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+        "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+        "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+        "experimentalEnabled": true,
+        "knownLimitations": "Solanaceae leaf spot lesions from Alternaria spp. share concentric-ring visual morphology across Tomato and Potato, but field symptoms can overlap with other fungal spots or nutrient stress."
+      },
+      {
+        "ruleId": "RULE_EB_POT_TO_TOM",
+        "sourceCrop": "potato",
+        "sourceModelLabel": "Potato___Early_blight",
+        "targetCrop": "tomato",
+        "targetCanonicalDiseaseId": "tomato_early_blight",
+        "targetModelLabel": "Tomato___Early_blight",
+        "diseaseConcept": "early_blight",
+        "pathogen": "Alternaria solani (and closely related Alternaria spp.)",
+        "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+        "referenceSource": "UC IPM Pest Management Guidelines: Tomato & Potato Early Blight",
+        "referenceUrl": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/",
+        "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+        "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+        "experimentalEnabled": true,
+        "knownLimitations": "Visual overlap with Septoria leaf spot and bacterial spot on Tomato requires expert confirmation."
+      },
+      {
+        "ruleId": "RULE_LB_TOM_TO_POT",
+        "sourceCrop": "tomato",
+        "sourceModelLabel": "Tomato___Late_blight",
+        "targetCrop": "potato",
+        "targetCanonicalDiseaseId": "potato_late_blight",
+        "targetModelLabel": "Potato___Late_blight",
+        "diseaseConcept": "late_blight",
+        "pathogen": "Phytophthora infestans",
+        "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+        "referenceSource": "UC IPM Pest Management Guidelines: Potato Late Blight",
+        "referenceUrl": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+        "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+        "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+        "experimentalEnabled": true,
+        "knownLimitations": "Phytophthora infestans infects both Potato and Tomato; however, Mesabo M05 trained on PlantVillage exhibits high false-positive rates on field backgrounds."
+      },
+      {
+        "ruleId": "RULE_LB_POT_TO_TOM",
+        "sourceCrop": "potato",
+        "sourceModelLabel": "Potato___Late_blight",
+        "targetCrop": "tomato",
+        "targetCanonicalDiseaseId": "tomato_late_blight",
+        "targetModelLabel": "Tomato___Late_blight",
+        "diseaseConcept": "late_blight",
+        "pathogen": "Phytophthora infestans",
+        "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+        "referenceSource": "UC IPM Pest Management Guidelines: Tomato Late Blight",
+        "referenceUrl": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+        "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+        "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+        "experimentalEnabled": true,
+        "knownLimitations": "PlantDoc Tomato validation is exploratory only due to potential LeafNet training overlap."
+      }
+    ],
+    "blockedRelationships": [
+      {
+        "sourceLabel": "Apple___Black_rot",
+        "targetCrop": "grape",
+        "reason": "Incompatible pathogens: Botryosphaeria obtusa (Apple) vs Guignardia bidwellii (Grape)."
+      },
+      {
+        "sourceLabel": "Grape___Black_rot",
+        "targetCrop": "apple",
+        "reason": "Incompatible pathogens: Guignardia bidwellii (Grape) vs Botryosphaeria obtusa (Apple)."
+      },
+      {
+        "sourceLabel": "Tomato___Tomato_mosaic_virus",
+        "targetCrop": "potato",
+        "reason": "Unverified cross-crop viral mapping; excluded from pilot."
+      },
+      {
+        "sourceLabel": "*___healthy",
+        "targetCrop": "*",
+        "reason": "Healthy prediction from another crop can never confirm health of the selected crop."
+      }
+    ]
+  },
+  "v3CropRegistry": {
+    "schemaVersion": "3.0.0",
+    "updatedAt": "2026-12-27",
+    "scopeStatus": "CD1_1_SCOPE_MIGRATION",
+    "targetArchitecture": "INDEPENDENT_LOCAL_V3_NO_EXTERNAL_AI",
+    "currentMigrationProvider": "gemini",
+    "retiredCrops": [
+      "onion",
+      "garlic",
+      "carrot",
+      "turmeric"
+    ],
+    "approvedCrops": [
+      {
+        "cropId": "tomato",
+        "englishName": "Tomato",
+        "tamilName": "தக்காளி",
+        "scientificName": "Solanum lycopersicum",
+        "datasetReadiness": "PRELIMINARY_BENCHMARK_ONLY",
+        "modelReadiness": "BENCHMARK_ONLY",
+        "supportedDiseaseClasses": [
+          "Tomato Bacterial spot",
+          "Tomato Early blight",
+          "Tomato Late blight",
+          "Tomato Leaf Mold",
+          "Tomato Septoria leaf spot",
+          "Tomato Spider mites Two-spotted spider mite",
+          "Tomato Target Spot",
+          "Tomato Yellow Leaf Curl Virus",
+          "Tomato mosaic virus",
+          "Tomato healthy"
+        ],
+        "benchmarkModelIds": [
+          "M04",
+          "M05"
+        ],
+        "localInferenceAvailable": false,
+        "currentScreeningProvider": "gemini",
+        "validationStatus": "ACCURACY_UNVALIDATED"
+      },
+      {
+        "cropId": "potato",
+        "englishName": "Potato",
+        "tamilName": "உருளைக்கிழங்கு",
+        "scientificName": "Solanum tuberosum",
+        "datasetReadiness": "PRELIMINARY_BENCHMARK_ONLY",
+        "modelReadiness": "REQUIRES_PREPROCESSING_FIX",
+        "supportedDiseaseClasses": [
+          "Early Blight",
+          "Healthy",
+          "Late Blight"
+        ],
+        "benchmarkModelIds": [
+          "M12",
+          "M04",
+          "M05"
+        ],
+        "localInferenceAvailable": false,
+        "currentScreeningProvider": "gemini",
+        "validationStatus": "ACCURACY_UNVALIDATED"
+      },
+      {
+        "cropId": "chilli",
+        "englishName": "Chilli",
+        "tamilName": "மிளகாய்",
+        "scientificName": "Capsicum annuum",
+        "datasetReadiness": "PENDING_CD2_COLLECTION",
+        "modelReadiness": "NOT_TRAINED",
+        "supportedDiseaseClasses": [],
+        "benchmarkModelIds": [],
+        "localInferenceAvailable": false,
+        "currentScreeningProvider": "gemini",
+        "validationStatus": "NOT_IMPLEMENTED"
+      },
+      {
+        "cropId": "brinjal",
+        "englishName": "Brinjal",
+        "tamilName": "கத்தரிக்காய்",
+        "scientificName": "Solanum melongena",
+        "datasetReadiness": "PENDING_CD2_COLLECTION",
+        "modelReadiness": "NOT_TRAINED",
+        "supportedDiseaseClasses": [],
+        "benchmarkModelIds": [],
+        "localInferenceAvailable": false,
+        "currentScreeningProvider": "gemini",
+        "validationStatus": "NOT_IMPLEMENTED"
+      },
+      {
+        "cropId": "okra",
+        "englishName": "Okra",
+        "tamilName": "வெண்டைக்காய்",
+        "scientificName": "Abelmoschus esculentus",
+        "datasetReadiness": "PENDING_CD2_COLLECTION",
+        "modelReadiness": "NOT_TRAINED",
+        "supportedDiseaseClasses": [],
+        "benchmarkModelIds": [],
+        "localInferenceAvailable": false,
+        "currentScreeningProvider": "gemini",
+        "validationStatus": "NOT_IMPLEMENTED"
+      },
+      {
+        "cropId": "cassava",
+        "englishName": "Cassava",
+        "tamilName": "மரவள்ளிக்கிழங்கு",
+        "scientificName": "Manihot esculenta",
+        "datasetReadiness": "PENDING_CD2_COLLECTION",
+        "modelReadiness": "NOT_TRAINED",
+        "supportedDiseaseClasses": [],
+        "benchmarkModelIds": [],
+        "localInferenceAvailable": false,
+        "currentScreeningProvider": "gemini",
+        "validationStatus": "NOT_IMPLEMENTED"
+      }
+    ]
+  },
+  "pestKnowledgeV2Coverage": {
+    "totalPestRecords": 62,
+    "totalBeneficialGroups": 11,
+    "crops": [
+      "carrot",
+      "garlic",
+      "onion",
+      "potato",
+      "tomato",
+      "turmeric"
+    ],
+    "pestIdsByCrop": {
+      "carrot": [
+        {
+          "id": "carrot_aphid",
+          "nameEn": "Foliar aphids",
+          "scientificName": "Aphididae (multiple species)",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "carrot_crown_root_aphid",
+          "nameEn": "Crown and root aphids",
+          "scientificName": "Dysaphis spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "carrot_flea_beetle",
+          "nameEn": "Flea beetles",
+          "scientificName": "Systena blanda; Epitrix cucumeris",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "carrot_root_knot",
+          "nameEn": "Root-knot nematodes",
+          "scientificName": "Meloidogyne spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "carrot_rust_fly",
+          "nameEn": "Carrot rust fly",
+          "scientificName": "Psila rosae",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        }
+      ],
+      "garlic": [
+        {
+          "id": "garlic_bulb_mite",
+          "nameEn": "Acarid bulb mites",
+          "scientificName": "Rhizoglyphus spp.; Tyrophagus spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_cutworm",
+          "nameEn": "Cutworm",
+          "scientificName": "Agrotis ipsilon",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_dry_bulb_mite",
+          "nameEn": "Dry bulb mite",
+          "scientificName": "Aceria tulipae",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_gram_pod_borer",
+          "nameEn": "Gram pod borer",
+          "scientificName": "Helicoverpa armigera",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_leafminer",
+          "nameEn": "Leafminers",
+          "scientificName": "Liriomyza spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_maggot",
+          "nameEn": "Onion maggot",
+          "scientificName": "Delia antiqua",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_red_spider_mite",
+          "nameEn": "Red spider mite",
+          "scientificName": "Tetranychus cinnabarinus (as listed by NIPHM)",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_seedcorn_maggot",
+          "nameEn": "Seedcorn maggot",
+          "scientificName": "Delia platura",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "garlic_thrips",
+          "nameEn": "Thrips",
+          "scientificName": "Thrips tabaci",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "garlic_tobacco_caterpillar",
+          "nameEn": "Tobacco caterpillar",
+          "scientificName": "Spodoptera litura",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        }
+      ],
+      "onion": [
+        {
+          "id": "onion_bulb_mite",
+          "nameEn": "Acarid bulb mite",
+          "scientificName": "Rhizoglyphus spp.; Tyrophagus spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_cutworm",
+          "nameEn": "Cutworm",
+          "scientificName": "Agrotis ipsilon",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_dry_bulb_mite",
+          "nameEn": "Dry bulb mite",
+          "scientificName": "Aceria tulipae",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_gram_pod_borer",
+          "nameEn": "Gram pod borer",
+          "scientificName": "Helicoverpa armigera",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_leafminer",
+          "nameEn": "Leaf miner",
+          "scientificName": "Liriomyza spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_maggot",
+          "nameEn": "Onion maggot",
+          "scientificName": "Delia antiqua",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_red_spider_mite",
+          "nameEn": "Red spider mite",
+          "scientificName": "Tetranychus cinnabarinus (as listed by NIPHM)",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_seedcorn_maggot",
+          "nameEn": "Seedcorn maggot",
+          "scientificName": "Delia platura",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "onion_thrips",
+          "nameEn": "Onion thrips",
+          "scientificName": "Thrips tabaci",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "onion_tobacco_caterpillar",
+          "nameEn": "Tobacco caterpillar",
+          "scientificName": "Spodoptera litura",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        }
+      ],
+      "potato": [
+        {
+          "id": "potato_aphid",
+          "nameEn": "Green peach aphid",
+          "scientificName": "Myzus persicae",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_colorado_potato_beetle",
+          "nameEn": "Colorado potato beetle",
+          "scientificName": "Leptinotarsa decemlineata",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "potato_cutworm",
+          "nameEn": "Black cutworm",
+          "scientificName": "Agrotis ipsilon",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_flea_beetle",
+          "nameEn": "Flea beetles",
+          "scientificName": "Epitrix spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "potato_green_leafhopper",
+          "nameEn": "Green leafhopper",
+          "scientificName": "Empoasca kerri",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_psyllid",
+          "nameEn": "Potato psyllid",
+          "scientificName": "Bactericera cockerelli",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "potato_tobacco_caterpillar",
+          "nameEn": "Tobacco caterpillar",
+          "scientificName": "Spodoptera litura",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_tuber_moth",
+          "nameEn": "Potato tuber moth",
+          "scientificName": "Phthorimaea operculella",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_white_grub",
+          "nameEn": "White grub",
+          "scientificName": "Holotrichia spp.",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_whitefly",
+          "nameEn": "Whitefly",
+          "scientificName": "Bemisia tabaci",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "potato_wireworms",
+          "nameEn": "Wireworms",
+          "scientificName": "Elateridae (larvae)",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        }
+      ],
+      "tomato": [
+        {
+          "id": "tomato_aphid",
+          "nameEn": "Potato aphid",
+          "scientificName": "Macrosiphum euphorbiae",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "tomato_flea_beetle",
+          "nameEn": "Flea beetles",
+          "scientificName": "Epitrix spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "tomato_fruit_borer",
+          "nameEn": "Fruit borer",
+          "scientificName": "Helicoverpa armigera",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_hornworm",
+          "nameEn": "Hornworms (North American references)",
+          "scientificName": "Manduca sexta; Manduca quinquemaculata",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "tomato_leaf_eating_caterpillar",
+          "nameEn": "Leaf-eating caterpillar",
+          "scientificName": "Spodoptera litura",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_leafminer",
+          "nameEn": "Serpentine leaf miner",
+          "scientificName": "Liriomyza trifolii",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_pinworm",
+          "nameEn": "South American tomato pinworm",
+          "scientificName": "Tuta absoluta",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_red_spider_mite",
+          "nameEn": "Red spider mite",
+          "scientificName": "Tetranychus spp.",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_russet_mite",
+          "nameEn": "Tomato russet mite",
+          "scientificName": "Aculops lycopersici",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "tomato_stink_bug",
+          "nameEn": "Stink bugs",
+          "scientificName": "Pentatomidae (plant-feeding species)",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "tomato_striped_mealybug",
+          "nameEn": "Striped mealybug",
+          "scientificName": "Ferrisia virgata",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_thrips",
+          "nameEn": "Thrips",
+          "scientificName": "Thrips spp.",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_whitefly",
+          "nameEn": "Whitefly",
+          "scientificName": "Bemisia tabaci",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "tomato_wireworm",
+          "nameEn": "Wireworms",
+          "scientificName": "Elateridae (larvae)",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        }
+      ],
+      "turmeric": [
+        {
+          "id": "turmeric_burrowing_nematode",
+          "nameEn": "Burrowing nematode",
+          "scientificName": "Radopholus similis",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_hairy_caterpillar",
+          "nameEn": "Bihar hairy caterpillar",
+          "scientificName": "Spilosoma obliqua",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_lace_bug",
+          "nameEn": "Lace bug",
+          "scientificName": "Stephanitis typicus",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_leaf_beetle",
+          "nameEn": "Leaf beetles",
+          "scientificName": "Lema praeusta; Lema signatipennis",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_leaf_roller",
+          "nameEn": "Leaf roller / skipper",
+          "scientificName": "Udaspes folus",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "turmeric_lesion_nematode",
+          "nameEn": "Lesion nematodes",
+          "scientificName": "Pratylenchus spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_rhizome_fly",
+          "nameEn": "Rhizome fly",
+          "scientificName": "Mimegralla coeruleifrons",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_rhizome_scale",
+          "nameEn": "Rhizome scale",
+          "scientificName": "Aspidiella hartii",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "turmeric_root_knot",
+          "nameEn": "Root-knot nematodes",
+          "scientificName": "Meloidogyne spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        },
+        {
+          "id": "turmeric_shoot_borer",
+          "nameEn": "Shoot borer",
+          "scientificName": "Conogethes punctiferalis",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "turmeric_thrips",
+          "nameEn": "Turmeric thrips",
+          "scientificName": "Panchaetothrips indicus",
+          "status": "SOURCE_BACKED_SCREENING"
+        },
+        {
+          "id": "turmeric_white_grub",
+          "nameEn": "White grubs",
+          "scientificName": "Holotrichia spp.",
+          "status": "REFERENCE_ONLY_LOCAL_REVIEW"
+        }
+      ]
+    }
+  }
+}

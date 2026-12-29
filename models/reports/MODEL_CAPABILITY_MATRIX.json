@@ -1,0 +1,5 @@
+{
+  "generated_at": "2026-12-20T10:58:23+05:30",
+  "binary_health_screening_crops": ["cucumber", "guava", "jamun", "lemon", "mango", "pomegranate"],
+  "specific_disease_classification_crops": ["apple", "blueberry", "cassava", "chili", "coffee", "grape", "groundnut", "maize", "orange", "peach", "pepper", "potato", "raspberry", "rice", "soybean", "squash", "strawberry", "sugarcane", "tea", "tomato", "wheat"]
+}

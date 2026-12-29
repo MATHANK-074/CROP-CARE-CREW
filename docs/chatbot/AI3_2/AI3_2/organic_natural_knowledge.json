@@ -1,0 +1,308 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "domain": "organic_natural",
+  "recordCount": 9,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_2_OR01",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Farmyard manure",
+        "ta": "தொழு உரம்"
+      },
+      "sourceIds": [
+        "AI3_2_O01"
+      ],
+      "questions": {
+        "en": "What is farmyard manure?",
+        "ta": "தொழு உரம் என்றால் என்ன?",
+        "tanglish": "FYM-na enna?"
+      },
+      "answers": {
+        "en": "FYM is decomposed farm animal waste and associated bedding or residues. It contributes nutrients and organic matter, but composition varies. Prefer mature material and use a measured nutrient plan.",
+        "ta": "தொழு உரம் மக்கிய கால்நடைக் கழிவுகள் மற்றும் தொடர்புடைய படுக்கைப் பொருட்களால் ஆனது. ஊட்டச்சத்தும் கரிமப் பொருளும் தரும்; கலவை மாறுபடும். நன்கு மக்கிய உரத்தைப் பயன்படுத்தவும்.",
+        "tanglish": "FYM decomposed animal waste and residues. Nutrient plus organic matter; content vary aagum. Mature manure and lab plan use pannunga."
+      },
+      "clarificationFields": [
+        "source",
+        "maturity",
+        "nutrient analysis"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR02",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Composting crop residues",
+        "ta": "பயிர் எச்சங்களை மக்கவைத்தல்"
+      },
+      "sourceIds": [
+        "AI3_2_O02"
+      ],
+      "questions": {
+        "en": "Can I compost crop residues instead of burning them?",
+        "ta": "பயிர் எச்சங்களை எரிக்காமல் மக்க வைக்கலாமா?",
+        "tanglish": "Crop residue burn pannama compost pannalama?"
+      },
+      "answers": {
+        "en": "Clean crop residues can be collected and composted before use. Manage moisture and aeration, prevent contamination and allow complete decomposition. Do not assume finished compost has a fixed nutrient composition.",
+        "ta": "சுத்தமான பயிர் எச்சங்களைச் சேகரித்து மக்க வைக்கலாம். ஈரப்பதமும் காற்றோட்டமும் பராமரித்து, மாசுபடாமல் முழுமையாக மக்கவிடவும். அனைத்து மக்கிய உரத்திலும் ஒரே ஊட்டச்சத்து அளவு இருப்பதாகக் கருத வேண்டாம்.",
+        "tanglish": "Clean crop residues compost pannalam. Moisture, air, contamination control; fully decompose aagattum. Nutrient content fixed illa."
+      },
+      "clarificationFields": [
+        "material",
+        "compost maturity",
+        "contamination"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR03",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Vermicompost preparation",
+        "ta": "மண்புழு உரம் தயாரித்தல்"
+      },
+      "sourceIds": [
+        "AI3_2_O03"
+      ],
+      "questions": {
+        "en": "How can I prepare vermicompost?",
+        "ta": "மண்புழு உரத்தை எப்படி தயாரிப்பது?",
+        "tanglish": "Vermicompost epdi ready panradhu?"
+      },
+      "answers": {
+        "en": "Choose a cool shaded site with drainage. Use suitable composting earthworms and prepared organic feedstock. Maintain moist, aerated bedding without waterlogging or excessive heat; harvest after decomposition and separate the worms.",
+        "ta": "குளிர்ச்சியான நிழல் மற்றும் வடிகால் வசதியுள்ள இடத்தைத் தேர்ந்தெடுக்கவும். ஏற்ற மண்புழுக்கள் மற்றும் தயாரித்த கரிமக் கழிவுகளைப் பயன்படுத்தவும். ஈரமும் காற்றோட்டமும் பராமரித்து, நீர் தேக்கம் மற்றும் அதிக வெப்பத்தைத் தவிர்க்கவும். மக்கிய பிறகு புழுக்களைப் பிரிக்கவும்.",
+        "tanglish": "Cool shade and drainage irukkura place choose pannunga. Suitable compost worms and prepared feedstock use pannunga. Moist not waterlogged; heat avoid. Mature aana apram worms separate."
+      },
+      "clarificationFields": [
+        "feedstock",
+        "shade",
+        "drainage",
+        "maturity"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR04",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Green manure",
+        "ta": "பசுந்தாள் உரம்"
+      },
+      "sourceIds": [
+        "AI3_2_O04"
+      ],
+      "questions": {
+        "en": "What green manure crops can I grow?",
+        "ta": "எந்தப் பசுந்தாள் உரப் பயிர்களை வளர்க்கலாம்?",
+        "tanglish": "Green manure-ku enna crop podalam?"
+      },
+      "answers": {
+        "en": "Sunnhemp, dhaincha and cowpea are examples in TNAU guidance. Grow suitable biomass and incorporate it at an appropriate stage, allowing decomposition before the next crop. Choice depends on water, soil and crop calendar.",
+        "ta": "சணப்பை, தக்கைப்பூண்டு, தட்டைப்பயறு ஆகியவை உதாரணங்கள். பொருத்தமான வளர்ச்சி நிலையில் மண்ணில் கலந்து, அடுத்த பயிருக்கு முன் மக்க விடவும். நீர், மண், பயிர்ப் பருவத்திற்கு ஏற்றதாகத் தேர்வு செய்யவும்.",
+        "tanglish": "Sunnhemp, dhaincha, cowpea examples. Suitable stage-la soil-la incorporate panni decompose aagattum. Water and crop calendar check."
+      },
+      "clarificationFields": [
+        "water availability",
+        "rotation",
+        "planting window"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR05",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Rhizobium biofertilizer",
+        "ta": "ரைசோபியம் உயிர் உரம்"
+      },
+      "sourceIds": [
+        "AI3_2_O05"
+      ],
+      "questions": {
+        "en": "Can I use Rhizobium for every crop?",
+        "ta": "ரைசோபியத்தை எல்லாப் பயிர்களுக்கும் பயன்படுத்தலாமா?",
+        "tanglish": "Rhizobium ella crop-kum use pannalama?"
+      },
+      "answers": {
+        "en": "Rhizobium is associated with biological nitrogen fixation in compatible legumes. Use the appropriate host-specific inoculant; it is not a universal nitrogen substitute or a guaranteed yield booster.",
+        "ta": "பொருத்தமான பயறுவகைப் பயிர்களில் ரைசோபியம் நைட்ரஜன் நிலைநிறுத்த உதவும். பயிருக்கு பொருத்தமான உயிர் உரத்தைத் தேர்ந்தெடுக்கவும். எல்லாப் பயிர்களுக்கும் ஒரே மாற்று அல்ல.",
+        "tanglish": "Rhizobium compatible legumes-la N fixation help pannum. Host-specific inoculant choose pannunga; universal substitute illa."
+      },
+      "clarificationFields": [
+        "crop",
+        "strain",
+        "product expiry"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR06",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Azospirillum and phosphate solubilizers",
+        "ta": "அசோஸ்பைரில்லம் மற்றும் பாஸ்பேட் கரைக்கும் நுண்ணுயிர்கள்"
+      },
+      "sourceIds": [
+        "AI3_2_O05"
+      ],
+      "questions": {
+        "en": "What do Azospirillum and phosphobacteria do?",
+        "ta": "அசோஸ்பைரில்லம் மற்றும் பாஸ்போபாக்டீரியா என்ன பயன்?",
+        "tanglish": "Azospirillum phosphobacteria enna use?"
+      },
+      "answers": {
+        "en": "Azospirillum can assist nitrogen nutrition in suitable crop systems. Phosphate-solubilizing microorganisms may improve access to some soil phosphate. Responses vary; use compatible, viable products and do not assume fixed fertilizer savings.",
+        "ta": "பொருத்தமான பயிர் முறைகளில் அசோஸ்பைரில்லம் நைட்ரஜன் ஊட்டத்திற்கு உதவலாம். பாஸ்பேட் கரைக்கும் நுண்ணுயிர்கள் சில மண் பாஸ்பேட்டைக் கிடைக்கச் செய்யலாம். பயன் மாறுபடும்; நிரந்தர உரக் குறைப்பு என்று கருத வேண்டாம்.",
+        "tanglish": "Azospirillum suitable crops-la N nutrition help. Phosphate microbes soil P availability help pannalam. Response varies; fixed fertiliser saving assume pannadheenga."
+      },
+      "clarificationFields": [
+        "crop",
+        "label",
+        "viable strain",
+        "soil conditions"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR07",
+      "domain": "organic_natural",
+      "cropId": "tomato",
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Organic inputs for tomato",
+        "ta": "தக்காளிக்கான இயற்கை உரப் பொருட்கள்"
+      },
+      "sourceIds": [
+        "AI3_2_O06"
+      ],
+      "questions": {
+        "en": "What organic inputs can I consider for tomato?",
+        "ta": "தக்காளிக்கு எந்த இயற்கை உரங்களைப் பயன்படுத்தலாம்?",
+        "tanglish": "Thakkali-ku enna organic inputs use pannalam?"
+      },
+      "answers": {
+        "en": "TNAU describes farmyard manure, green manure, vermicompost and oil cakes as possible components of organic tomato nutrient management. Use the farm's soil information and input quality; the list is not a quantitative prescription.",
+        "ta": "தக்காளி இயற்கை ஊட்டச்சத்து மேலாண்மையில் தொழு உரம், பசுந்தாள் உரம், மண்புழு உரம், புண்ணாக்கு ஆகியவற்றைப் பரிசீலிக்கலாம். மண் ஆய்வையும் உரத்தின் தரத்தையும் பார்க்கவும். இது அளவுப் பரிந்துரை அல்ல.",
+        "tanglish": "Tomato-ku FYM, green manure, vermicompost, oil cakes consider pannalam. Soil report and quality check; idhu dose plan illa."
+      },
+      "clarificationFields": [
+        "tomato stage",
+        "soil report",
+        "available organic inputs"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR08",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Natural farming and organic farming",
+        "ta": "இயற்கை மற்றும் அங்கக விவசாயம்"
+      },
+      "sourceIds": [
+        "AI3_2_O07"
+      ],
+      "questions": {
+        "en": "What is the difference between natural and organic farming?",
+        "ta": "இயற்கை விவசாயமும் அங்கக விவசாயமும் எப்படி வேறுபடுகின்றன?",
+        "tanglish": "Natural farming organic farming difference enna?"
+      },
+      "answers": {
+        "en": "The national natural farming guidelines emphasize on-farm inputs, ground cover, mulching and crop diversity; organic systems may also use permitted externally sourced inputs. Neither guarantees yields, and certification must be checked separately.",
+        "ta": "தேசிய இயற்கை விவசாய வழிகாட்டி பண்ணையிலேயே தயாரிக்கும் பொருட்கள், நிலப்போர்வை, மூடாக்கு மற்றும் பயிர்ப் பன்முகத்தன்மையை வலியுறுத்துகிறது. அங்கக முறையில் அனுமதிக்கப்பட்ட வெளிப்பொருட்களும் பயன்படுத்தப்படலாம். மகசூலுக்கு உத்தரவாதம் இல்லை; சான்றிதழைத் தனியே சரிபார்க்கவும்.",
+        "tanglish": "Natural farming on-farm inputs, mulch, diversity focus. Organic-la permitted purchased inputs-um irukkalam. Yield guarantee illa; certification separate check."
+      },
+      "clarificationFields": [
+        "farming mode",
+        "certification goals",
+        "local resources"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_OR09",
+      "domain": "organic_natural",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Jeevamrit as natural farming input",
+        "ta": "ஜீவாமிர்தம்"
+      },
+      "sourceIds": [
+        "AI3_2_O07"
+      ],
+      "questions": {
+        "en": "Does Jeevamrit replace all fertilizer?",
+        "ta": "ஜீவாமிர்தம் அனைத்து உரங்களுக்கும் மாற்றாகுமா?",
+        "tanglish": "Jeevamrit ella fertiliser-um replace pannuma?"
+      },
+      "answers": {
+        "en": "The national guidelines describe Jeevamrit as one component of natural farming. Do not assume it meets all crop nutrient needs or cures deficiencies. Monitor the crop and soil; seek locally appropriate advice.",
+        "ta": "ஜீவாமிர்தம் இயற்கை விவசாயத்தின் ஒரு கூறாக தேசிய வழிகாட்டியில் குறிப்பிடப்படுகிறது. அனைத்து ஊட்டச்சத்துத் தேவைகளையும் நிறைவேற்றும் அல்லது குறைபாடுகளைக் குணப்படுத்தும் எனக் கருத வேண்டாம். மண்ணையும் பயிரையும் கண்காணிக்கவும்.",
+        "tanglish": "Jeevamrit natural farming component. Ella nutrients cover pannum or deficiency cure pannum-nu assume pannadheenga. Soil/crop monitor pannunga."
+      },
+      "clarificationFields": [
+        "crop",
+        "farming mode",
+        "soil and nutrient evidence"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    }
+  ]
+}

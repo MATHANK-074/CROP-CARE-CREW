@@ -1,0 +1,329 @@
+{
+  "version": "ai3_1_v1.0.0",
+  "existingBaselineCount": 183,
+  "ai31EntriesCount": 20,
+  "qaPairsCount": 60,
+  "ragChunksCount": 20,
+  "sourcesCount": 15,
+  "missingSources": [],
+  "overlapsCount": 18,
+  "overlaps": [
+    {
+      "ai31Id": "AI3_1_CULT01",
+      "cropId": "tomato",
+      "domain": "cultivation",
+      "title": "Tomato soil and planting season",
+      "overlapsWithExistingIds": [
+        "disease_sym_undefined_14",
+        "disease_sym_undefined_15",
+        "disease_sym_undefined_16",
+        "recovery_tomato_early-blight",
+        "pest_tomato_aphid",
+        "pest_tomato_flea_beetle",
+        "pest_tomato_fruit_borer",
+        "pest_tomato_hornworm",
+        "pest_tomato_leaf_eating_caterpillar",
+        "pest_tomato_leafminer",
+        "pest_tomato_pinworm",
+        "pest_tomato_red_spider_mite",
+        "pest_tomato_russet_mite",
+        "pest_tomato_stink_bug",
+        "pest_tomato_striped_mealybug",
+        "pest_tomato_thrips",
+        "pest_tomato_whitefly",
+        "pest_tomato_wireworm",
+        "nutrient_tomato_n",
+        "nutrient_tomato_p",
+        "nutrient_tomato_k",
+        "nutrient_tomato_mg",
+        "nutrient_tomato_fe",
+        "nutrient_tomato_ca",
+        "stcr_tomato",
+        "stcr_tomato_140"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_CULT02",
+      "cropId": "onion",
+      "domain": "cultivation",
+      "title": "Small onion planting conditions",
+      "overlapsWithExistingIds": [
+        "recovery_onion_purple-blotch",
+        "pest_onion_bulb_mite",
+        "pest_onion_cutworm",
+        "pest_onion_dry_bulb_mite",
+        "pest_onion_gram_pod_borer",
+        "pest_onion_leafminer",
+        "pest_onion_maggot",
+        "pest_onion_red_spider_mite",
+        "pest_onion_seedcorn_maggot",
+        "pest_onion_thrips",
+        "pest_onion_tobacco_caterpillar",
+        "nutrient_onion_n",
+        "nutrient_onion_p",
+        "nutrient_onion_k",
+        "nutrient_onion_mg",
+        "nutrient_onion_ca",
+        "nutrient_onion_fe"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_CULT03",
+      "cropId": "potato",
+      "domain": "cultivation",
+      "title": "Potato climate and season",
+      "overlapsWithExistingIds": [
+        "disease_sym_undefined",
+        "disease_sym_undefined_13",
+        "recovery_potato_late-blight",
+        "pest_potato_aphid",
+        "pest_potato_colorado_potato_beetle",
+        "pest_potato_cutworm",
+        "pest_potato_flea_beetle",
+        "pest_potato_green_leafhopper",
+        "pest_potato_psyllid",
+        "pest_potato_tobacco_caterpillar",
+        "pest_potato_tuber_moth",
+        "pest_potato_white_grub",
+        "pest_potato_whitefly",
+        "pest_potato_wireworms",
+        "nutrient_potato_n",
+        "nutrient_potato_p",
+        "nutrient_potato_k",
+        "nutrient_potato_mg",
+        "nutrient_potato_fe",
+        "nutrient_potato_ca"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_CULT04",
+      "cropId": "carrot",
+      "domain": "cultivation",
+      "title": "Carrot soil and climate",
+      "overlapsWithExistingIds": [
+        "pest_carrot_aphid",
+        "pest_carrot_crown_root_aphid",
+        "pest_carrot_flea_beetle",
+        "pest_carrot_root_knot",
+        "pest_carrot_rust_fly",
+        "nutrient_carrot_n",
+        "nutrient_carrot_p",
+        "nutrient_carrot_k",
+        "nutrient_carrot_mg",
+        "nutrient_carrot_ca",
+        "nutrient_carrot_fe"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_CULT05",
+      "cropId": "garlic",
+      "domain": "cultivation",
+      "title": "Garlic growing conditions",
+      "overlapsWithExistingIds": [
+        "pest_garlic_bulb_mite",
+        "pest_garlic_cutworm",
+        "pest_garlic_dry_bulb_mite",
+        "pest_garlic_gram_pod_borer",
+        "pest_garlic_leafminer",
+        "pest_garlic_maggot",
+        "pest_garlic_red_spider_mite",
+        "pest_garlic_seedcorn_maggot",
+        "pest_garlic_thrips",
+        "pest_garlic_tobacco_caterpillar",
+        "nutrient_garlic_n",
+        "nutrient_garlic_p",
+        "nutrient_garlic_k",
+        "nutrient_garlic_mg",
+        "nutrient_garlic_ca",
+        "nutrient_garlic_fe"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_CULT06",
+      "cropId": "turmeric",
+      "domain": "cultivation",
+      "title": "Turmeric planting and drainage",
+      "overlapsWithExistingIds": [
+        "suitability_turmeric",
+        "recovery_turmeric_rhizome-rot",
+        "pest_turmeric_burrowing_nematode",
+        "pest_turmeric_hairy_caterpillar",
+        "pest_turmeric_lace_bug",
+        "pest_turmeric_leaf_beetle",
+        "pest_turmeric_leaf_roller",
+        "pest_turmeric_lesion_nematode",
+        "pest_turmeric_rhizome_fly",
+        "pest_turmeric_rhizome_scale",
+        "pest_turmeric_root_knot",
+        "pest_turmeric_shoot_borer",
+        "pest_turmeric_thrips",
+        "pest_turmeric_white_grub",
+        "nutrient_turmeric_n",
+        "nutrient_turmeric_p",
+        "nutrient_turmeric_k",
+        "nutrient_turmeric_mg",
+        "nutrient_turmeric_fe",
+        "nutrient_turmeric_ca"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_DIS01",
+      "cropId": "tomato",
+      "domain": "disease",
+      "title": "Early blight screening",
+      "overlapsWithExistingIds": [
+        "recovery_tomato_early-blight"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_DIS02",
+      "cropId": "tomato",
+      "domain": "disease",
+      "title": "Late blight screening",
+      "overlapsWithExistingIds": [
+        "recovery_tomato_early-blight",
+        "pest_tomato_wireworm"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_DIS04",
+      "cropId": "onion",
+      "domain": "disease",
+      "title": "Purple blotch screening",
+      "overlapsWithExistingIds": [
+        "recovery_onion_purple-blotch"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_DIS05",
+      "cropId": "potato",
+      "domain": "disease",
+      "title": "Late blight screening",
+      "overlapsWithExistingIds": [
+        "recovery_potato_late-blight",
+        "pest_potato_wireworms"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_DIS06",
+      "cropId": "garlic",
+      "domain": "disease",
+      "title": "Garlic mosaic screening",
+      "overlapsWithExistingIds": [
+        "pest_garlic_bulb_mite",
+        "pest_garlic_cutworm",
+        "pest_garlic_dry_bulb_mite",
+        "pest_garlic_gram_pod_borer",
+        "pest_garlic_leafminer",
+        "pest_garlic_maggot",
+        "pest_garlic_red_spider_mite",
+        "pest_garlic_seedcorn_maggot",
+        "pest_garlic_thrips",
+        "pest_garlic_tobacco_caterpillar",
+        "nutrient_garlic_n",
+        "nutrient_garlic_p",
+        "nutrient_garlic_k",
+        "nutrient_garlic_mg",
+        "nutrient_garlic_ca",
+        "nutrient_garlic_fe"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_DIS07",
+      "cropId": "turmeric",
+      "domain": "disease",
+      "title": "Rhizome rot screening",
+      "overlapsWithExistingIds": [
+        "recovery_turmeric_rhizome-rot",
+        "pest_turmeric_rhizome_fly",
+        "pest_turmeric_rhizome_scale"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_PST01",
+      "cropId": "tomato",
+      "domain": "pest",
+      "title": "Fruit borer screening",
+      "overlapsWithExistingIds": [
+        "pest_tomato_fruit_borer"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_PST02",
+      "cropId": "tomato",
+      "domain": "pest",
+      "title": "Whitefly screening",
+      "overlapsWithExistingIds": [
+        "pest_tomato_whitefly"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_PST03",
+      "cropId": "onion",
+      "domain": "pest",
+      "title": "Thrips screening",
+      "overlapsWithExistingIds": [
+        "pest_onion_thrips"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_PST04",
+      "cropId": "turmeric",
+      "domain": "pest",
+      "title": "Shoot borer screening",
+      "overlapsWithExistingIds": [
+        "pest_turmeric_shoot_borer"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_PST05",
+      "cropId": "turmeric",
+      "domain": "pest",
+      "title": "Rhizome scale screening",
+      "overlapsWithExistingIds": [
+        "recovery_turmeric_rhizome-rot",
+        "pest_turmeric_rhizome_fly",
+        "pest_turmeric_rhizome_scale"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai31Id": "AI3_1_PST06",
+      "cropId": "carrot",
+      "domain": "pest",
+      "title": "Root-knot nematode screening",
+      "overlapsWithExistingIds": [
+        "pest_carrot_root_knot"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    }
+  ],
+  "conflictsCount": 1,
+  "conflicts": [
+    {
+      "ai31Id": "AI3_1_CULT02",
+      "cropId": "onion",
+      "field": "subtype_calendar_scope",
+      "ai31Value": "Small onion (aggregatum) only: April-May / Oct-Nov",
+      "existingValue": "Generic onion profile",
+      "severity": "SUBTYPE_SCOPE_GUARD",
+      "resolutionPolicy": "Never apply small onion calendar automatically to big onion (bellary)."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "crops": [
+    { "cropId": "turmeric", "commonName": "Turmeric", "tamilName": "மஞ்சள்", "readiness": "IDENTITY_READY" },
+    { "cropId": "tomato", "commonName": "Tomato", "tamilName": "தக்காளி", "readiness": "IDENTITY_READY" },
+    { "cropId": "potato", "commonName": "Potato", "tamilName": "உருளைக்கிழங்கு", "readiness": "IDENTITY_READY" },
+    { "cropId": "carrot", "commonName": "Carrot", "tamilName": "கேரட்", "readiness": "IDENTITY_READY" },
+    { "cropId": "garlic", "commonName": "Garlic", "tamilName": "பூண்டு", "readiness": "IDENTITY_READY" },
+    { "cropId": "onion", "commonName": "Onion", "tamilName": "வெங்காயம்", "readiness": "IDENTITY_READY" }
+  ]
+}
+

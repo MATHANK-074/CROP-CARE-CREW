@@ -1,0 +1,125 @@
+{
+  "version": "ai3_1_v1.0.0",
+  "sources": [
+    {
+      "sourceId": "C01",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Tomato: soil and field preparation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_tomato_Soil.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "C02",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Small onion cultivation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_small%20onion.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "C03",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Potato cultivation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_potato.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "C04",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Carrot cultivation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_carrot.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "C05",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Garlic cultivation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_garlic.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "C06",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Turmeric cultivation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_turmeric.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "D01",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Diseases of tomato (PDF, section on tomato)",
+      "url": "https://agritech.tnau.ac.in/pdf/9.pdf#page=23",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "D02",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Onion purple blotch",
+      "url": "https://agritech.tnau.ac.in/crop_protection/onion_diseases_7.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "D03",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Potato late blight",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_1.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "D04",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Garlic diseases",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_garlic.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "D05",
+      "publisher": "ICAR Indian Institute of Spices Research",
+      "title": "Turmeric: rhizome rot (PDF, p. 12)",
+      "url": "https://spices.res.in/storage/app/public/pdfs/TURMERIC/2ENG.pdf#page=14",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "P01",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Tomato fruit borer",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_1.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "P02",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Tomato whitefly",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_4.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "P03",
+      "publisher": "Tamil Nadu Agricultural University (TNAU)",
+      "title": "Onion thrips",
+      "url": "https://agritech.tnau.ac.in/crop_protection/onion/onion_1.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    },
+    {
+      "sourceId": "P04",
+      "publisher": "ICAR Indian Institute of Spices Research",
+      "title": "Turmeric: shoot borer and rhizome scale (PDF, p. 15)",
+      "url": "https://spices.res.in/storage/app/public/pdfs/TURMERIC/2ENG.pdf#page=17",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_CONTENT_REVIEWED_NOT_FIELD_VALIDATED"
+    }
+  ]
+}

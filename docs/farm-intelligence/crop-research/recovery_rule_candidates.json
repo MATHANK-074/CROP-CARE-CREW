@@ -1,0 +1,15 @@
+[
+  {
+    "candidateRuleId": "REC-GEN-001",
+    "trigger": "postponed_due_to_disease_or_waterlogging",
+    "resumptionCondition": "farmer_confirmed_recovery_inspection",
+    "productionApproved": false,
+    "enabled": false,
+    "cropId": "all",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [],
+    "applicability": "Proposed safety policy only, no agronomic clearance evidence",
+    "evidenceStatus": "UNVERIFIED",
+    "expertReviewStatus": "PENDING"
+  }
+]

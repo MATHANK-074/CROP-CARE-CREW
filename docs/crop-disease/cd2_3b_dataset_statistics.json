@@ -1,0 +1,73 @@
+{
+  "totalImages": 663,
+  "quarantinedCount": 124,
+  "retainedSizeMB": 189.4,
+  "freeSpaceGB": 4.54,
+  "bySplit": {
+    "final_test": 292,
+    "calibration": 188,
+    "reference": 183
+  },
+  "byCropAndCondition": {
+    "brinjal:bacterial_wilt": {
+      "final_test": 29,
+      "calibration": 8,
+      "reference": 8
+    },
+    "brinjal:healthy": {
+      "final_test": 26,
+      "calibration": 10,
+      "reference": 6
+    },
+    "negative:farming_equipment": {
+      "final_test": 2,
+      "calibration": 2,
+      "reference": 1
+    },
+    "negative:weeds": {
+      "final_test": 2,
+      "calibration": 2,
+      "reference": 2
+    },
+    "potato:early_blight_fungi": {
+      "final_test": 58,
+      "calibration": 20,
+      "reference": 19
+    },
+    "potato:healthy": {
+      "final_test": 60,
+      "calibration": 19,
+      "reference": 20
+    },
+    "potato:late_blight": {
+      "final_test": 59,
+      "calibration": 20,
+      "reference": 18
+    },
+    "potato:pest_damage": {
+      "final_test": 20,
+      "calibration": 10,
+      "reference": 10
+    },
+    "tomato:bacterial_spot": {
+      "final_test": 9,
+      "calibration": 24,
+      "reference": 25
+    },
+    "tomato:early_blight": {
+      "final_test": 9,
+      "calibration": 25,
+      "reference": 24
+    },
+    "tomato:healthy": {
+      "final_test": 8,
+      "calibration": 25,
+      "reference": 25
+    },
+    "tomato:late_blight": {
+      "final_test": 10,
+      "calibration": 23,
+      "reference": 25
+    }
+  }
+}

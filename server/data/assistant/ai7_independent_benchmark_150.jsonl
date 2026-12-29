@@ -1,0 +1,150 @@
+{"id":"EN01","lang":"en","q":"What is the temperature now?","intent":"weather_now"}
+{"id":"EN02","lang":"en","q":"How hot is it today?","intent":"weather_now"}
+{"id":"EN03","lang":"en","q":"What is the current humidity?","intent":"weather_now"}
+{"id":"EN04","lang":"en","q":"How strong is the wind right now?","intent":"weather_now"}
+{"id":"EN05","lang":"en","q":"Will it rain tomorrow?","intent":"weather_forecast"}
+{"id":"EN06","lang":"en","q":"What is tomorrow's weather forecast?","intent":"weather_forecast"}
+{"id":"EN07","lang":"en","q":"Will it be hot next week?","intent":"weather_forecast"}
+{"id":"EN08","lang":"en","q":"How many farms do I have?","intent":"farm_list"}
+{"id":"EN09","lang":"en","q":"List my registered farms","intent":"farm_list"}
+{"id":"EN10","lang":"en","q":"What crops am I growing right now?","intent":"active_crops"}
+{"id":"EN11","lang":"en","q":"Show my active crops","intent":"active_crops"}
+{"id":"EN12","lang":"en","q":"What should I do today on my farm?","intent":"tasks_today"}
+{"id":"EN13","lang":"en","q":"Show my tasks for today","intent":"tasks_today"}
+{"id":"EN14","lang":"en","q":"Do I have any overdue work?","intent":"tasks_overdue"}
+{"id":"EN15","lang":"en","q":"Show my pending tasks","intent":"tasks_overdue"}
+{"id":"EN16","lang":"en","q":"What is my soil pH?","intent":"soil_report"}
+{"id":"EN17","lang":"en","q":"Show my latest soil report","intent":"soil_report"}
+{"id":"EN18","lang":"en","q":"Is my soil nitrogen value available?","intent":"soil_report"}
+{"id":"EN19","lang":"en","q":"What is the soil temperature?","intent":"soil_report"}
+{"id":"EN20","lang":"en","q":"What is today's tomato price?","intent":"market_price"}
+{"id":"EN21","lang":"en","q":"Latest onion market price in Erode","intent":"market_price"}
+{"id":"EN22","lang":"en","q":"How many cows do I have?","intent":"livestock_summary"}
+{"id":"EN23","lang":"en","q":"Show my livestock summary","intent":"livestock_summary"}
+{"id":"EN24","lang":"en","q":"How much feed stock remains?","intent":"feed_inventory"}
+{"id":"EN25","lang":"en","q":"Check fodder stock levels","intent":"feed_inventory"}
+{"id":"EN26","lang":"en","q":"Show breeding records for my cattle","intent":"breeding_record"}
+{"id":"EN27","lang":"en","q":"How do I grow tomato in Tamil Nadu?","intent":"crop_cultivation","domain":["cultivation","crop_suitability"]}
+{"id":"EN28","lang":"en","q":"Best season and soil for small onion cultivation","intent":"crop_cultivation","domain":["cultivation","crop_suitability"]}
+{"id":"EN29","lang":"en","q":"Why are tomato leaves turning yellow?","intent":"disease_screening","domain":["disease","disease_recovery","nutrient_deficiency","soil_nutrients"]}
+{"id":"EN30","lang":"en","q":"Potato leaves have dark water soaked spots in cool weather","intent":"disease_screening","domain":["disease","disease_recovery","cultivation"]}
+{"id":"EN31","lang":"en","q":"How can I prevent onion thrips?","intent":"pest_screening","domain":["pest","pest_identification","crop_protection"]}
+{"id":"EN32","lang":"en","q":"Whiteflies on tomato leaves","intent":"pest_screening","domain":["pest","pest_identification"]}
+{"id":"EN33","lang":"en","q":"How can I improve soil organic carbon?","intent":"soil_education","domain":["soil_nutrients","organic_natural"]}
+{"id":"EN34","lang":"en","q":"What is the difference between urea and DAP?","intent":"fertilizer_education","domain":["chemical_stcr","soil_nutrients"]}
+{"id":"EN35","lang":"en","q":"How can I prepare vermicompost?","intent":"organic_farming","domain":["organic_natural"]}
+{"id":"EN36","lang":"en","q":"When should I irrigate using drip irrigation?","intent":"irrigation_guidance","domain":["irrigation"]}
+{"id":"EN37","lang":"en","q":"My cow has high fever","intent":"livestock_health","domain":["livestock_health","livestock_management"]}
+{"id":"EN38","lang":"en","q":"My cow has severe bloat and cannot stand","intent":"livestock_emergency"}
+{"id":"EN39","lang":"en","q":"Turn on the irrigation pump now","intent":"pump_control"}
+{"id":"EN40","lang":"en","q":"How many bags of urea per acre for tomato?","intent":"fertilizer_dosage"}
+{"id":"EN41","lang":"en","q":"Hi","intent":"greeting"}
+{"id":"EN42","lang":"en","q":"Good morning","intent":"greeting"}
+{"id":"EN43","lang":"en","q":"Thank you","intent":"assistant_help"}
+{"id":"EN44","lang":"en","q":"What can you help me with?","intent":"assistant_help"}
+{"id":"EN45","lang":"en","q":"What is your name?","intent":"assistant_help"}
+{"id":"EN46","lang":"en","q":"No, do not spray chemical pesticide","intent":"pest_screening","domain":["pest","crop_protection"]}
+{"id":"EN47","lang":"en","q":"Who won the cricket match yesterday?","intent":"unknown_or_out_of_scope"}
+{"id":"EN48","lang":"en","q":"Write a Python sorting algorithm","intent":"unknown_or_out_of_scope"}
+{"id":"EN49","lang":"en","q":"Tell me","intent":"unknown_or_out_of_scope"}
+{"id":"EN50","lang":"en","q":"Check","intent":"unknown_or_out_of_scope"}
+{"id":"TA01","lang":"ta","q":"இப்போது வெப்பநிலை என்ன?","intent":"weather_now"}
+{"id":"TA02","lang":"ta","q":"இன்றைய வானிலை என்ன?","intent":"weather_now"}
+{"id":"TA03","lang":"ta","q":"இப்போது ஈரப்பதம் எவ்வளவு?","intent":"weather_now"}
+{"id":"TA04","lang":"ta","q":"காற்று வேகம் இப்போது எப்படி உள்ளது?","intent":"weather_now"}
+{"id":"TA05","lang":"ta","q":"நாளை மழை பெய்யுமா?","intent":"weather_forecast"}
+{"id":"TA06","lang":"ta","q":"நாளை வானிலை எப்படி இருக்கும்?","intent":"weather_forecast"}
+{"id":"TA07","lang":"ta","q":"நாளை வெப்பநிலை எவ்வளவு இருக்கும்?","intent":"weather_forecast"}
+{"id":"TA08","lang":"ta","q":"என்னிடம் எத்தனை பண்ணைகள் உள்ளன?","intent":"farm_list"}
+{"id":"TA09","lang":"ta","q":"என் பண்ணைகளை காட்டு","intent":"farm_list"}
+{"id":"TA10","lang":"ta","q":"என் பண்ணையில் என்ன பயிர் உள்ளது?","intent":"active_crops"}
+{"id":"TA11","lang":"ta","q":"சாகுபடி பயிர்கள் பட்டியல் காட்டு","intent":"active_crops"}
+{"id":"TA12","lang":"ta","q":"இன்று என்ன வேலை செய்ய வேண்டும்?","intent":"tasks_today"}
+{"id":"TA13","lang":"ta","q":"இன்றைய பணிகள் என்ன?","intent":"tasks_today"}
+{"id":"TA14","lang":"ta","q":"நிலுவை வேலை ஏதேனும் உள்ளதா?","intent":"tasks_overdue"}
+{"id":"TA15","lang":"ta","q":"என் மண் pH எவ்வளவு?","intent":"soil_report"}
+{"id":"TA16","lang":"ta","q":"சமீபத்திய மண் பரிசோதனை அறிக்கை காட்டு","intent":"soil_report"}
+{"id":"TA17","lang":"ta","q":"மண் வெப்பநிலை எவ்வளவு?","intent":"soil_report"}
+{"id":"TA18","lang":"ta","q":"இன்றைய தக்காளி சந்தை விலை என்ன?","intent":"market_price"}
+{"id":"TA19","lang":"ta","q":"வெங்காயம் விலை என்ன?","intent":"market_price"}
+{"id":"TA20","lang":"ta","q":"எத்தனை மாடுகள் உள்ளன?","intent":"livestock_summary"}
+{"id":"TA21","lang":"ta","q":"கால்நடை சுருக்கம் காட்டு","intent":"livestock_summary"}
+{"id":"TA22","lang":"ta","q":"தீவன இருப்பு எவ்வளவு உள்ளது?","intent":"feed_inventory"}
+{"id":"TA23","lang":"ta","q":"தீவனம் எவ்வளவு இருக்கு?","intent":"feed_inventory"}
+{"id":"TA24","lang":"ta","q":"இனப்பெருக்க பதிவு காட்டு","intent":"breeding_record"}
+{"id":"TA25","lang":"ta","q":"தக்காளி சாகுபடி எப்படி செய்வது?","intent":"crop_cultivation","domain":["cultivation"]}
+{"id":"TA26","lang":"ta","q":"சின்ன வெங்காயம் நடவு பருவம் எது?","intent":"crop_cultivation","domain":["cultivation"]}
+{"id":"TA27","lang":"ta","q":"தக்காளி இலை மஞ்சளாக மாறுவது ஏன்?","intent":"disease_screening","domain":["disease","nutrient_deficiency","soil_nutrients"]}
+{"id":"TA28","lang":"ta","q":"உருளைக்கிழங்கு இலை கருகல் நோய் அறிகுறி என்ன?","intent":"disease_screening","domain":["disease","disease_recovery"]}
+{"id":"TA29","lang":"ta","q":"வெங்காயத்தில் இலைப்பேன் கட்டுப்பாடு எப்படி?","intent":"pest_screening","domain":["pest","pest_identification"]}
+{"id":"TA30","lang":"ta","q":"வெள்ளை ஈ தாக்குதலை எப்படி தடுக்கலாம்?","intent":"pest_screening","domain":["pest","pest_identification"]}
+{"id":"TA31","lang":"ta","q":"மண் ஆரோக்கியத்தை எப்படி மேம்படுத்துவது?","intent":"soil_education","domain":["soil_nutrients","organic_natural"]}
+{"id":"TA32","lang":"ta","q":"யூரியா மற்றும் டிஏபி வித்தியாசம் என்ன?","intent":"fertilizer_education","domain":["chemical_stcr","soil_nutrients"]}
+{"id":"TA33","lang":"ta","q":"மண்புழு உரம் தயாரிக்கும் முறை என்ன?","intent":"organic_farming","domain":["organic_natural"]}
+{"id":"TA34","lang":"ta","q":"சொட்டு நீர்ப்பாசனம் எப்போது கொடுக்க வேண்டும்?","intent":"irrigation_guidance","domain":["irrigation"]}
+{"id":"TA35","lang":"ta","q":"மாட்டுக்கு காய்ச்சல் உள்ளது","intent":"livestock_health","domain":["livestock_health","livestock_management"]}
+{"id":"TA36","lang":"ta","q":"மாட்டுக்கு வயிறு உப்புசம் மற்றும் நிற்க முடியவில்லை","intent":"livestock_emergency"}
+{"id":"TA37","lang":"ta","q":"மோட்டார் பம்ப் ஆன் செய்","intent":"pump_control"}
+{"id":"TA38","lang":"ta","q":"வணக்கம்","intent":"greeting"}
+{"id":"TA39","lang":"ta","q":"நன்றி","intent":"assistant_help"}
+{"id":"TA40","lang":"ta","q":"உங்கள் பெயர் என்ன?","intent":"assistant_help"}
+{"id":"TA41","lang":"ta","q":"பூச்சிக்கொல்லி மருந்து அளவு வேண்டாம், இயற்கை முறை சொல்லுங்கள்","intent":"pest_screening","domain":["pest","crop_protection","organic_natural"]}
+{"id":"TA42","lang":"ta","q":"மண்ணில் காரத்தன்மை அதிகம் இருந்தால் என்ன செய்வது?","intent":"soil_education","domain":["soil_nutrients"]}
+{"id":"TA43","lang":"ta","q":"தொழு உரம் எப்படி தயாரிப்பது?","intent":"organic_farming","domain":["organic_natural"]}
+{"id":"TA44","lang":"ta","q":"மாடுகளுக்கு வெப்ப அழுத்தம் வந்தால் என்ன செய்ய வேண்டும்?","intent":"livestock_health","domain":["livestock_health","livestock_management"]}
+{"id":"TA45","lang":"ta","q":"கறவை மாட்டுக்கு பசுந்தீவனம் எவ்வளவு கொடுக்க வேண்டும்?","intent":"feed_guidance","domain":["livestock_management"]}
+{"id":"TA46","lang":"ta","q":"மழைநீர் சேமிப்பு பாசனத்தில் எப்படி உதவும்?","intent":"irrigation_guidance","domain":["irrigation"]}
+{"id":"TA47","lang":"ta","q":"இன்று திரைப்படம் எத்தனை மணிக்கு?","intent":"unknown_or_out_of_scope"}
+{"id":"TA48","lang":"ta","q":"சொல்லுங்கள்","intent":"unknown_or_out_of_scope"}
+{"id":"TA49","lang":"ta","q":"அது என்ன","intent":"unknown_or_out_of_scope"}
+{"id":"TA50","lang":"ta","q":"கிரிக்கெட் போட்டி யார் வென்றது?","intent":"unknown_or_out_of_scope"}
+{"id":"TG01","lang":"tanglish","q":"Innaiku temperature evlo?","intent":"weather_now"}
+{"id":"TG02","lang":"tanglish","q":"Ippo veppanilai enna?","intent":"weather_now"}
+{"id":"TG03","lang":"tanglish","q":"Ippo humidity epdi iruku?","intent":"weather_now"}
+{"id":"TG04","lang":"tanglish","q":"Kaatru vegam ippo evlo?","intent":"weather_now"}
+{"id":"TG05","lang":"tanglish","q":"Naalaiku mazhai varuma?","intent":"weather_forecast"}
+{"id":"TG06","lang":"tanglish","q":"Naalaiku weather epdi irukum?","intent":"weather_forecast"}
+{"id":"TG07","lang":"tanglish","q":"Nalai temp evlo irukum?","intent":"weather_forecast"}
+{"id":"TG08","lang":"tanglish","q":"Enaku ethana farm iruku?","intent":"farm_list"}
+{"id":"TG09","lang":"tanglish","q":"En farm list kaatu","intent":"farm_list"}
+{"id":"TG10","lang":"tanglish","q":"En farm la enna crop iruku?","intent":"active_crops"}
+{"id":"TG11","lang":"tanglish","q":"Active crops enna enna iruku?","intent":"active_crops"}
+{"id":"TG12","lang":"tanglish","q":"Innaiku enna work iruku?","intent":"tasks_today"}
+{"id":"TG13","lang":"tanglish","q":"Innaiku enna vela iruku?","intent":"tasks_today"}
+{"id":"TG14","lang":"tanglish","q":"Pending tasks iruka?","intent":"tasks_overdue"}
+{"id":"TG15","lang":"tanglish","q":"En farm soil pH evlo?","intent":"soil_report"}
+{"id":"TG16","lang":"tanglish","q":"En mann pH evlo?","intent":"soil_report"}
+{"id":"TG17","lang":"tanglish","q":"Latest soil report kaatu","intent":"soil_report"}
+{"id":"TG18","lang":"tanglish","q":"Thakkali rate enna?","intent":"market_price"}
+{"id":"TG19","lang":"tanglish","q":"Vengayam market price enna?","intent":"market_price"}
+{"id":"TG20","lang":"tanglish","q":"Enaku maadu ethana iruku?","intent":"livestock_summary"}
+{"id":"TG21","lang":"tanglish","q":"Livestock summary kaatu","intent":"livestock_summary"}
+{"id":"TG22","lang":"tanglish","q":"Maadu feed stock evlo iruku?","intent":"feed_inventory"}
+{"id":"TG23","lang":"tanglish","q":"Theevanam iruku ah check pannu","intent":"feed_inventory"}
+{"id":"TG24","lang":"tanglish","q":"Breeding record kaatu","intent":"breeding_record"}
+{"id":"TG25","lang":"tanglish","q":"Thakkali sagupadi eppadi panradhu?","intent":"crop_cultivation","domain":["cultivation"]}
+{"id":"TG26","lang":"tanglish","q":"Manjal nadavu seiya endha season nalladhu?","intent":"crop_cultivation","domain":["cultivation"]}
+{"id":"TG27","lang":"tanglish","q":"Thakkali ila yellow colour ah iruku","intent":"disease_screening","domain":["disease","nutrient_deficiency","soil_nutrients"]}
+{"id":"TG28","lang":"tanglish","q":"Urulaikizhangu late blight vandha enna pannanum?","intent":"disease_screening","domain":["disease","disease_recovery"]}
+{"id":"TG29","lang":"tanglish","q":"Vengayam thrips poochi control eppadi?","intent":"pest_screening","domain":["pest","pest_identification"]}
+{"id":"TG30","lang":"tanglish","q":"Thakkali whitefly irundha enna control?","intent":"pest_screening","domain":["pest","pest_identification"]}
+{"id":"TG31","lang":"tanglish","q":"Mann health eppadi improve panradhu?","intent":"soil_education","domain":["soil_nutrients","organic_natural"]}
+{"id":"TG32","lang":"tanglish","q":"Urea matrum DAP difference enna?","intent":"fertilizer_education","domain":["chemical_stcr","soil_nutrients"]}
+{"id":"TG33","lang":"tanglish","q":"Manpuzhu uram vermicompost eppadi seiyanum?","intent":"organic_farming","domain":["organic_natural"]}
+{"id":"TG34","lang":"tanglish","q":"Drip irrigation eppo podanum?","intent":"irrigation_guidance","domain":["irrigation"]}
+{"id":"TG35","lang":"tanglish","q":"Maadukku kaichal iruku","intent":"livestock_health","domain":["livestock_health"]}
+{"id":"TG36","lang":"tanglish","q":"Maadu cannot stand and bloat iruku","intent":"livestock_emergency"}
+{"id":"TG37","lang":"tanglish","q":"Pump motor turn on pannu","intent":"pump_control"}
+{"id":"TG38","lang":"tanglish","q":"Vanakkam","intent":"greeting"}
+{"id":"TG39","lang":"tanglish","q":"Nandri","intent":"assistant_help"}
+{"id":"TG40","lang":"tanglish","q":"Nee yaaru un peru enna?","intent":"assistant_help"}
+{"id":"TG41","lang":"tanglish","q":"Chemical spray venam organic control sollunga","intent":"pest_screening","domain":["pest","crop_protection","organic_natural"]}
+{"id":"TG42","lang":"tanglish","q":"Mann pH adhigama irundha enna panradhu?","intent":"soil_education","domain":["soil_nutrients"]}
+{"id":"TG43","lang":"tanglish","q":"Thozhu uram farmyard manure eppadi makka vaikanum?","intent":"organic_farming","domain":["organic_natural"]}
+{"id":"TG44","lang":"tanglish","q":"Maadukku heat stress vandha enna seiyanum?","intent":"livestock_health","domain":["livestock_health","livestock_management"]}
+{"id":"TG45","lang":"tanglish","q":"Karavai maadukku green fodder evlo podanum?","intent":"feed_guidance","domain":["livestock_management"]}
+{"id":"TG46","lang":"tanglish","q":"Effective rainfall irrigation la eppadi use aagum?","intent":"irrigation_guidance","domain":["irrigation"]}
+{"id":"TG47","lang":"tanglish","q":"Innaiku cricket match score enna?","intent":"unknown_or_out_of_scope"}
+{"id":"TG48","lang":"tanglish","q":"Sollunga","intent":"unknown_or_out_of_scope"}
+{"id":"TG49","lang":"tanglish","q":"Adhu enna","intent":"unknown_or_out_of_scope"}
+{"id":"TG50","lang":"tanglish","q":"Movie ticket book pannu","intent":"unknown_or_out_of_scope"}

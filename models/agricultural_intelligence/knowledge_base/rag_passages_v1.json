@@ -1,0 +1,310 @@
+{
+  "version": "1.0.0",
+  "passages": [
+    {
+      "id": "TNAU-OM-v1-s1-p01-en",
+      "sourceId": "TNAU-OM",
+      "registryRef": 11,
+      "section": "Role of Organic Matter in Soil Fertility",
+      "heading": "Organic Matter & Low Organic Carbon Management",
+      "language": "en",
+      "crop": "general",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "general_soil",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Soil organic matter improves soil structure, water-holding capacity, aeration, and microbial activity. When a laboratory soil test marks organic carbon as low, farmers can discuss incorporating well-decomposed farmyard manure (FYM), compost, or green manure before planting to gradually build organic matter. A general organic matter source does not establish the exact tonnage required for a specific plot without a validated prescription.",
+      "supportedClaims": [
+        { "claimId": "C-OM-01", "text": "Well-decomposed compost, FYM, or green manure are general options to support soil organic matter." },
+        { "claimId": "C-OM-02", "text": "Organic matter improves soil structure, moisture retention, and microbial activity." }
+      ]
+    },
+    {
+      "id": "TNAU-OM-v1-s1-p01-ta",
+      "sourceId": "TNAU-OM",
+      "registryRef": 11,
+      "section": "மண் வளத்தில் அங்ககப் பொருட்களின் பங்கு",
+      "heading": "கரிமக் கார்பன் குறைவு — அங்கக உர மேலாண்மை",
+      "language": "ta",
+      "crop": "general",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "general_soil",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "மண்ணில் உள்ள அங்ககப் பொருள் மண் அமைப்பு, நீர்ப்பிடிப்புத் திறன் மற்றும் நுண்ணுயிர் செயல்பாட்டை மேம்படுத்துகிறது. மண் பரிசோதனை அறிக்கையில் கரிமக் கார்பன் (OC) குறைவாக இருந்தால், நன்கு மக்கிய தொழுஉரம், மக்கிய உரம் அல்லது பசுந்தாள் உரம் இடுவது குறித்து ஆலோசிக்கலாம். பொதுவான அங்கக உர வழிகாட்டுதல் குறிப்பிட்ட வயலுக்குத் தேவையான துல்லிய அளவைத் தன்னிச்சையாகத் தீர்மானிக்காது.",
+      "supportedClaims": [
+        { "claimId": "C-OM-01-TA", "text": "நன்கு மக்கிய உரம், தொழுஉரம் அல்லது பசுந்தாள் உரம் பற்றி ஆலோசிக்கலாம்." },
+        { "claimId": "C-OM-02-TA", "text": "அங்ககப் பொருட்கள் மண்ணின் நீர்ப்பிடிப்பு மற்றும் நுண்ணுயிர் வளத்தை மேம்படுத்தும்." }
+      ]
+    },
+    {
+      "id": "TNAU-COMP-v1-p01-en",
+      "sourceId": "TNAU-COMPOSTING",
+      "registryRef": 29,
+      "section": "Organic Farming and Composting",
+      "heading": "Compost and Green Manure Incorporation",
+      "language": "en",
+      "crop": "general",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "general_soil",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Properly decomposed farm compost, enriched coir pith compost, and in-situ green manures such as sunnhemp or daincha recycle crop residues into stable humus. Always ensure compost is fully decomposed before field incorporation so it does not immobilize nitrogen near young roots.",
+      "supportedClaims": [
+        { "claimId": "C-COMP-01", "text": "Use fully decomposed compost or green manure before planting to avoid nitrogen immobilization." }
+      ]
+    },
+    {
+      "id": "TNAU-COMP-v1-p01-ta",
+      "sourceId": "TNAU-COMPOSTING",
+      "registryRef": 29,
+      "section": "இயற்கை வேளாண்மை மற்றும் மக்கிய உரம்",
+      "heading": "மக்கிய உரம் மற்றும் பசுந்தாள் உரம் தயாரிப்பு",
+      "language": "ta",
+      "crop": "general",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "general_soil",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "நன்கு மக்கிய தொழுஉரம், மக்கிய தென்னை நார் கழிவு மற்றும் சணப்பை அல்லது தக்கைப்பூண்டு போன்ற பசுந்தாள் உரங்கள் மண்ணில் மடக்கி உழும்போது மண் வளம் மேம்படும். முழுமையாக மக்கிய உரத்தை மட்டுமே வயலில் இட வேண்டும்.",
+      "supportedClaims": [
+        { "claimId": "C-COMP-01-TA", "text": "முழுமையாக மக்கிய உரம் அல்லது பசுந்தாள் உரத்தை விதைப்புக்கு முன் மடக்கி உழலாம்." }
+      ]
+    },
+    {
+      "id": "TNAU-TOMATO-SOIL-v1-p01-en",
+      "sourceId": "TNAU-TOMATO-SOIL",
+      "registryRef": 30,
+      "section": "Tomato Soil and Season of Sowing",
+      "heading": "Tomato Soil Requirements",
+      "language": "en",
+      "crop": "tomato",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "horticulture_tomato",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Tomato grows best in well-drained loamy soils rich in organic matter with good drainage. Avoid waterlogged or heavy saline soils. Incorporating well-decomposed organic manure during land preparation supports root establishment and moisture buffering in tomato.",
+      "supportedClaims": [
+        { "claimId": "C-TOM-01", "text": "Tomato prefers well-drained loamy soil enriched with well-decomposed organic matter." }
+      ]
+    },
+    {
+      "id": "TNAU-TOMATO-SOIL-v1-p01-ta",
+      "sourceId": "TNAU-TOMATO-SOIL",
+      "registryRef": 30,
+      "section": "தக்காளி மண் மற்றும் பருவம்",
+      "heading": "தக்காளி சாகுபடிக்கு ஏற்ற மண்",
+      "language": "ta",
+      "crop": "tomato",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "horticulture_tomato",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "தக்காளி சாகுபடிக்கு நல்ல வடிகால் வசதியுள்ள, அங்ககச் சத்து நிறைந்த வண்டல் அல்லது செம்மண் ஏற்றது. நிலம் தயாரிக்கும்போது நன்கு மக்கிய தொழுஉரம் இடுவது வேர் வளர்ச்சிக்கு உதவும்.",
+      "supportedClaims": [
+        { "claimId": "C-TOM-01-TA", "text": "தக்காளிக்கு நல்ல வடிகால் வசதியும் அங்ககச் சத்தும் கொண்ட மண் சிறந்தது." }
+      ]
+    },
+    {
+      "id": "TNAU-PROB-v1-p01-en",
+      "sourceId": "TNAU-SOIL-CONSTRAINTS",
+      "registryRef": 23,
+      "section": "Saline and Sodic Soil Constraints",
+      "heading": "Distinguishing Salinity, Sodicity, and High pH",
+      "language": "en",
+      "crop": "general",
+      "topic": "salinity_sodicity",
+      "region": "Tamil Nadu",
+      "applicableMethod": "reclamation_lab_required",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Saline soils have high soluble salts (elevated EC) and require drainage and leaching with good-quality water, whereas sodic soils have excess exchangeable sodium (high ESP/SAR). High soil pH alone cannot authorize gypsum application; laboratory gypsum requirement and ESP/EC testing must be completed before recommending chemical amendments.",
+      "supportedClaims": [
+        { "claimId": "C-PROB-01", "text": "High pH alone cannot authorize gypsum; laboratory sodicity (ESP/SAR) and gypsum requirement testing is needed first." },
+        { "claimId": "C-PROB-02", "text": "Saline soils (high EC) require drainage and salt leaching, distinct from sodic reclamation." }
+      ]
+    },
+    {
+      "id": "TNAU-PROB-v1-p01-ta",
+      "sourceId": "TNAU-SOIL-CONSTRAINTS",
+      "registryRef": 23,
+      "section": "உப்பு மற்றும் களர் மண் வேறுபாடு",
+      "heading": "அதிக pH மட்டும் ஜிப்சம் இடப் போதுமானதல்ல",
+      "language": "ta",
+      "crop": "general",
+      "topic": "salinity_sodicity",
+      "region": "Tamil Nadu",
+      "applicableMethod": "reclamation_lab_required",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "உப்பு மண்ணில் (அதிக EC) வடிகால் மற்றும் நல்ல நீரால் உப்பு வெளியேற்றம் அவசியம்; களர் மண்ணில் சோடியம் (ESP) அதிகமாக இருக்கும். மண் pH அதிகமாக இருப்பதை மட்டும் வைத்து ஜிப்சம் இடக் கூடாது; ஆய்வகத்தில் களர்/ஜிப்சம் தேவைப் பரிசோதனை செய்த பிறகே பரிந்துரைக்க வேண்டும்.",
+      "supportedClaims": [
+        { "claimId": "C-PROB-01-TA", "text": "அதிக pH-ஐ மட்டும் வைத்து ஜிப்சம் இடக் கூடாது; ஆய்வக ஜிப்சம் தேவைப் பரிசோதனை அவசியம்." }
+      ]
+    },
+    {
+      "id": "TNAU-PADDY-NUTR-v1-p01-en",
+      "sourceId": "TNAU-PADDY-NUTR",
+      "registryRef": 16,
+      "section": "Paddy Nutrient Management",
+      "heading": "Paddy Nitrogen Management & Leaf Colour Chart",
+      "language": "en",
+      "crop": "paddy",
+      "topic": "nitrogen",
+      "region": "Tamil Nadu",
+      "applicableMethod": "paddy_lcc",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "In lowland paddy, nitrogen should be applied in split doses matched to active tillering and panicle initiation rather than one heavy basal dose. Using a Leaf Colour Chart (LCC) helps synchronize top-dressing with actual crop leaf greenness and reduces nitrogen loss.",
+      "supportedClaims": [
+        { "claimId": "C-PAD-N-01", "text": "Split nitrogen application guided by growth stage or Leaf Colour Chart (LCC) is recommended for paddy." }
+      ]
+    },
+    {
+      "id": "TNAU-PADDY-NUTR-v1-p01-ta",
+      "sourceId": "TNAU-PADDY-NUTR",
+      "registryRef": 16,
+      "section": "நெல் ஊட்டச்சத்து மேலாண்மை",
+      "heading": "நெல் தழைச்சத்து பிரித்து இடுதல் & இலை வண்ண அட்டை",
+      "language": "ta",
+      "crop": "paddy",
+      "topic": "nitrogen",
+      "region": "Tamil Nadu",
+      "applicableMethod": "paddy_lcc",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "நெல் சாகுபடியில் தழைச்சத்தை ஒரே நேரத்தில் இடாமல் தூர்கட்டும் மற்றும் பூப்பிடிக்கும் நிலைகளில் பிரித்து இட வேண்டும். இலை வண்ண அட்டை (LCC) மூலம் பச்சையம் பார்த்து மேலுரம் இடுவது தழைச்சத்து விரயத்தைத் தடுக்கும்.",
+      "supportedClaims": [
+        { "claimId": "C-PAD-N-01-TA", "text": "நெல்லில் தழைச்சத்தை வளர்ச்சி நிலைக்கேற்ப பிரித்து அல்லது இலை வண்ண அட்டை (LCC) பார்த்து இடலாம்." }
+      ]
+    },
+    {
+      "id": "TNAU-PADDY-SEAS-v1-p01-en",
+      "sourceId": "TNAU-RICE-SEASONS",
+      "registryRef": 27,
+      "section": "Rice Seasons and Varieties",
+      "heading": "Paddy Season & District Suitability Context",
+      "language": "en",
+      "crop": "paddy",
+      "topic": "suitability",
+      "region": "Tamil Nadu",
+      "applicableMethod": "season_district",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Paddy cultivation suitability in Tamil Nadu depends on district, sowing season (Kuruvai, Samba, Thaladi, Navarai), irrigation water availability, and variety duration. A season match alone cannot confirm plot suitability without checking water availability and soil constraints.",
+      "supportedClaims": [
+        { "claimId": "C-PAD-S-01", "text": "Paddy suitability requires checking district, season, irrigation availability, and soil conditions together." }
+      ]
+    },
+    {
+      "id": "TNAU-PADDY-SEAS-v1-p01-ta",
+      "sourceId": "TNAU-RICE-SEASONS",
+      "registryRef": 27,
+      "section": "நெல் பருவங்கள் மற்றும் ரகங்கள்",
+      "heading": "நெல் சாகுபடி பருவம் மற்றும் மாவட்டத் தகுதி",
+      "language": "ta",
+      "crop": "paddy",
+      "topic": "suitability",
+      "region": "Tamil Nadu",
+      "applicableMethod": "season_district",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "தமிழ்நாட்டில் நெல் சாகுபடித் தகுதி மாவட்டம், பருவம் (குறுவை, சம்பா, தாளடி, நவரை), பாசன நீர் இருப்பு மற்றும் மண் தன்மையைப் பொறுத்தது. பருவம் பொருந்துவதால் மட்டும் முழுத் தகுதியை உறுதிப்படுத்த முடியாது.",
+      "supportedClaims": [
+        { "claimId": "C-PAD-S-01-TA", "text": "நெல் பயிரிட மாவட்டம், பருவம் மற்றும் பாசன நீர் விவரங்கள் தேவை." }
+      ]
+    },
+    {
+      "id": "TNAU-SAMP-v1-p01-en",
+      "sourceId": "TNAU-SAMPLING",
+      "registryRef": 10,
+      "section": "Soil Sampling Procedure",
+      "heading": "Composite Soil Sampling & Comparability",
+      "language": "en",
+      "crop": "general",
+      "topic": "sampling",
+      "region": "Tamil Nadu",
+      "applicableMethod": "lab_sampling",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Collect 8 to 10 zig-zag sub-samples at 15 cm depth per uniform plot, mix cleanly, and submit ~500 g with plot, depth, and date recorded. To evaluate whether soil improved over time, compare a second laboratory sample taken from the same plot, depth, and measurement method rather than inferring improvement from elapsed time or completed farm tasks.",
+      "supportedClaims": [
+        { "claimId": "C-SAMP-01", "text": "A completed activity proves work was recorded; verifying soil improvement requires a comparable second lab sample (same plot, depth, and method)." }
+      ]
+    },
+    {
+      "id": "TNAU-SAMP-v1-p01-ta",
+      "sourceId": "TNAU-SAMPLING",
+      "registryRef": 10,
+      "section": "மண் மாதிரி சேகரிக்கும் முறை",
+      "heading": "மண் மாதிரி எடுத்தல் & முன்னேற்ற ஒப்பீடு",
+      "language": "ta",
+      "crop": "general",
+      "topic": "sampling",
+      "region": "Tamil Nadu",
+      "applicableMethod": "lab_sampling",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "ஒரே வயலில் 8–10 இடங்களில் 15 செ.மீ ஆழத்தில் மண் மாதிரி எடுத்துக் கலந்து ஆய்வகத்தில் பரிசோதிக்க வேண்டும். மண் வளம் மேம்பட்டதா என்பதை உறுதிப்படுத்த, அதே வயல் மற்றும் ஆழத்தில் எடுக்கப்பட்ட இரண்டாவது ஆய்வக பரிசோதனை அவசியம்.",
+      "supportedClaims": [
+        { "claimId": "C-SAMP-01-TA", "text": "மண் மேம்பாட்டை உறுதிப்படுத்த அதே வயல் மற்றும் ஆழத்தில் எடுக்கப்பட்ட இரண்டாவது ஆய்வக பரிசோதனை தேவை." }
+      ]
+    },
+    {
+      "id": "ICAR-STCR-RICE-SODIC-01",
+      "sourceId": "ICAR-STCR-RICE-SODIC",
+      "registryRef": 13,
+      "section": "STCR-IPNS in Sodic Rice Soil",
+      "heading": "Sodic Rice Soil STCR Study (Rice Only)",
+      "language": "en",
+      "crop": "paddy",
+      "topic": "stcr_rice_sodic",
+      "region": "Tamil Nadu",
+      "applicableMethod": "sodic_rice_only",
+      "reviewState": "approved",
+      "permittedUse": "explanation",
+      "text": "Research on STCR-IPNS equations in sodic rice soil applies specifically to rice grown under sodic conditions in the studied region. These rice-specific STCR coefficients must never be transferred to tomato or non-rice crops.",
+      "supportedClaims": [
+        { "claimId": "C-STCR-RICE-01", "text": "Sodic rice STCR-IPNS coefficients apply strictly to rice and cannot be transferred to tomato." }
+      ]
+    },
+    {
+      "id": "TNAU-CHILLI-QUARANTINED-01",
+      "sourceId": "TNAU-CHILLI-QUARANTINED",
+      "registryRef": 14,
+      "section": "Quarantined Mismatch",
+      "heading": "Tomato (Quarantined Chilli Content)",
+      "language": "en",
+      "crop": "chilli",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "quarantined",
+      "reviewState": "quarantined",
+      "permittedUse": "rejection_test_only",
+      "text": "QUARANTINED TEST PASSAGE: Although the source page title mentions tomato, the body text describes chilli cultivation and must never be retrieved for tomato.",
+      "supportedClaims": []
+    },
+    {
+      "id": "TNAU-OC-DISPUTED-01",
+      "sourceId": "TNAU-SOIL-CHART",
+      "registryRef": 9,
+      "section": "Disputed Organic Carbon Band",
+      "heading": "Ambiguous TNAU Organic Carbon Threshold",
+      "language": "en",
+      "crop": "general",
+      "topic": "organic_carbon",
+      "region": "Tamil Nadu",
+      "applicableMethod": "quarantined",
+      "reviewState": "quarantined",
+      "permittedUse": "rejection_test_only",
+      "text": "QUARANTINED RULE PASSAGE: TNAU organic carbon table has an overlapping medium upper bound (7.5%) vs high (>0.75%). Disabled pending agronomist review.",
+      "supportedClaims": []
+    }
+  ]
+}

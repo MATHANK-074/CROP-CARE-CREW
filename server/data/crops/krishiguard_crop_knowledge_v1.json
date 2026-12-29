@@ -1,0 +1,758 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_status": "research_seed_requires_local_agronomist_validation",
+  "region": "Tamil Nadu, India",
+  "project": "KrishiGuard / SIH 26180",
+  "created_on": "2026-12-27",
+  "usage_rules": [
+    "Do not treat preferred climate values as absolute rejection boundaries.",
+    "Distinguish annual rainfall, seasonal rainfall, and total crop water need. Never compare them directly.",
+    "Crop duration is variety-specific and units are explicit.",
+    "District examples are not exhaustive or evidence of suitability on a particular farm.",
+    "Missing evidence is null; exclude it from scoring and report data coverage.",
+    "Never compare soil nutrient availability (mg/kg or kg/ha) with fertilizer application rate (kg/ha); use calibrated soil tests, STCR and verified local guidance.",
+    "Published fertilizer examples are informational only; do not issue automatic doses or sensor moisture thresholds from this dataset.",
+    "Verify local season, cultivar, soil drainage, water availability and forecast before recommending.",
+    "Conflicting sources require explicit context matching, not averaging.",
+    "No yield or economic guarantees."
+  ],
+  "sources": {
+    "TNAU_TURMERIC": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Turmeric cultivation",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_spice%20crops_turmeric.html",
+      "section": "Soil, season, crop stages, varieties",
+      "accessed_on": "2026-12-27"
+    },
+    "PPQS_TURMERIC": {
+      "publisher": "Government of India PPQS",
+      "title": "IPM Package of Practices for Turmeric",
+      "url": "https://ppqs.gov.in/sites/default/files/ipm_pop-turmeric.pdf#page=7",
+      "section": "Climatic and soil requirements, p.1",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_SUGARCANE": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Sugarcane crop production",
+      "url": "https://agritech.tnau.ac.in/agriculture/sugarcrops_sugarcane.html",
+      "section": "Season and planting; varietal characteristics",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_CANE_CLIMATE": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Sugarcane botany and climate",
+      "url": "https://agritech.tnau.ac.in/expert_system/sugar/botany&climate.html",
+      "section": "Rainfall and temperature",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_GROUNDNUT": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Groundnut production",
+      "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Oilseeds/oilseeds_groundnut01.html",
+      "section": "Season, varieties and crop duration",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_GROUNDNUT_ZONE": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Groundnut crop improvement",
+      "url": "https://agritech.tnau.ac.in/agriculture/Crop-improvement%20-1.html",
+      "section": "Climate, district seasons and varieties",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_RICE": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Rice season and varieties",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_rice.html",
+      "section": "Rice seasons and district/zone variety table",
+      "accessed_on": "2026-12-27"
+    },
+    "CPG_RICE": {
+      "publisher": "Tamil Nadu Agricultural University / Directorate of Agriculture",
+      "title": "Crop Production Guide 2020 – Rice",
+      "url": "https://agritech.tnau.ac.in/pdf/AGRICULTURE.pdf#page=13",
+      "section": "Rice climate requirements",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_MAIZE": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Maize production",
+      "url": "https://agritech.tnau.ac.in/CropProduction/Millets/millets_maize.html",
+      "section": "Varieties and duration (grain maize only)",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_MAIZE_ZONE": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Maize season and varieties",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_maize_season_varieties.html",
+      "section": "Agroecological zones",
+      "accessed_on": "2026-12-27"
+    },
+    "CPG_MAIZE": {
+      "publisher": "Tamil Nadu Agricultural University / Directorate of Agriculture",
+      "title": "Crop Production Guide 2020 – Maize",
+      "url": "https://agritech.tnau.ac.in/pdf/AGRICULTURE.pdf#page=115",
+      "section": "Climate requirements",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_SORGHUM": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Sorghum production",
+      "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Millets/millets_sorghum.html",
+      "section": "Season and varieties, rainfed and irrigated",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_PEARL": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Pearl millet production",
+      "url": "https://agritech.tnau.ac.in/agriculture/millets_cumbu.html",
+      "section": "Seasons and varietal characteristics",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_RAGI": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Finger millet season and varieties",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_ragi.html",
+      "section": "Season and variety",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_SAMAI": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Little millet production",
+      "url": "https://agritech.tnau.ac.in/agriculture/minormillets_samai.html",
+      "section": "Districts, season and varieties",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_THINAI": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Foxtail millet production",
+      "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Millets/minormillets_tenai.html",
+      "section": "Season and varieties",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_VARAGU": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Kodo millet production",
+      "url": "https://agritech.tnau.ac.in/agriculture/CropProduction/Millets/minormillets_varagu.html",
+      "section": "Season and varieties",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_BARNYARD": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Barnyard millet season and varieties",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_seasonandvarieties_kudiraivali.html",
+      "section": "Districts, sowing and CO 1 duration",
+      "accessed_on": "2026-12-27"
+    },
+    "IIMR_PEARL": {
+      "publisher": "ICAR-IIMR",
+      "title": "Millets Chalisa – Pearl millet",
+      "url": "https://www.millets.res.in/farmer/2025/Millets_chalisa/English/1Millets_chalisa_pearl_millet.pdf#page=2",
+      "section": "Climate and soils",
+      "accessed_on": "2026-12-27"
+    },
+    "IIMR_GAP": {
+      "publisher": "ICAR-IIMR",
+      "title": "Good Agricultural Practices Manual for Sustainable Millets Production",
+      "url": "https://www.millets.res.in/pub/2026/GAP-English.pdf",
+      "section": "Chapters on sorghum, finger, foxtail, little, kodo and barnyard millet",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_SURFACE_WATER": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Surface irrigation water requirement",
+      "url": "https://agritech.tnau.ac.in/agricultural_engineering/agriengg_swc_microirri_ferti_wmt_nonrice.html",
+      "section": "Average water requirement under surface irrigation",
+      "accessed_on": "2026-12-27"
+    },
+    "TNAU_PADDY_WATER": {
+      "publisher": "Tamil Nadu Agricultural University",
+      "title": "Paddy water management",
+      "url": "https://agritech.tnau.ac.in/expert_system/paddy/cultivationpractices3.html",
+      "section": "Water requirements by cultivation method",
+      "accessed_on": "2026-12-27"
+    }
+  },
+  "crops": [
+    {
+      "crop_id": "turmeric",
+      "name": { "en": "Turmeric", "ta": "மஞ்சள்" },
+      "scientific_name": "Curcuma longa",
+      "category": "spice",
+      "sowing_windows": [
+        {
+          "months": [5, 6],
+          "water_regime": "rainfed_or_irrigated",
+          "scope": "Tamil Nadu; confirm district and variety",
+          "source_ids": ["TNAU_TURMERIC"]
+        }
+      ],
+      "varieties": [],
+      "temperature_c": {
+        "value": { "min": 20, "max": 35, "unit": "°C" },
+        "source_ids": ["PPQS_TURMERIC"],
+        "context": "Suitable climate"
+      },
+      "rainfall_mm": {
+        "value": { "min": 1500, "max": null, "unit": "mm", "period": "annual" },
+        "source_ids": ["PPQS_TURMERIC"],
+        "context": "Reported suitable rainfall; irrigated production possible."
+      },
+      "soil_ph": {
+        "value": { "min": 4.5, "max": 7.5, "unit": "pH" },
+        "source_ids": ["PPQS_TURMERIC"],
+        "context": null
+      },
+      "soil_preference": {
+        "value": ["well-drained red loam", "sandy loam", "clay loam"],
+        "source_ids": ["TNAU_TURMERIC", "PPQS_TURMERIC"],
+        "context": null
+      },
+      "surface_or_crop_water_requirement_mm": {
+        "value": null,
+        "source_ids": [],
+        "context": "Not established in this dataset; do not infer or score as zero."
+      },
+      "risk_factors": {
+        "value": ["waterlogging", "alkalinity"],
+        "source_ids": ["PPQS_TURMERIC"],
+        "context": null
+      },
+      "documented_district_examples": {
+        "value": ["Karur", "Erode", "Salem", "Coimbatore"],
+        "source_ids": ["TNAU_TURMERIC"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "reference_crop_duration": {
+        "value": { "value": 270, "unit": "days" },
+        "source_ids": ["TNAU_TURMERIC"],
+        "context": "Duration of published fertigation schedule, not a universal harvest date."
+      },
+      "variety_examples": {
+        "value": ["CO 1", "BSR 1", "BSR 2", "Erode local", "Salem local"],
+        "source_ids": ["TNAU_TURMERIC"],
+        "context": null
+      }
+    },
+    {
+      "crop_id": "sugarcane",
+      "name": { "en": "Sugarcane", "ta": "கரும்பு" },
+      "scientific_name": "Saccharum officinarum",
+      "category": "sugar",
+      "sowing_windows": [
+        {
+          "months": [12, 1, 2, 3, 4, 5],
+          "water_regime": "unspecified",
+          "scope": "Tamil Nadu; confirm district and variety",
+          "source_ids": ["TNAU_SUGARCANE"]
+        },
+        {
+          "months": [6, 7],
+          "water_regime": "unspecified",
+          "scope": "Special planting season in parts of Karur, Tiruchirappalli, Perambalur, Salem, Namakkal and Coimbatore",
+          "source_ids": ["TNAU_SUGARCANE"]
+        }
+      ],
+      "varieties": [
+        { "name": "CO 86032", "duration": { "min": 10, "max": 12, "unit": "months" }, "source_ids": ["TNAU_SUGARCANE"] },
+        { "name": "CO 419", "duration": { "min": 12, "max": 12, "unit": "months" }, "source_ids": ["TNAU_SUGARCANE"] }
+      ],
+      "temperature_c": {
+        "value": { "min": 27, "max": 33, "unit": "°C" },
+        "source_ids": ["TNAU_CANE_CLIMATE"],
+        "context": "Germination optimum only"
+      },
+      "rainfall_mm": {
+        "value": { "min": 1100, "max": 1500, "unit": "mm", "period": "total rainfall; source does not explicitly label period" },
+        "source_ids": ["TNAU_CANE_CLIMATE"],
+        "context": "Distribution is important."
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "surface_or_crop_water_requirement_mm": {
+        "value": 2000,
+        "source_ids": ["TNAU_SURFACE_WATER"],
+        "context": "Average surface irrigation reference, not a minimum rainfall threshold or a farm-specific prescription."
+      },
+      "risk_factors": {
+        "value": ["poor moisture availability during vegetative growth", "excess rainfall and lodging"],
+        "source_ids": ["TNAU_CANE_CLIMATE"],
+        "context": null
+      },
+      "documented_district_examples": {
+        "value": ["Karur", "Tiruchirappalli", "Perambalur", "Salem", "Namakkal", "Coimbatore"],
+        "source_ids": ["TNAU_SUGARCANE"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    },
+    {
+      "crop_id": "groundnut",
+      "name": { "en": "Groundnut", "ta": "நிலக்கடலை" },
+      "scientific_name": "Arachis hypogaea",
+      "category": "oilseed",
+      "sowing_windows": [
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Western zone including Karur and Erode", "source_ids": ["TNAU_GROUNDNUT_ZONE"] },
+        { "months": [12, 1], "water_regime": "irrigated", "scope": "Western zone including Karur and Erode", "source_ids": ["TNAU_GROUNDNUT_ZONE"] },
+        { "months": [7, 8], "water_regime": "rainfed", "scope": "Districts and varieties per source", "source_ids": ["TNAU_GROUNDNUT"] }
+      ],
+      "varieties": [],
+      "temperature_c": {
+        "value": { "min": 25, "max": 35, "unit": "°C" },
+        "source_ids": ["TNAU_GROUNDNUT_ZONE"],
+        "context": "Optimum temperature"
+      },
+      "rainfall_mm": {
+        "value": { "min": 500, "max": 700, "unit": "mm", "period": "unspecified" },
+        "source_ids": ["TNAU_GROUNDNUT_ZONE"],
+        "context": null
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "surface_or_crop_water_requirement_mm": {
+        "value": 450,
+        "source_ids": ["TNAU_SURFACE_WATER"],
+        "context": "Average surface irrigation reference, not a minimum rainfall threshold or a farm-specific prescription."
+      },
+      "risk_factors": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "documented_district_examples": {
+        "value": ["Karur", "Erode", "Coimbatore", "Tiruppur"],
+        "source_ids": ["TNAU_GROUNDNUT_ZONE"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "reference_crop_duration": {
+        "value": { "min": 90, "max": 130, "unit": "days" },
+        "source_ids": ["TNAU_GROUNDNUT"],
+        "context": "Range across examples in varietal table; select named variety before estimating harvest."
+      },
+      "variety_examples": {
+        "value": ["TMVGn 13", "CO 7", "VRI 8", "BSR 2"],
+        "source_ids": ["TNAU_GROUNDNUT_ZONE"],
+        "context": null
+      }
+    },
+    {
+      "crop_id": "rice",
+      "name": { "en": "Rice / Paddy", "ta": "நெல்" },
+      "scientific_name": "Oryza sativa",
+      "category": "cereal",
+      "sowing_windows": [
+        { "months": [12, 1], "water_regime": "unspecified", "scope": "Navarai in listed districts including Karur and Erode", "source_ids": ["TNAU_RICE"], "season_name": "Navarai", "duration_days": { "max_exclusive": 120 } },
+        { "months": [6, 7], "water_regime": "unspecified", "scope": "Kuruvai in listed districts including Karur and Erode", "source_ids": ["TNAU_RICE"], "season_name": "Kuruvai", "duration_days": { "max_exclusive": 120 } },
+        { "months": [8], "water_regime": "unspecified", "scope": "Samba in listed delta and other districts", "source_ids": ["TNAU_RICE"], "season_name": "Samba", "duration_days": { "min_exclusive": 145 } },
+        { "months": [9, 10], "water_regime": "unspecified", "scope": "Rice growing districts", "source_ids": ["TNAU_RICE"], "season_name": "Late Samba / Thaladi / Pishanam", "duration_days": { "min": 130, "max": 135 } }
+      ],
+      "varieties": [],
+      "temperature_c": {
+        "value": { "min": 30, "max": 32, "unit": "°C" },
+        "source_ids": ["CPG_RICE"],
+        "context": "General optimum; reproductive stage temperatures differ"
+      },
+      "rainfall_mm": {
+        "value": { "min": 1000, "max": 4500, "unit": "mm", "period": "unspecified" },
+        "source_ids": ["CPG_RICE"],
+        "context": null
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "surface_or_crop_water_requirement_mm": {
+        "value": { "min": 1100, "max": 1250, "unit": "mm" },
+        "source_ids": ["TNAU_PADDY_WATER"],
+        "context": "General crop water reference; SRI differs; includes effects of cultivation and soil."
+      },
+      "risk_factors": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "documented_district_examples": {
+        "value": ["Karur", "Erode", "Thanjavur", "Tiruvarur"],
+        "source_ids": ["TNAU_RICE"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "variety_examples": {
+        "value": ["ADT 53", "CO 51", "ADT 43", "CR 1009 Sub1"],
+        "source_ids": ["TNAU_RICE"],
+        "context": "Different seasons; check district/season before recommending."
+      }
+    },
+    {
+      "crop_id": "maize",
+      "name": { "en": "Maize", "ta": "மக்காச்சோளம்" },
+      "scientific_name": "Zea mays",
+      "category": "cereal",
+      "sowing_windows": [
+        { "months": [6, 7], "water_regime": "unspecified", "scope": "Western zone including Karur and Erode", "source_ids": ["TNAU_MAIZE_ZONE"] },
+        { "months": [9, 10], "water_regime": "unspecified", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_MAIZE"] },
+        { "months": [1, 2], "water_regime": "unspecified", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_MAIZE"] }
+      ],
+      "varieties": [
+        { "name": "CO 1", "duration": { "min": 105, "max": 110, "unit": "days" }, "source_ids": ["TNAU_MAIZE"] },
+        { "name": "COH (M) 4", "duration": { "min": 90, "max": 95, "unit": "days" }, "source_ids": ["TNAU_MAIZE"] }
+      ],
+      "temperature_c": {
+        "value": { "min": 21, "max": 32, "unit": "°C" },
+        "source_ids": ["CPG_MAIZE"],
+        "context": "General optimum range; germination and growth differ"
+      },
+      "rainfall_mm": {
+        "value": { "min": 500, "max": 750, "unit": "mm", "period": "unspecified" },
+        "source_ids": ["CPG_MAIZE"],
+        "context": null
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "surface_or_crop_water_requirement_mm": {
+        "value": 400,
+        "source_ids": ["TNAU_SURFACE_WATER"],
+        "context": "Average surface irrigation reference, not a minimum rainfall threshold or a farm-specific prescription."
+      },
+      "risk_factors": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "documented_district_examples": {
+        "value": ["Karur", "Erode", "Coimbatore", "Tiruppur", "Dindigul"],
+        "source_ids": ["TNAU_MAIZE_ZONE"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    },
+    {
+      "crop_id": "sorghum",
+      "name": { "en": "Sorghum", "ta": "சோளம்" },
+      "scientific_name": "Sorghum bicolor",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [1, 2], "water_regime": "irrigated", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_SORGHUM"] },
+        { "months": [4, 5], "water_regime": "irrigated", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_SORGHUM"] },
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_SORGHUM"] },
+        { "months": [9, 10], "water_regime": "rainfed", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_SORGHUM"] }
+      ],
+      "varieties": [],
+      "temperature_c": {
+        "value": { "min": 26, "max": 30, "unit": "°C" },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Growth optimum"
+      },
+      "rainfall_mm": {
+        "value": { "min": 400, "max": 1000, "unit": "mm", "period": "seasonal" },
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": {
+        "value": ["red soil (Alfisol)", "black soil (Vertisol)"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "surface_or_crop_water_requirement_mm": {
+        "value": 400,
+        "source_ids": ["TNAU_SURFACE_WATER"],
+        "context": "Average surface irrigation reference, not a minimum rainfall threshold or a farm-specific prescription."
+      },
+      "risk_factors": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "documented_district_examples": {
+        "value": ["Karur", "Erode", "Coimbatore", "Tiruchirappalli"],
+        "source_ids": ["TNAU_SORGHUM"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": {
+        "value": [
+          { "water_regime": "irrigated", "N_kg_ha": 90, "P2O5_kg_ha": 45, "K2O_kg_ha": 45 },
+          { "water_regime": "rainfed", "N_kg_ha": 40, "P2O5_kg_ha": 20, "K2O_kg_ha": 0 }
+        ],
+        "source_ids": ["TNAU_SORGHUM"],
+        "context": "Published blanket examples; rainfed context includes compost management. Not soil available NPK or individualized prescription."
+      },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "reference_crop_duration": {
+        "value": { "min": 100, "max": 110, "unit": "days" },
+        "source_ids": ["TNAU_SORGHUM"],
+        "context": "Selected varietal examples."
+      },
+      "variety_examples": {
+        "value": ["CO 26", "CO (S) 28", "BSR 1"],
+        "source_ids": ["TNAU_SORGHUM"],
+        "context": null
+      }
+    },
+    {
+      "crop_id": "pearl_millet",
+      "name": { "en": "Pearl millet", "ta": "கம்பு" },
+      "scientific_name": "Cenchrus americanus (syn. Pennisetum glaucum)",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [1, 2], "water_regime": "irrigated", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_PEARL"] },
+        { "months": [3, 4], "water_regime": "irrigated", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_PEARL"] },
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_PEARL"] },
+        { "months": [9, 10], "water_regime": "rainfed", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_PEARL"] }
+      ],
+      "varieties": [
+        { "name": "CO 7", "duration": { "min": 90, "max": 100, "unit": "days" }, "source_ids": ["TNAU_PEARL"] },
+        { "name": "CO (Cu) 9", "duration": { "min": 80, "max": 85, "unit": "days" }, "source_ids": ["TNAU_PEARL"] },
+        { "name": "ICMV 221", "duration": { "min": 75, "max": 80, "unit": "days" }, "source_ids": ["TNAU_PEARL"] }
+      ],
+      "temperature_c": {
+        "value": { "min": 20, "max": 28, "unit": "°C" },
+        "source_ids": ["IIMR_PEARL"],
+        "context": "Growth optimum"
+      },
+      "rainfall_mm": {
+        "value": { "min": 350, "max": 500, "unit": "mm", "period": "unspecified" },
+        "source_ids": ["IIMR_PEARL"],
+        "context": "Optimum rainfall reference"
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": {
+        "value": ["black cotton soil", "sandy soil", "alluvial soil; well drained"],
+        "source_ids": ["IIMR_PEARL"],
+        "context": null
+      },
+      "surface_or_crop_water_requirement_mm": {
+        "value": 400,
+        "source_ids": ["TNAU_SURFACE_WATER"],
+        "context": "Average surface irrigation reference, not a minimum rainfall threshold or a farm-specific prescription."
+      },
+      "risk_factors": {
+        "value": ["waterlogging", "acidic soils"],
+        "source_ids": ["IIMR_PEARL"],
+        "context": null
+      },
+      "documented_district_examples": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    },
+    {
+      "crop_id": "finger_millet",
+      "name": { "en": "Finger millet / Ragi", "ta": "கேழ்வரகு / ராகி" },
+      "scientific_name": "Eleusine coracana",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [12, 1], "water_regime": "irrigated", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_RAGI"] },
+        { "months": [4, 5], "water_regime": "irrigated", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_RAGI"] },
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_RAGI"] },
+        { "months": [9, 10], "water_regime": "rainfed", "scope": "Tamil Nadu; confirm district and variety", "source_ids": ["TNAU_RAGI"] }
+      ],
+      "varieties": [
+        { "name": "CO (Ra) 14", "duration": { "min": 105, "max": 110, "unit": "days" }, "source_ids": ["TNAU_RAGI"] }
+      ],
+      "temperature_c": {
+        "value": { "min": 26, "max": 29, "unit": "°C" },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Optimum growth"
+      },
+      "rainfall_mm": {
+        "value": { "min": null, "max": null, "typical": 1000, "unit": "mm", "period": "unspecified" },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Approximate rainfall preference; not a lower limit"
+      },
+      "soil_ph": {
+        "value": { "min": 4.5, "max": 7.5, "unit": "pH" },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Reported ability to perform on marginal lands within this range"
+      },
+      "soil_preference": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "surface_or_crop_water_requirement_mm": {
+        "value": 400,
+        "source_ids": ["TNAU_SURFACE_WATER"],
+        "context": "Average surface irrigation reference, not a minimum rainfall threshold or a farm-specific prescription."
+      },
+      "risk_factors": {
+        "value": ["frost", "cool growing conditions"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "documented_district_examples": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    },
+    {
+      "crop_id": "little_millet",
+      "name": { "en": "Little millet", "ta": "சாமை" },
+      "scientific_name": "Panicum sumatrense",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Hill slopes of Erode and Coimbatore", "source_ids": ["TNAU_SAMAI"] },
+        { "months": [7, 8], "water_regime": "rainfed", "scope": "Dharmapuri", "source_ids": ["TNAU_SAMAI"] },
+        { "months": [9, 10], "water_regime": "rainfed", "scope": "Relevant listed growing districts; verify locality", "source_ids": ["TNAU_SAMAI"] }
+      ],
+      "varieties": [
+        { "name": "CO 3", "duration": { "min": 80, "max": 85, "unit": "days" }, "source_ids": ["TNAU_SAMAI"] },
+        { "name": "CO (Samai) 4", "duration": { "min": 75, "max": 80, "unit": "days" }, "source_ids": ["TNAU_SAMAI"] },
+        { "name": "Paiyur 1", "duration": { "min": 105, "max": 110, "unit": "days" }, "source_ids": ["TNAU_SAMAI"] },
+        { "name": "Paiyur 2", "duration": { "min": 85, "max": 85, "unit": "days" }, "source_ids": ["TNAU_SAMAI"] }
+      ],
+      "temperature_c": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "rainfall_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": {
+        "value": ["deep fertile loam preferred; wider soil adaptability"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "surface_or_crop_water_requirement_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "risk_factors": {
+        "value": ["moisture conservation needed for rainfed yield stability"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "documented_district_examples": {
+        "value": ["Erode", "Coimbatore", "Dharmapuri", "Salem", "Namakkal"],
+        "source_ids": ["TNAU_SAMAI"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    },
+    {
+      "crop_id": "foxtail_millet",
+      "name": { "en": "Foxtail millet", "ta": "தினை" },
+      "scientific_name": "Setaria italica",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Hill slopes of Erode and Coimbatore", "source_ids": ["TNAU_THINAI"] },
+        { "months": [9, 10], "water_regime": "rainfed", "scope": "Coimbatore and southern districts", "source_ids": ["TNAU_THINAI"] },
+        { "months": [2, 3], "water_regime": "irrigated", "scope": "Listed growing areas; verify locality", "source_ids": ["TNAU_THINAI"] },
+        { "months": [9, 10], "water_regime": "irrigated", "scope": "Listed growing areas; verify locality", "source_ids": ["TNAU_THINAI"] }
+      ],
+      "varieties": [
+        { "name": "CO 6", "duration": { "min": 85, "max": 90, "unit": "days" }, "source_ids": ["TNAU_THINAI"] },
+        { "name": "CO (Te) 7", "duration": { "min": 80, "max": 85, "unit": "days" }, "source_ids": ["TNAU_THINAI"] }
+      ],
+      "temperature_c": {
+        "value": { "min": 16, "max": 26, "unit": "°C" },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Preferred temperature; tolerance extends beyond optimum"
+      },
+      "rainfall_mm": {
+        "value": { "min": 500, "max": 750, "unit": "mm", "period": "unspecified" },
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": {
+        "value": ["sandy to heavy clay soils; avoid saline soils"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "surface_or_crop_water_requirement_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "risk_factors": {
+        "value": ["salinity", "prolonged dry spells before heading"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "documented_district_examples": {
+        "value": ["Karur", "Erode", "Coimbatore", "Dharmapuri"],
+        "source_ids": ["TNAU_THINAI"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": {
+        "value": { "N_kg_ha": 40, "P2O5_kg_ha": 20, "K2O_kg_ha": null },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Tamil Nadu entry in table 26; K not specified in this table. Other management packages differ; soil-test-based advice takes priority."
+      },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "conflicting_season_evidence": {
+        "value": { "rainfed_months": [8, 9], "kharif_irrigated_months": [6, 7], "summer_irrigated_months": [1] },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Broader Tamil Nadu guidance differs from locality-specific TNAU windows; do not merge unconditionally."
+      }
+    },
+    {
+      "crop_id": "kodo_millet",
+      "name": { "en": "Kodo millet", "ta": "வரகு" },
+      "scientific_name": "Paspalum scrobiculatum",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [6, 7], "water_regime": "rainfed", "scope": "Listed growing districts; confirm locality", "source_ids": ["TNAU_VARAGU"] },
+        { "months": [7, 8], "water_regime": "rainfed", "scope": "Listed growing districts; confirm locality", "source_ids": ["TNAU_VARAGU"] }
+      ],
+      "varieties": [
+        { "name": "CO 3", "duration": { "min": 120, "max": 120, "unit": "days" }, "source_ids": ["TNAU_VARAGU"] }
+      ],
+      "temperature_c": {
+        "value": { "min": 25, "max": 35, "unit": "°C" },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Preferred growth temperature"
+      },
+      "rainfall_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": {
+        "value": ["well-drained deep fertile loam preferred; also grows in gravelly and stony soils"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "surface_or_crop_water_requirement_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "risk_factors": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "documented_district_examples": {
+        "value": ["Karur", "Salem", "Namakkal", "Tiruchirappalli"],
+        "source_ids": ["TNAU_VARAGU"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    },
+    {
+      "crop_id": "barnyard_millet",
+      "name": { "en": "Barnyard millet", "ta": "குதிரைவாலி" },
+      "scientific_name": "Echinochloa frumentacea",
+      "category": "millet",
+      "sowing_windows": [
+        { "months": [9, 10], "water_regime": "rainfed", "scope": "Listed growing districts; confirm locality", "source_ids": ["TNAU_BARNYARD"] },
+        { "months": [2, 3], "water_regime": "irrigated", "scope": "Listed growing districts; confirm locality", "source_ids": ["TNAU_BARNYARD"] }
+      ],
+      "varieties": [
+        { "name": "CO 1", "duration": { "min": 75, "max": 75, "unit": "days" }, "source_ids": ["TNAU_BARNYARD"] }
+      ],
+      "temperature_c": {
+        "value": {
+          "day": { "min": 27, "max": 33, "unit": "°C" },
+          "night": { "min": 15, "max": 22, "unit": "°C" }
+        },
+        "source_ids": ["IIMR_GAP"],
+        "context": "Indian barnyard millet optimum; preserve day/night distinction"
+      },
+      "rainfall_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_ph": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_preference": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "surface_or_crop_water_requirement_mm": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "risk_factors": {
+        "value": ["low day and night temperatures", "salinity; tolerance varies by cultivar"],
+        "source_ids": ["IIMR_GAP"],
+        "context": null
+      },
+      "documented_district_examples": {
+        "value": ["Karur", "Coimbatore", "Salem", "Namakkal", "Tiruchirappalli"],
+        "source_ids": ["TNAU_BARNYARD"],
+        "context": null
+      },
+      "soil_available_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "fertilizer_dose_npk": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "relative_humidity_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." },
+      "soil_moisture_sensor_threshold_percent": { "value": null, "source_ids": [], "context": "Not established in this dataset; do not infer or score as zero." }
+    }
+  ]
+}

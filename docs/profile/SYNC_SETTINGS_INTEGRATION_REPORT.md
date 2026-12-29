@@ -1,0 +1,17 @@
+# KrishiGuard — Sync Settings Integration Report
+
+## 1. Circular Dependency Resolution
+- Extracted `PASSPORT_CACHE_PREFIX`, `inFlightPassportRequests`, and `invalidateFarmPassportCache` into [farmPassportCache.ts](file:///e:/CROP-CARE-CREW/mobile%20app/services/sync/farmPassportCache.ts), eliminating the `farmModulesService.ts` <-> `farmOutboxService.ts` require cycle while preserving all existing exports.
+
+## 2. Wi-Fi-Only Feature Removal
+- Removed `wifiOnlyMediaUploads` and `waiting_for_wifi` from [syncSettingsService.ts](file:///e:/CROP-CARE-CREW/mobile%20app/services/syncSettingsService.ts), [sync-settings.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/profile/sync-settings.tsx), [sync-pending.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/profile/sync-pending.tsx), and [translations.ts](file:///e:/CROP-CARE-CREW/mobile%20app/locales/translations.ts).
+- All sync triggers (manual, automatic, reconnection, background) and media uploads work equally over mobile data and Wi-Fi.
+
+## 3. Central Sync Coordinator, Background Task & Context
+- **[syncCoordinator.ts](file:///e:/CROP-CARE-CREW/mobile%20app/services/sync/syncCoordinator.ts)**: Coordinates existing workers (`flushFarmOutbox`, `flushPendingFarmPreferences`, `flushPendingNotificationSync`, `synchronizePendingUnitsFormatPreferences`, `synchronizePendingSyncPreferences`, `flushPendingStockAdditions`, `flushPendingFeedAdjustments`, `flushPendingMilkProductionQueue`, `flushPendingDairyFinanceOps`) in dependency-safe order under an in-memory + durable `AsyncStorage` claim lock (`90s` stale recovery), recording durable `SyncHistoryItem` events and `lastSuccessfulSyncAt`.
+- **[backgroundSyncTask.ts](file:///e:/CROP-CARE-CREW/mobile%20app/services/sync/backgroundSyncTask.ts)**: Registers `KRISHIGUARD_BACKGROUND_SYNC_TASK` via `expo-task-manager` / `expo-background-task` on native when `authenticated && automaticSyncEnabled && backgroundSyncEnabled` (respecting `preferredSyncIntervalMinutes` as minimum interval, never requiring Wi-Fi), and unregisters on disable/logout. On web, gracefully no-ops.
+- **[SyncContext.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/context/SyncContext.tsx)** (mounted in [_layout.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/_layout.tsx)): Subscribes to debounced network reconnection (`1500ms`) and `AppState` foreground resume, exposes reactive status (`idle | synced | pending | syncing | offline | failed | needs_attention | unavailable`), counts, `syncNow()`, `retryOperation()`, `retryAllEligible()`, `savePreferences()`, and `resetPreferences()`.
+
+## 4. Screen & Home Header Integration
+- **[home.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/home.tsx)**: Home header sync pill consumes `useSync()` and navigates to `/profile/sync-settings`. Never displays `All Synced` when pending/failed/conflict items exist or offline.
+- **[sync-settings.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/profile/sync-settings.tsx)**, **[sync-pending.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/profile/sync-pending.tsx)**, **[sync-history.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/profile/sync-history.tsx)**, **[sync-failed.tsx](file:///e:/CROP-CARE-CREW/mobile%20app/app/profile/sync-failed.tsx)**: Connected to `useSync()` for live counts, manual `Sync Now`, real 24h synced count, real retry/retry-all for eligible network failures, durable history with `useUnitsFormat()` date/time formatting, and source module navigation.

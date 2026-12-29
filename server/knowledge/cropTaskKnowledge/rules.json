@@ -1,0 +1,569 @@
+[
+  {
+    "ruleId": "review-TOM-IRR-001",
+    "candidateRuleId": "TOM-IRR-001",
+    "ruleVersion": "0.2.0",
+    "kind": "cultivation",
+    "cropId": "tomato",
+    "subtype": null,
+    "varieties": [
+      "COTH 1",
+      "COTH 2"
+    ],
+    "methods": [
+      "transplanting"
+    ],
+    "stages": [
+      "establishment"
+    ],
+    "conditionIds": [],
+    "scope": "COTH 1 or COTH 2, furrow transplant, third day counting unresolved",
+    "triggerEvents": [
+      "CROP_STAGE_UPDATED"
+    ],
+    "requiredEvidence": [
+      "crop.transplantDate",
+      "field.moisture"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "crop.transplantDate",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "field.moisture",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_MANUAL_OBSERVATION"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Review transplant date and field moisture.",
+      "ta": "நடவு தேதியையும் மண் ஈரப்பதத்தையும் சரிபார்க்கவும்."
+    },
+    "sourceIds": [
+      "TNAU-TOM-02"
+    ],
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "3_days_after_transplanting"
+  },
+  {
+    "ruleId": "review-ONI-IRR-001",
+    "candidateRuleId": "ONI-IRR-001",
+    "ruleVersion": "0.2.0",
+    "kind": "cultivation",
+    "cropId": "onion",
+    "subtype": "small_aggregatum_onion",
+    "varieties": [],
+    "methods": [
+      "transplanting"
+    ],
+    "stages": [
+      "establishment"
+    ],
+    "conditionIds": [],
+    "scope": "Seedling planting only, third day counting unresolved. Exclude fertigation and unknown methods pending review",
+    "triggerEvents": [
+      "CROP_STAGE_UPDATED"
+    ],
+    "requiredEvidence": [
+      "crop.transplantDate",
+      "crop.subtype",
+      "crop.method",
+      "field.moisture"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "crop.transplantDate",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "crop.subtype",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "crop.method",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "field.moisture",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_MANUAL_OBSERVATION"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Check small onion seedling establishment and moisture.",
+      "ta": "சின்ன வெங்காய நாற்று நிலை மற்றும் ஈரப்பதத்தைச் சரிபார்க்கவும்."
+    },
+    "sourceIds": [
+      "TNAU-ONI-01"
+    ],
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "3_days_after_planting"
+  },
+  {
+    "ruleId": "review-ONI-HAR-001",
+    "candidateRuleId": "ONI-HAR-001",
+    "ruleVersion": "0.2.0",
+    "kind": "cultivation",
+    "cropId": "onion",
+    "subtype": "small_aggregatum_onion",
+    "varieties": [],
+    "methods": [
+      "transplanting"
+    ],
+    "stages": [
+      "pre_harvest"
+    ],
+    "conditionIds": [],
+    "scope": "Requires reliable harvest date. Exclude fertigation and unknown methods pending review",
+    "triggerEvents": [
+      "HARVEST_ESTIMATE_UPDATED"
+    ],
+    "requiredEvidence": [
+      "crop.harvestEstimate",
+      "crop.subtype",
+      "crop.method"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "crop.harvestEstimate",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "crop.subtype",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "crop.method",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_MANUAL_OBSERVATION"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Review small onion harvest timing before any irrigation decision.",
+      "ta": "பாசன முடிவுக்கு முன் சின்ன வெங்காய அறுவடை நேரத்தைச் சரிபார்க்கவும்."
+    },
+    "sourceIds": [
+      "TNAU-ONI-01"
+    ],
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "10_days_before_harvest"
+  },
+  {
+    "ruleId": "review-CAR-NUT-001",
+    "candidateRuleId": "CAR-NUT-001",
+    "ruleVersion": "0.2.0",
+    "kind": "cultivation",
+    "cropId": "carrot",
+    "subtype": null,
+    "varieties": [],
+    "methods": [
+      "direct_sowing"
+    ],
+    "stages": [],
+    "conditionIds": [],
+    "scope": "After 45 days from sowing, exact day and stage unresolved. No prescription.",
+    "triggerEvents": [
+      "SOIL_REPORT_UPDATED"
+    ],
+    "requiredEvidence": [
+      "crop.plantingDate",
+      "soil.report"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "crop.plantingDate",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "soil.report",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_EXPERT_REVIEW"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Review sowing history with a nutrient specialist.",
+      "ta": "விதைப்பு விவரங்களை ஊட்டச்சத்து நிபுணருடன் ஆய்வு செய்யவும்."
+    },
+    "sourceIds": [
+      "TNAU-CAR-01"
+    ],
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "45_days_after_sowing"
+  },
+  {
+    "ruleId": "review-TOM-ADP-001",
+    "candidateRuleId": "TOM-ADP-001",
+    "ruleVersion": "0.2.0",
+    "kind": "adaptive",
+    "cropId": "tomato",
+    "subtype": null,
+    "varieties": [],
+    "methods": [
+      "transplanting"
+    ],
+    "stages": [
+      "flowering"
+    ],
+    "conditionIds": [],
+    "scope": "Cracking prevention trigger unconfirmed, original citation inaccessible",
+    "triggerEvents": [
+      "FIELD_INSPECTED"
+    ],
+    "requiredEvidence": [
+      "history.irrigation"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "history.irrigation",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_EXPERT_REVIEW"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Request review of watering records and observed stage.",
+      "ta": "பாசனப் பதிவுகளையும் பயிர் நிலையையும் ஆய்வு செய்யக் கோரவும்."
+    },
+    "sourceIds": [
+      "TNAU-TOM-01"
+    ],
+    "evidenceStatus": "UNVERIFIED",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "irregular_watering_during_flowering_or_fruit_set"
+  },
+  {
+    "ruleId": "review-TUR-ADP-001",
+    "candidateRuleId": "TUR-ADP-001",
+    "ruleVersion": "0.2.0",
+    "kind": "adaptive",
+    "cropId": "turmeric",
+    "subtype": null,
+    "varieties": [],
+    "methods": [
+      "rhizome_planting"
+    ],
+    "stages": [],
+    "conditionIds": [
+      "rot"
+    ],
+    "scope": "Drainage for rot risk only, immediacy unverified",
+    "triggerEvents": [
+      "FIELD_INSPECTED"
+    ],
+    "requiredEvidence": [
+      "field.waterlogging"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "field.waterlogging",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_EXPERT_REVIEW"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Record standing water and request drainage assessment.",
+      "ta": "நீர் தேக்கத்தைப் பதிவு செய்து வடிகால் ஆய்வு கோரவும்."
+    },
+    "sourceIds": [
+      "IISR-TUR-01"
+    ],
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "water_stagnation_detected"
+  },
+  {
+    "ruleId": "review-REC-GEN-001",
+    "candidateRuleId": "REC-GEN-001",
+    "ruleVersion": "0.2.0",
+    "kind": "recovery",
+    "cropId": "all",
+    "subtype": null,
+    "varieties": [],
+    "methods": [],
+    "stages": [],
+    "conditionIds": [],
+    "scope": "Proposed safety policy only, no agronomic clearance evidence",
+    "triggerEvents": [
+      "FIELD_INSPECTED"
+    ],
+    "requiredEvidence": [
+      "field.recovery"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "field.recovery",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_EXPERT_REVIEW"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Request inspection before reviewing paused work.",
+      "ta": "நிறுத்தப்பட்ட பணிக்கு முன் கள ஆய்வு கோரவும்."
+    },
+    "sourceIds": [],
+    "evidenceStatus": "UNVERIFIED",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "postponed_due_to_disease_or_waterlogging"
+  },
+  {
+    "ruleId": "review-CONF-IRR-001",
+    "candidateRuleId": "CONF-IRR-001",
+    "ruleVersion": "0.2.0",
+    "kind": "conflict",
+    "cropId": "onion",
+    "subtype": "small_aggregatum_onion",
+    "varieties": [],
+    "methods": [
+      "transplanting"
+    ],
+    "stages": [
+      "pre_harvest"
+    ],
+    "conditionIds": [],
+    "scope": "Ten days before harvest only. No evidence authorizing cancellation.. Exclude fertigation and unknown methods pending review",
+    "triggerEvents": [
+      "HARVEST_ESTIMATE_UPDATED"
+    ],
+    "requiredEvidence": [
+      "crop.harvestEstimate",
+      "crop.subtype",
+      "crop.method",
+      "field.moisture"
+    ],
+    "freshness": {
+      "maxAgeHours": null,
+      "unknown": "BLOCK",
+      "invalid": "BLOCK",
+      "stale": "BLOCK"
+    },
+    "preconditions": [
+      {
+        "field": "crop.harvestEstimate",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "crop.subtype",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "crop.method",
+        "operator": "exists",
+        "value": true
+      },
+      {
+        "field": "field.moisture",
+        "operator": "exists",
+        "value": true
+      }
+    ],
+    "contraindications": [
+      {
+        "field": "task.state",
+        "operator": "in",
+        "value": [
+          "completed",
+          "farmer_created"
+        ]
+      }
+    ],
+    "proposedActions": [
+      "REQUEST_EXPERT_REVIEW"
+    ],
+    "recurrence": "UNRESOLVED",
+    "completionCriteria": "Review documented by the responsible person.",
+    "followUp": "Keep pending decisions blocked until expert clearance.",
+    "description": {
+      "en": "Flag the irrigation conflict for farmer review.",
+      "ta": "பாசன முரண்பாட்டை விவசாயியின் ஆய்வுக்குக் குறிக்கவும்."
+    },
+    "sourceIds": [
+      "TNAU-ONI-01"
+    ],
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false,
+    "enabled": false,
+    "researchTrigger": "irrigation_vs_pre_harvest"
+  }
+]

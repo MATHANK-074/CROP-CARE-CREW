@@ -1,0 +1,177 @@
+{
+  "version": "ai3_1_v1.0.0",
+  "domain": "cultivation",
+  "recordCount": 6,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_1_CULT01",
+      "domain": "cultivation",
+      "cropId": "tomato",
+      "title": {
+        "en": "Tomato soil and planting season",
+        "ta": "தக்காளி மண் மற்றும் நடவுப் பருவம்"
+      },
+      "sourceIds": [
+        "C01"
+      ],
+      "questions": {
+        "en": "When can I plant tomato?",
+        "ta": "தக்காளி எப்போது நடலாம்?",
+        "tanglish": "Thakkali eppo nadalam?"
+      },
+      "answers": {
+        "en": "TNAU lists May-June and November-December sowing windows for the referenced system. Prefer organic-matter-rich loam with drainage and pH 6.5-7.5. Confirm local heat, rain and variety before selecting a date.",
+        "ta": "குறிப்பிட்ட சாகுபடி முறைக்கு மே–ஜூன், நவம்பர்–டிசம்பர் விதைப்புப் பருவங்கள் குறிப்பிடப்பட்டுள்ளன. வடிகால் வசதியுள்ள கரிமச்சத்து நிறைந்த மண், pH 6.5–7.5 விரும்பத்தக்கது. உள்ளூர் வானிலை மற்றும் ரகத்தைச் சரிபார்க்கவும்.",
+        "tanglish": "May-June, November-December sowing windows reference-la irukku. Drainage nalla irukkura loam soil, pH 6.5-7.5 prefer pannunga. Local weather, variety check pannunga."
+      },
+      "clarificationFields": "District, variety, sowing or transplanting, irrigation.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "NOT_APPLICABLE"
+    },
+    {
+      "id": "AI3_1_CULT02",
+      "domain": "cultivation",
+      "cropId": "onion",
+      "title": {
+        "en": "Small onion planting conditions",
+        "ta": "சின்ன வெங்காய நடவுச் சூழல்"
+      },
+      "sourceIds": [
+        "C02"
+      ],
+      "questions": {
+        "en": "When should I plant small onions?",
+        "ta": "சின்ன வெங்காயம் எப்போது நடலாம்?",
+        "tanglish": "Chinna vengayam eppo nadalam?"
+      },
+      "answers": {
+        "en": "For medium-sized planting bulbs, the guide lists April-May or October-November and well-drained red loam to black soil around pH 6-7. Heavy rain during bulb development is a risk. Do not apply this calendar to big onion automatically.",
+        "ta": "நடுத்தர அளவு நடவுக் குமிழ்களுக்கு ஏப்ரல்–மே அல்லது அக்டோபர்–நவம்பர் பரிந்துரைக்கப்படுகிறது. நல்ல வடிகால் கொண்ட செம்மண் முதல் கரிசல் மண் வரை, pH 6–7 விரும்பத்தக்கது. குமிழ் வளரும் போது கனமழை பாதிக்கலாம். பெரிய வெங்காயத்திற்கு இதை நேரடியாகப் பயன்படுத்த வேண்டாம்.",
+        "tanglish": "Chinna vengaya bulbs-ku April-May illa October-November reference. Drainage, pH 6-7 check pannunga. Bulb growth time heavy rain risk. Periya vengayathukku same calendar apply pannadheenga."
+      },
+      "clarificationFields": "Small or big onion, bulb or seed, district.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "NOT_APPLICABLE"
+    },
+    {
+      "id": "AI3_1_CULT03",
+      "domain": "cultivation",
+      "cropId": "potato",
+      "title": {
+        "en": "Potato climate and season",
+        "ta": "உருளைக்கிழங்கு பருவம்"
+      },
+      "sourceIds": [
+        "C03"
+      ],
+      "questions": {
+        "en": "Is potato suitable for my season?",
+        "ta": "உருளைக்கிழங்கு எந்தப் பருவத்தில் நடலாம்?",
+        "tanglish": "Urulaikilangu endha season-la nadalam?"
+      },
+      "answers": {
+        "en": "The TNAU guide describes cool growing conditions and loose, draining soil, with a preferred pH of 4.8-5.4. Hill calendars include March-April, August-September and irrigated January-February; plains planting is listed for October-November. These are reference windows, not hard exclusions.",
+        "ta": "குளிர்ச்சியான சூழலும் வடிகால் வசதியுள்ள தளர்ந்த மண்ணும் ஏற்றவை. விரும்பத்தக்க pH 4.8–5.4. மலைப்பகுதியில் மார்ச்–ஏப்ரல், ஆகஸ்ட்–செப்டம்பர், பாசனத்துடன் ஜனவரி–பிப்ரவரி; சமவெளியில் அக்டோபர்–நவம்பர் குறிப்பிடப்படுகின்றன. இவை வழிகாட்டும் காலங்கள் மட்டுமே.",
+        "tanglish": "Cool weather, loose drained soil prefer pannunga. pH 4.8-5.4 reference. Hills and plains-ku seasons different; unga location clarify pannunga."
+      },
+      "clarificationFields": "Elevation, location, irrigation and variety.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "NOT_APPLICABLE"
+    },
+    {
+      "id": "AI3_1_CULT04",
+      "domain": "cultivation",
+      "cropId": "carrot",
+      "title": {
+        "en": "Carrot soil and climate",
+        "ta": "கேரட் மண் மற்றும் காலநிலை"
+      },
+      "sourceIds": [
+        "C04"
+      ],
+      "questions": {
+        "en": "What soil is suitable for carrot?",
+        "ta": "கேரட்டுக்கு ஏற்ற மண் எது?",
+        "tanglish": "Carrot-ku enna soil venum?"
+      },
+      "answers": {
+        "en": "Deep friable loam supports straight root growth. TNAU describes good colour at 15-20 C and a preferred pH of 6-7. Avoid compacted beds and large changes in soil moisture; planting periods vary with elevation.",
+        "ta": "ஆழமான, தளர்ந்த வண்டல் மண் நேரான வேர் வளர்ச்சிக்கு உதவும். 15–20 டிகிரி செல்சியஸ் மற்றும் pH 6–7 விரும்பத்தக்கவை. இறுகிய மண்ணையும் ஈரப்பதத்தில் திடீர் மாற்றத்தையும் தவிர்க்கவும். உயரத்தைப் பொறுத்து பருவம் மாறும்.",
+        "tanglish": "Deep loose loam nalla irukkum. 15-20 C, pH 6-7 reference. Hard soil, sudden moisture change avoid pannunga."
+      },
+      "clarificationFields": "Elevation, variety, soil texture and drainage.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "NOT_APPLICABLE"
+    },
+    {
+      "id": "AI3_1_CULT05",
+      "domain": "cultivation",
+      "cropId": "garlic",
+      "title": {
+        "en": "Garlic growing conditions",
+        "ta": "பூண்டு சாகுபடிச் சூழல்"
+      },
+      "sourceIds": [
+        "C05"
+      ],
+      "questions": {
+        "en": "What climate does garlic need?",
+        "ta": "பூண்டுக்கு எந்தக் காலநிலை ஏற்றது?",
+        "tanglish": "Poondu-ku enna climate venum?"
+      },
+      "answers": {
+        "en": "The TNAU hill-cultivation reference describes cool vegetative growth at 12-18 C and freely draining soil around pH 6-7. Listed hill planting periods are June-July and October-November. Local irrigated calendars can differ.",
+        "ta": "மலைப்பகுதி சாகுபடியில் இலை வளர்ச்சிக்கு 12–18 டிகிரி செல்சியஸ், வடிகால் வசதியுள்ள pH 6–7 மண் விரும்பத்தக்கவை. ஜூன்–ஜூலை, அக்டோபர்–நவம்பர் நடவுக் காலங்கள் குறிப்பிடப்படுகின்றன. உள்ளூர் பாசன முறைக்கேற்ப மாறலாம்.",
+        "tanglish": "Hill garlic-ku cool 12-18 C, drainage soil, pH 6-7 reference. June-July, October-November windows. Local conditions check pannunga."
+      },
+      "clarificationFields": "Hill or plain, garlic variety, irrigation.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "NOT_APPLICABLE"
+    },
+    {
+      "id": "AI3_1_CULT06",
+      "domain": "cultivation",
+      "cropId": "turmeric",
+      "title": {
+        "en": "Turmeric planting and drainage",
+        "ta": "மஞ்சள் நடவு மற்றும் வடிகால்"
+      },
+      "sourceIds": [
+        "C06"
+      ],
+      "questions": {
+        "en": "What conditions are good for turmeric?",
+        "ta": "மஞ்சளுக்கு ஏற்ற சாகுபடிச் சூழல் எது?",
+        "tanglish": "Manjal-ku enna conditions venum?"
+      },
+      "answers": {
+        "en": "Use the referenced tropical growing system as a starting point: friable red loam with good drainage, with May-June listed as a planting window. Mother or finger rhizomes are planting material. Confirm the local variety and water supply rather than assuming a universal calendar.",
+        "ta": "வெப்பமண்டலச் சூழலில் வடிகால் வசதியுள்ள தளர்ந்த செம்மண் ஏற்றது. மே–ஜூன் நடவுக் காலமாகக் குறிப்பிடப்பட்டுள்ளது. தாய் அல்லது விரலி கிழங்குகளை நடவுப் பொருளாகப் பயன்படுத்தலாம். உள்ளூர் ரகம் மற்றும் நீர் வசதியை உறுதிப்படுத்தவும்.",
+        "tanglish": "Tropical conditions-la loose red loam, drainage mukkiyam. May-June reference window. Mother/finger rhizome planting material. Variety and water availability check pannunga."
+      },
+      "clarificationFields": "District, variety, planting date, water access.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "NOT_APPLICABLE"
+    }
+  ]
+}

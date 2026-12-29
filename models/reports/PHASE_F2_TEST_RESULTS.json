@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-12-20T09:04:05+05:30",
+  "unit_tests": {
+    "command": "D:\\krishiguard_venv_models\\Scripts\\python.exe -m unittest models.router.test_crop_router models.api.test_disease_api_v2 -v",
+    "total": 13,
+    "passed": 13,
+    "failed": 0,
+    "type": "MOCKED_INFERENCE_TESTS"
+  },
+  "real_cpu_smoke_tests": {
+    "M02": {"status": "OK", "inf_ms": 64.46, "accuracy_status": "ACCURACY_UNVALIDATED"},
+    "M03": {"status": "OK", "inf_ms": 91.29, "accuracy_status": "ACCURACY_UNVALIDATED"},
+    "M04": {"status": "OK", "inf_ms": 423.65, "accuracy_status": "ACCURACY_UNVALIDATED"},
+    "M05": {"status": "OK", "inf_ms": 123.48, "accuracy_status": "ACCURACY_UNVALIDATED"}
+  }
+}

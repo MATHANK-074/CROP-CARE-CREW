@@ -1,0 +1,85 @@
+{
+  "model": "M05 (mesabo/agri-plant-disease-resnet50)",
+  "loadedModelsInMemory": [
+    "M05"
+  ],
+  "supportedCropsCount": 14,
+  "totalClasses": 38,
+  "note": "Historical CD2.3B development images; NOT fresh independent validation.",
+  "potato_verified_labels_healthy_and_late_blight": {
+    "sample_count": 119,
+    "original_top1": {
+      "strict_crop_and_disease_accuracy": 0.2773,
+      "disease_name_only_accuracy": 0.7227,
+      "wrong_crop_errors": 83,
+      "healthy_to_disease_errors": 47,
+      "healthy_to_disease_fpr": 0.7833
+    },
+    "crop_filtered": {
+      "accepted_count": 29,
+      "abstained_count": 90,
+      "abstention_rate": 0.7563,
+      "accepted_accuracy": 0.931,
+      "overall_correct_rate": 0.2269,
+      "crop_mismatch_rejected_count": 17,
+      "healthy_to_disease_errors": 1,
+      "healthy_to_disease_fpr": 0.0167,
+      "negative_false_acceptance_on_potato": "0/4"
+    },
+    "cpu_latency_ms": {
+      "median": 345.0,
+      "p95": 376.02
+    }
+  },
+  "potato_ambiguous_fungi_label_separate": {
+    "sample_count": 58,
+    "original_top1": {
+      "strict_crop_and_disease_accuracy": 0.2069,
+      "disease_name_only_accuracy": 0.2241,
+      "wrong_crop_errors": 39,
+      "healthy_to_disease_errors": 0,
+      "healthy_to_disease_fpr": 0.0
+    },
+    "crop_filtered": {
+      "accepted_count": 11,
+      "abstained_count": 47,
+      "abstention_rate": 0.8103,
+      "accepted_accuracy": 0.8182,
+      "overall_correct_rate": 0.1552,
+      "crop_mismatch_rejected_count": 12,
+      "healthy_to_disease_errors": 0,
+      "healthy_to_disease_fpr": 0.0,
+      "negative_false_acceptance_on_potato": "0/4"
+    },
+    "cpu_latency_ms": {
+      "median": 351.52,
+      "p95": 361.39
+    }
+  },
+  "tomato_exploratory_plantdoc_separate": {
+    "sample_count": 36,
+    "original_top1": {
+      "strict_crop_and_disease_accuracy": 0.2778,
+      "disease_name_only_accuracy": 0.5,
+      "wrong_crop_errors": 17,
+      "healthy_to_disease_errors": 7,
+      "healthy_to_disease_fpr": 0.875
+    },
+    "crop_filtered": {
+      "accepted_count": 13,
+      "abstained_count": 23,
+      "abstention_rate": 0.6389,
+      "accepted_accuracy": 0.6154,
+      "overall_correct_rate": 0.2222,
+      "crop_mismatch_rejected_count": 5,
+      "healthy_to_disease_errors": 1,
+      "healthy_to_disease_fpr": 0.125,
+      "negative_false_acceptance_on_potato": "0/4"
+    },
+    "cpu_latency_ms": {
+      "median": 271.23,
+      "p95": 450.76
+    }
+  },
+  "process_rss_mb": 496.6
+}

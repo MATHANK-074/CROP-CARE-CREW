@@ -1,0 +1,303 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "v3BaselineCount": 232,
+  "existingLivestockCounts": {
+    "cattleCareTemplates": 28,
+    "cattleFeedRules": 11,
+    "tamilNaduCattleFeeds": 30
+  },
+  "ai33EntriesCount": 28,
+  "qaPairsCount": 84,
+  "ragChunksCount": 28,
+  "sourcesCount": 21,
+  "missingSources": [],
+  "overlapsCount": 18,
+  "overlaps": [
+    {
+      "ai33Id": "AI3_3_IR02",
+      "domain": "irrigation",
+      "title": "ET and crop coefficient",
+      "overlapsWithV3Ids": [
+        "suitability_turmeric",
+        "suitability_sugarcane",
+        "suitability_groundnut",
+        "suitability_rice",
+        "suitability_maize",
+        "suitability_sorghum"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR04",
+      "domain": "irrigation",
+      "title": "Soil moisture measurement",
+      "overlapsWithV3Ids": [
+        "suitability_turmeric",
+        "suitability_sugarcane",
+        "suitability_groundnut",
+        "suitability_rice",
+        "suitability_maize",
+        "suitability_sorghum"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR06",
+      "domain": "irrigation",
+      "title": "Waterlogging and drainage",
+      "overlapsWithV3Ids": [
+        "AI3_1_CULT06"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR07",
+      "domain": "irrigation",
+      "title": "Maize water-sensitive growth stages",
+      "overlapsWithV3Ids": [
+        "suitability_maize",
+        "recovery_maize_maize-fall-armyworm",
+        "stcr_maize",
+        "stcr_maize_138",
+        "livestock_feed_fodder_maize",
+        "livestock_feed_maize_grain"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR08",
+      "domain": "irrigation",
+      "title": "Rice water-sensitive stages",
+      "overlapsWithV3Ids": [
+        "suitability_rice",
+        "recovery_paddy_blast",
+        "pest_potato_psyllid",
+        "stcr_rice",
+        "livestock_feed_rice_bran",
+        "livestock_feed_broken_rice"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR09",
+      "domain": "irrigation",
+      "title": "Paddy water budget",
+      "overlapsWithV3Ids": [
+        "recovery_paddy_blast",
+        "livestock_feed_paddy_straw"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR10",
+      "domain": "irrigation",
+      "title": "Groundnut irrigation stages",
+      "overlapsWithV3Ids": [
+        "suitability_groundnut",
+        "recovery_groundnut_groundnut-tikka",
+        "livestock_feed_groundnut_haulms",
+        "livestock_feed_groundnut_cake"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_IR11",
+      "domain": "irrigation",
+      "title": "Sugarcane irrigation by growth phase",
+      "overlapsWithV3Ids": [
+        "suitability_sugarcane",
+        "recovery_sugarcane_sugarcane-red-rot"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM01",
+      "domain": "livestock_management",
+      "title": "Balanced feeding",
+      "overlapsWithV3Ids": [
+        "pest_tomato_stink_bug"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM02",
+      "domain": "livestock_management",
+      "title": "Green, dry and concentrate feed",
+      "overlapsWithV3Ids": [
+        "pest_tomato_stink_bug",
+        "livestock_rule_undefined",
+        "livestock_rule_undefined_143",
+        "livestock_rule_undefined_144",
+        "livestock_rule_undefined_145",
+        "livestock_rule_undefined_146"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM03",
+      "domain": "livestock_management",
+      "title": "Gradual feed transitions",
+      "overlapsWithV3Ids": [
+        "pest_tomato_stink_bug",
+        "livestock_rule_undefined",
+        "livestock_rule_undefined_143",
+        "livestock_rule_undefined_144",
+        "livestock_rule_undefined_145",
+        "livestock_rule_undefined_146"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM05",
+      "domain": "livestock_management",
+      "title": "Hay and silage",
+      "overlapsWithV3Ids": [
+        "livestock_feed_maize_silage"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM06",
+      "domain": "livestock_management",
+      "title": "Moldy feed safety",
+      "overlapsWithV3Ids": [
+        "pest_tomato_stink_bug",
+        "livestock_rule_undefined",
+        "livestock_rule_undefined_143",
+        "livestock_rule_undefined_144",
+        "livestock_rule_undefined_145",
+        "livestock_rule_undefined_146"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM08",
+      "domain": "livestock_management",
+      "title": "Newborn calf colostrum",
+      "overlapsWithV3Ids": [
+        "livestock_feed_colostrum",
+        "livestock_feed_whole_milk",
+        "livestock_feed_milk_replacer",
+        "livestock_feed_calf_starter"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LM09",
+      "domain": "livestock_management",
+      "title": "Feed stock and consumption tracking",
+      "overlapsWithV3Ids": [
+        "pest_tomato_stink_bug",
+        "livestock_rule_undefined",
+        "livestock_rule_undefined_143",
+        "livestock_rule_undefined_144",
+        "livestock_rule_undefined_145",
+        "livestock_rule_undefined_146"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LH01",
+      "domain": "livestock_health",
+      "title": "Heat stress signs and care",
+      "overlapsWithV3Ids": [
+        "livestock_feed_wheat_bran"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LH05",
+      "domain": "livestock_health",
+      "title": "Calf diarrhoea warning",
+      "overlapsWithV3Ids": [
+        "livestock_feed_colostrum",
+        "livestock_feed_whole_milk",
+        "livestock_feed_milk_replacer",
+        "livestock_feed_calf_starter"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    },
+    {
+      "ai33Id": "AI3_3_LH06",
+      "domain": "livestock_health",
+      "title": "FMD and disease reporting",
+      "overlapsWithV3Ids": [
+        "disease_sym_undefined",
+        "disease_sym_undefined_13",
+        "disease_sym_undefined_14",
+        "disease_sym_undefined_15",
+        "disease_sym_undefined_16",
+        "AI3_1_DIS01"
+      ],
+      "treatment": "SUPPLEMENTAL_EVIDENCE_ONLY"
+    }
+  ],
+  "conflictsCount": 3,
+  "conflicts": [
+    {
+      "id": "AI3_3_CONFLICT_SENSOR_MOISTURE_THRESHOLD",
+      "detail": "Relative IoT sensor moisture readings must not be treated as universal volumetric field-capacity thresholds across soil types.",
+      "severity": "SAFETY_INVARIANT"
+    },
+    {
+      "id": "AI3_3_CONFLICT_PADDY_VS_DRYLAND_WATER",
+      "detail": "Flooded paddy water budgeting (seepage/percolation) must not be conflated with dryland ETc formulas.",
+      "severity": "CROP_SYSTEM_SCOPE"
+    },
+    {
+      "id": "AI3_3_CONFLICT_LIVESTOCK_PROTOTYPE_RATIONS",
+      "detail": "Existing cattle_feed_rules_v1 (11 rules) and tamil_nadu_cattle_feed_v1 (30 feeds) are prototype references; never generate unvalidated exact animal rations or infer pregnancy from breeding dates alone.",
+      "severity": "VETERINARY_SAFETY_GATE"
+    }
+  ],
+  "dynamicDataAdapterAudit": [
+    {
+      "capability": "weather",
+      "routeFile": "server/routes/weather.js",
+      "status": "AVAILABLE",
+      "notes": "Live & cached weather per farmId"
+    },
+    {
+      "capability": "soil_moisture_iot",
+      "routeFile": "server/routes/sensor.js",
+      "status": "PARTIAL_RAW_SENSOR",
+      "notes": "Sensor readings exist; calibration/unit validation required before irrigation decisions; no auto pump actuation"
+    },
+    {
+      "capability": "irrigation_records",
+      "routeFile": "server/routes/farmModules.js",
+      "status": "AVAILABLE",
+      "notes": "Farm irrigation logs & advisory service"
+    },
+    {
+      "capability": "feed_inventory",
+      "routeFile": "server/routes/feed.js",
+      "status": "AVAILABLE",
+      "notes": "Stock tracking & low-stock alerts; inventory math requires positive same-unit consumption"
+    },
+    {
+      "capability": "herd_inventory",
+      "routeFile": "server/routes/livestock.js",
+      "status": "AVAILABLE",
+      "notes": "Cattle profiles per user/farm"
+    },
+    {
+      "capability": "milk_production",
+      "routeFile": "server/routes/livestock.js",
+      "status": "AVAILABLE",
+      "notes": "Daily milk yield & dairy finance"
+    },
+    {
+      "capability": "reproduction_records",
+      "routeFile": "server/routes/reproductive.js",
+      "status": "AVAILABLE",
+      "notes": "Breeding/heat/calving logs; reminders are estimates, never pregnancy confirmation"
+    },
+    {
+      "capability": "animal_health_records",
+      "routeFile": "server/routes/livestock.js",
+      "status": "PARTIAL_RECORDS_ONLY",
+      "notes": "Health observations exist; no clinical diagnosis or drug prescription API"
+    }
+  ]
+}

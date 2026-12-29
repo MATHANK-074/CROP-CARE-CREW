@@ -1,0 +1,993 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "terms": [
+    {
+      "termId": "tomato",
+      "domain": "crop",
+      "en": "Tomato",
+      "ta": "தக்காளி",
+      "tanglishAliases": [
+        "thakkali",
+        "takkali",
+        "thakali"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "onion",
+      "domain": "crop",
+      "en": "Onion",
+      "ta": "வெங்காயம்",
+      "tanglishAliases": [
+        "vengayam",
+        "vengaya",
+        "vengaiyam"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Require small/big subtype when recommendations differ."
+    },
+    {
+      "termId": "small_onion",
+      "domain": "crop",
+      "en": "Small onion",
+      "ta": "சின்ன வெங்காயம்",
+      "tanglishAliases": [
+        "chinna vengayam",
+        "sinna vengayam",
+        "shallot"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "big_onion",
+      "domain": "crop",
+      "en": "Big onion",
+      "ta": "பெரிய வெங்காயம்",
+      "tanglishAliases": [
+        "periya vengayam",
+        "bellary"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "potato",
+      "domain": "crop",
+      "en": "Potato",
+      "ta": "உருளைக்கிழங்கு",
+      "tanglishAliases": [
+        "urulaikilangu",
+        "urulaikizhangu",
+        "potato"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "carrot",
+      "domain": "crop",
+      "en": "Carrot",
+      "ta": "கேரட்",
+      "tanglishAliases": [
+        "carrot",
+        "kerat"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "garlic",
+      "domain": "crop",
+      "en": "Garlic",
+      "ta": "பூண்டு",
+      "tanglishAliases": [
+        "poondu",
+        "pooṇdu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "turmeric",
+      "domain": "crop",
+      "en": "Turmeric",
+      "ta": "மஞ்சள்",
+      "tanglishAliases": [
+        "manjal",
+        "manjhal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "rice",
+      "domain": "crop",
+      "en": "Paddy rice",
+      "ta": "நெல்",
+      "tanglishAliases": [
+        "nel",
+        "nellu",
+        "paddy"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Nel/nellu means crop; cooked rice or arisi is not automatically crop intent."
+    },
+    {
+      "termId": "maize",
+      "domain": "crop",
+      "en": "Maize",
+      "ta": "மக்காச்சோளம்",
+      "tanglishAliases": [
+        "makkacholam",
+        "makkasolam",
+        "maize"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Do not alias generic cholam to maize."
+    },
+    {
+      "termId": "groundnut",
+      "domain": "crop",
+      "en": "Groundnut",
+      "ta": "நிலக்கடலை",
+      "tanglishAliases": [
+        "nilakadalai",
+        "verkadalai",
+        "verkkadalai"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "sugarcane",
+      "domain": "crop",
+      "en": "Sugarcane",
+      "ta": "கரும்பு",
+      "tanglishAliases": [
+        "karumbu",
+        "karumpu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "sorghum",
+      "domain": "crop",
+      "en": "Sorghum",
+      "ta": "சோளம்",
+      "tanglishAliases": [
+        "cholam",
+        "solam"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Cholam may be ambiguous with maize; clarify crop."
+    },
+    {
+      "termId": "pearl_millet",
+      "domain": "crop",
+      "en": "Pearl millet",
+      "ta": "கம்பு",
+      "tanglishAliases": [
+        "kambu",
+        "kampu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "finger_millet",
+      "domain": "crop",
+      "en": "Finger millet",
+      "ta": "கேழ்வரகு",
+      "tanglishAliases": [
+        "kelvaragu",
+        "ragi",
+        "kezhvaragu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "little_millet",
+      "domain": "crop",
+      "en": "Little millet",
+      "ta": "சாமை",
+      "tanglishAliases": [
+        "samai",
+        "saamai"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "foxtail_millet",
+      "domain": "crop",
+      "en": "Foxtail millet",
+      "ta": "தினை",
+      "tanglishAliases": [
+        "thinai",
+        "thinay"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "kodo_millet",
+      "domain": "crop",
+      "en": "Kodo millet",
+      "ta": "வரகு",
+      "tanglishAliases": [
+        "varagu",
+        "varaku"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "barnyard_millet",
+      "domain": "crop",
+      "en": "Barnyard millet",
+      "ta": "குதிரைவாலி",
+      "tanglishAliases": [
+        "kudiraivali",
+        "kuthiraivali"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "soil",
+      "domain": "soil",
+      "en": "Soil",
+      "ta": "மண்",
+      "tanglishAliases": [
+        "mann",
+        "man"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "ph",
+      "domain": "soil",
+      "en": "Soil pH",
+      "ta": "மண்ணின் pH",
+      "tanglishAliases": [
+        "mann ph",
+        "soil ph"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "ec",
+      "domain": "soil",
+      "en": "Electrical conductivity",
+      "ta": "மின் கடத்துத்திறன்",
+      "tanglishAliases": [
+        "ec",
+        "soil ec"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "organic_carbon",
+      "domain": "soil",
+      "en": "Organic carbon",
+      "ta": "கரிமக் கார்பன்",
+      "tanglishAliases": [
+        "oc",
+        "organic carbon"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "salinity",
+      "domain": "soil",
+      "en": "Salinity",
+      "ta": "உப்புத்தன்மை",
+      "tanglishAliases": [
+        "upputhanmai",
+        "salt soil"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "alkalinity",
+      "domain": "soil",
+      "en": "Alkalinity",
+      "ta": "காரத்தன்மை",
+      "tanglishAliases": [
+        "karathanmai",
+        "alkaline"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "moisture",
+      "domain": "soil",
+      "en": "Soil moisture",
+      "ta": "மண் ஈரப்பதம்",
+      "tanglishAliases": [
+        "mann eeram",
+        "soil moisture"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "drainage",
+      "domain": "soil",
+      "en": "Drainage",
+      "ta": "வடிகால்",
+      "tanglishAliases": [
+        "vadigal",
+        "vadikaal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "waterlogging",
+      "domain": "soil",
+      "en": "Waterlogging",
+      "ta": "நீர் தேக்கம்",
+      "tanglishAliases": [
+        "neer thekkam",
+        "thanni nikkudhu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "nitrogen",
+      "domain": "nutrient",
+      "en": "Nitrogen",
+      "ta": "நைட்ரஜன்",
+      "tanglishAliases": [
+        "nitrogen",
+        "nitrojan"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "phosphorus",
+      "domain": "nutrient",
+      "en": "Phosphorus",
+      "ta": "பாஸ்பரஸ்",
+      "tanglishAliases": [
+        "phosphorus",
+        "pasparas"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "potassium",
+      "domain": "nutrient",
+      "en": "Potassium",
+      "ta": "பொட்டாசியம்",
+      "tanglishAliases": [
+        "potassium",
+        "pottasiyam"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "zinc",
+      "domain": "nutrient",
+      "en": "Zinc",
+      "ta": "துத்தநாகம்",
+      "tanglishAliases": [
+        "zinc",
+        "thuthanagam"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "iron",
+      "domain": "nutrient",
+      "en": "Iron",
+      "ta": "இரும்புச்சத்து",
+      "tanglishAliases": [
+        "irumbu",
+        "iron"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "magnesium",
+      "domain": "nutrient",
+      "en": "Magnesium",
+      "ta": "மெக்னீசியம்",
+      "tanglishAliases": [
+        "magnesium"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "fertilizer",
+      "domain": "fertilizer",
+      "en": "Fertilizer",
+      "ta": "உரம்",
+      "tanglishAliases": [
+        "uram",
+        "uramel"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "May refer to chemical or organic fertilizer; ask if needed."
+    },
+    {
+      "termId": "urea",
+      "domain": "fertilizer",
+      "en": "Urea",
+      "ta": "யூரியா",
+      "tanglishAliases": [
+        "urea",
+        "yuria"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "dap",
+      "domain": "fertilizer",
+      "en": "DAP",
+      "ta": "டி.ஏ.பி.",
+      "tanglishAliases": [
+        "dap",
+        "d a p"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "ssp",
+      "domain": "fertilizer",
+      "en": "Single superphosphate",
+      "ta": "எஸ்.எஸ்.பி.",
+      "tanglishAliases": [
+        "ssp",
+        "s s p"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "mop",
+      "domain": "fertilizer",
+      "en": "Muriate of potash",
+      "ta": "பொட்டாசியம் குளோரைடு",
+      "tanglishAliases": [
+        "mop",
+        "potash"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Potash can mean several grades; confirm label."
+    },
+    {
+      "termId": "fym",
+      "domain": "fertilizer",
+      "en": "Farmyard manure",
+      "ta": "தொழு உரம்",
+      "tanglishAliases": [
+        "tholuuram",
+        "thozhu uram",
+        "fym"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "compost",
+      "domain": "fertilizer",
+      "en": "Compost",
+      "ta": "மக்கிய உரம்",
+      "tanglishAliases": [
+        "makkiya uram",
+        "compost"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "vermicompost",
+      "domain": "fertilizer",
+      "en": "Vermicompost",
+      "ta": "மண்புழு உரம்",
+      "tanglishAliases": [
+        "manpuzhu uram",
+        "vermicompost"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "green_manure",
+      "domain": "fertilizer",
+      "en": "Green manure",
+      "ta": "பசுந்தாள் உரம்",
+      "tanglishAliases": [
+        "pasunthaal uram",
+        "pasunthal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "biofertilizer",
+      "domain": "fertilizer",
+      "en": "Biofertilizer",
+      "ta": "உயிர் உரம்",
+      "tanglishAliases": [
+        "uyir uram",
+        "biofertilizer"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "natural_farming",
+      "domain": "farming",
+      "en": "Natural farming",
+      "ta": "இயற்கை விவசாயம்",
+      "tanglishAliases": [
+        "iyarkai vivasayam",
+        "natural farming"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "organic_farming",
+      "domain": "farming",
+      "en": "Organic farming",
+      "ta": "அங்கக விவசாயம்",
+      "tanglishAliases": [
+        "angaga vivasayam",
+        "organic farming"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "irrigation",
+      "domain": "farming",
+      "en": "Irrigation",
+      "ta": "பாசனம்",
+      "tanglishAliases": [
+        "paasanam",
+        "thanni vidu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "drip",
+      "domain": "farming",
+      "en": "Drip irrigation",
+      "ta": "சொட்டுப் பாசனம்",
+      "tanglishAliases": [
+        "sottu paasanam",
+        "drip"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "sprinkler",
+      "domain": "farming",
+      "en": "Sprinkler irrigation",
+      "ta": "தெளிப்புப் பாசனம்",
+      "tanglishAliases": [
+        "thelipu paasanam",
+        "sprinkler"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "seed",
+      "domain": "farming",
+      "en": "Seed",
+      "ta": "விதை",
+      "tanglishAliases": [
+        "vidhai",
+        "vithai"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "sowing",
+      "domain": "farming",
+      "en": "Sowing",
+      "ta": "விதைத்தல்",
+      "tanglishAliases": [
+        "vidhaithal",
+        "vithai podu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "transplant",
+      "domain": "farming",
+      "en": "Transplanting",
+      "ta": "நடவு",
+      "tanglishAliases": [
+        "nadavu",
+        "naduthal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "harvest",
+      "domain": "farming",
+      "en": "Harvest",
+      "ta": "அறுவடை",
+      "tanglishAliases": [
+        "aruvadai",
+        "harvest"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "weed",
+      "domain": "farming",
+      "en": "Weed",
+      "ta": "களை",
+      "tanglishAliases": [
+        "kalai"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Kalai has non-farm meanings; require context."
+    },
+    {
+      "termId": "flowering",
+      "domain": "farming",
+      "en": "Flowering",
+      "ta": "பூத்தல்",
+      "tanglishAliases": [
+        "poothal",
+        "poo vidudhu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "yellow_leaf",
+      "domain": "symptom",
+      "en": "Leaf yellowing",
+      "ta": "இலை மஞ்சளாதல்",
+      "tanglishAliases": [
+        "ilai yellow",
+        "ilai manjal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Symptom, not diagnosis."
+    },
+    {
+      "termId": "wilt",
+      "domain": "symptom",
+      "en": "Wilting",
+      "ta": "வாடல்",
+      "tanglishAliases": [
+        "vaadal",
+        "vaadudhu"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Symptom, not diagnosis."
+    },
+    {
+      "termId": "leaf_spot",
+      "domain": "symptom",
+      "en": "Leaf spot",
+      "ta": "இலைப்புள்ளி",
+      "tanglishAliases": [
+        "ilai pulli",
+        "pulli"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Symptom, not diagnosis."
+    },
+    {
+      "termId": "leaf_curl",
+      "domain": "symptom",
+      "en": "Leaf curl",
+      "ta": "இலை சுருட்டல்",
+      "tanglishAliases": [
+        "ilai suruttal",
+        "leaf curl"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Symptom, not diagnosis."
+    },
+    {
+      "termId": "whitefly",
+      "domain": "pest",
+      "en": "Whitefly",
+      "ta": "வெள்ளை ஈ",
+      "tanglishAliases": [
+        "vellai ee",
+        "whitefly"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "thrips",
+      "domain": "pest",
+      "en": "Thrips",
+      "ta": "இலைப்பேன்",
+      "tanglishAliases": [
+        "ilaippen",
+        "thrips"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "fruit_borer",
+      "domain": "pest",
+      "en": "Fruit borer",
+      "ta": "காய்ப்புழு",
+      "tanglishAliases": [
+        "kaipuzhu",
+        "fruit borer"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "cattle",
+      "domain": "livestock",
+      "en": "Cattle",
+      "ta": "மாடு",
+      "tanglishAliases": [
+        "maadu",
+        "madu",
+        "cow"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "buffalo",
+      "domain": "livestock",
+      "en": "Buffalo",
+      "ta": "எருமை",
+      "tanglishAliases": [
+        "erumai",
+        "eruma"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "calf",
+      "domain": "livestock",
+      "en": "Calf",
+      "ta": "கன்று",
+      "tanglishAliases": [
+        "kandru",
+        "kanru"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "milk",
+      "domain": "livestock",
+      "en": "Milk",
+      "ta": "பால்",
+      "tanglishAliases": [
+        "paal",
+        "pal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "fodder",
+      "domain": "livestock",
+      "en": "Fodder",
+      "ta": "தீவனம்",
+      "tanglishAliases": [
+        "theevanam",
+        "thevanam",
+        "feed"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "colostrum",
+      "domain": "livestock",
+      "en": "Colostrum",
+      "ta": "சீம்பால்",
+      "tanglishAliases": [
+        "seempaal",
+        "seempal"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "mastitis",
+      "domain": "livestock",
+      "en": "Mastitis",
+      "ta": "மடிநோய்",
+      "tanglishAliases": [
+        "madi noi",
+        "madinoi"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "bloat",
+      "domain": "livestock",
+      "en": "Bloat",
+      "ta": "வயிறு உப்புசம்",
+      "tanglishAliases": [
+        "vayiru uppusam",
+        "vayiru swell"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Possible emergency, not confirmed diagnosis."
+    },
+    {
+      "termId": "heat_observation",
+      "domain": "livestock",
+      "en": "Estrus observation",
+      "ta": "சினை அறிகுறி",
+      "tanglishAliases": [
+        "sinai",
+        "heat cycle"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Heat may also mean hot weather; require animal/reproduction context."
+    },
+    {
+      "termId": "insemination",
+      "domain": "livestock",
+      "en": "Insemination",
+      "ta": "கருவூட்டல்",
+      "tanglishAliases": [
+        "karuvoottal",
+        "ai service"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "calving",
+      "domain": "livestock",
+      "en": "Calving",
+      "ta": "கன்று ஈன்றல்",
+      "tanglishAliases": [
+        "kandru eendral",
+        "calving"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "vaccine",
+      "domain": "livestock",
+      "en": "Vaccination",
+      "ta": "தடுப்பூசி",
+      "tanglishAliases": [
+        "thadupoosi",
+        "tadupoosi"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "rain",
+      "domain": "weather",
+      "en": "Rain",
+      "ta": "மழை",
+      "tanglishAliases": [
+        "mazhai",
+        "malai"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Malai can mean hill or evening; use context."
+    },
+    {
+      "termId": "temperature",
+      "domain": "weather",
+      "en": "Temperature",
+      "ta": "வெப்பநிலை",
+      "tanglishAliases": [
+        "veppanilai",
+        "temperature"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "humidity",
+      "domain": "weather",
+      "en": "Humidity",
+      "ta": "காற்றின் ஈரப்பதம்",
+      "tanglishAliases": [
+        "air humidity",
+        "humidity"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "price",
+      "domain": "market",
+      "en": "Market price",
+      "ta": "சந்தை விலை",
+      "tanglishAliases": [
+        "sandhai vilai",
+        "rate"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "tasks",
+      "domain": "app",
+      "en": "Farm tasks",
+      "ta": "பண்ணைப் பணிகள்",
+      "tanglishAliases": [
+        "velai",
+        "task"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "inventory",
+      "domain": "app",
+      "en": "Inventory",
+      "ta": "இருப்பு",
+      "tanglishAliases": [
+        "iruppu",
+        "stock"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    },
+    {
+      "termId": "soil_report",
+      "domain": "app",
+      "en": "Soil report",
+      "ta": "மண் ஆய்வு அறிக்கை",
+      "tanglishAliases": [
+        "mann report",
+        "soil report"
+      ],
+      "reviewStatus": "DRAFT_UNREVIEWED",
+      "guard": "Lexical candidate only; verify repository canonical ID and context."
+    }
+  ],
+  "normalizationPolicy": [
+    "Unicode NFC and whitespace normalization; casefold Latin only as appropriate",
+    "retain raw query; preserve negation, numbers, dates, units, and Tamil spelling",
+    "do not strip qualifiers small/big, species, or farm IDs",
+    "fuzzy aliases suggest candidates, never choose ambiguous crop silently",
+    "no claim of translation certification"
+  ]
+}

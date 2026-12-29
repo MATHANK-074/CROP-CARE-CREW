@@ -1,0 +1,93 @@
+{
+  "suite": "diseaseSymptomVerification.test.js",
+  "note": "Synthetic symptom-answer scenarios for functional verification only; not real-world field accuracy.",
+  "totalPassed": 17,
+  "totalFailed": 0,
+  "cases": [
+    {
+      "id": 1,
+      "name": "Native confident prediction not eligible for override",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "Cross-crop confident prediction preserved",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "Eligible inconclusive Potato prediction even when cropMismatch=true",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "Unsupported crop rejected cleanly",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "Verified symptom rules active; unverified disabled",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "name": "Potato Early Blight symptom matching",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "Tomato Late Blight symptom matching",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "name": "Conflicting symptoms yield inconclusive",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "name": "All answers not_sure yields inconclusive",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "Missing answers treated as not_sure",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "name": "Invalid or low quality image cannot be overridden",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "Multiple plausible diseases yield inconclusive",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "name": "English and Tamil content verified",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "name": "CropDiagnosis schema preserves original AI fields and adds symptomAssessment",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "Diagnosis ownership validation and duplicate submission key in route",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "name": "Correct selected-crop advisory lookup without chemical prescription",
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "Feature flag DISEASE_SYMPTOM_VERIFICATION_ENABLED=false disables engine",
+      "status": "PASS"
+    }
+  ]
+}

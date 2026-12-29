@@ -6,16 +6,28 @@ const feedStockSchema = new mongoose.Schema({
     ref: 'User',
     required: true
   },
+  farmId: {
+    type: String,
+    trim: true,
+    default: null,
+    index: true
+  },
+  ingredientId: {
+    type: String,
+    trim: true,
+    default: null,
+    index: true
+  },
   feedType: {
-    type: String, // e.g., 'Silage', 'Dry Fodder', 'Concentrates', 'Mineral Mixture'
+    type: String, // e.g., 'green_fodder', 'dry_fodder', 'protein_feed', etc.
     required: true
   },
   feedName: {
-    type: String, // e.g., 'Corn Silage', 'Alfalfa Hay'
+    type: String, // e.g., 'Napier CO 4', 'Paddy Straw'
     required: true
   },
   quantity: {
-    type: Number, // Current stock available
+    type: Number, // Current stock available in canonical unit
     required: true,
     default: 0
   },
@@ -26,7 +38,7 @@ const feedStockSchema = new mongoose.Schema({
   },
   costPerUnit: {
     type: Number,
-    default: 0
+    default: null
   },
   supplier: {
     type: String,
@@ -40,25 +52,45 @@ const feedStockSchema = new mongoose.Schema({
     default: true
   },
   lowStockThreshold: {
-    type: Number, // Warning trigger level
-    default: 50
+    type: Number, // Optional farmer-configured threshold in canonical unit
+    default: null
   },
   safetyStockLevel: {
-    type: Number, // Absolute minimum stock before crisis
-    default: 20
+    type: Number,
+    default: null
+  },
+  stockStatus: {
+    type: String,
+    enum: ['not_recorded', 'out_of_stock', 'low_stock', 'in_stock'],
+    default: 'not_recorded'
   },
   supplierLeadTimeDays: {
-    type: Number, // How many days it takes to get new stock
+    type: Number,
     default: 2
   },
   averageDailyConsumption: {
-    type: Number, // Calculated rolling average or fixed baseline
+    type: Number,
     default: 0
   },
   lastRestocked: {
     type: Date,
     default: Date.now
+  },
+  version: {
+    type: Number,
+    default: 1
   }
 }, { timestamps: true });
+
+feedStockSchema.index(
+  { user: 1, farmId: 1, ingredientId: 1 },
+  {
+    unique: true,
+    partialFilterExpression: {
+      farmId: { $type: 'string' },
+      ingredientId: { $type: 'string' },
+    },
+  }
+);
 
 module.exports = mongoose.model('FeedStock', feedStockSchema);

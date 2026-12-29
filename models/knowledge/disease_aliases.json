@@ -1,0 +1,55 @@
+{
+  "rice": {
+    "leaf blast": "rice_leaf_blast",
+    "rice_blast disease": "rice_leaf_blast",
+    "rice__leaf_blast": "rice_leaf_blast",
+    "neck blast": "rice_neck_blast",
+    "rice__neck_blast": "rice_neck_blast",
+    "brown spot": "rice_brown_spot",
+    "rice__brown_spot": "rice_brown_spot",
+    "bacterial blight": "rice_bacterial_blight",
+    "healthy": "rice_healthy",
+    "rice__healthy": "rice_healthy"
+  },
+  "maize": {
+    "common rust": "maize_common_rust",
+    "corn___common_rust": "maize_common_rust",
+    "corn_(maize)___common_rust_": "maize_common_rust",
+    "corn__common_rust": "maize_common_rust",
+    "northern leaf blight": "maize_northern_leaf_blight",
+    "corn_(maize)___northern_leaf_blight": "maize_northern_leaf_blight",
+    "corn__northern_leaf_blight": "maize_northern_leaf_blight",
+    "healthy": "maize_healthy",
+    "corn___healthy": "maize_healthy",
+    "corn_(maize)___healthy": "maize_healthy",
+    "corn__healthy": "maize_healthy"
+  },
+  "sugarcane": {
+    "red rot": "sugarcane_red_rot",
+    "sugarcane__red_rot": "sugarcane_red_rot",
+    "healthy": "sugarcane_healthy",
+    "sugarcane__healthy": "sugarcane_healthy"
+  },
+  "potato": {
+    "early blight": "potato_early_blight",
+    "potato___early_blight": "potato_early_blight",
+    "potato__early_blight": "potato_early_blight",
+    "late blight": "potato_late_blight",
+    "potato___late_blight": "potato_late_blight",
+    "potato__late_blight": "potato_late_blight",
+    "healthy": "potato_healthy",
+    "potato___healthy": "potato_healthy",
+    "potato__healthy": "potato_healthy"
+  },
+  "tomato": {
+    "early blight": "tomato_early_blight",
+    "tomato___early_blight": "tomato_early_blight",
+    "tomato__early_blight": "tomato_early_blight",
+    "late blight": "tomato_late_blight",
+    "tomato___late_blight": "tomato_late_blight",
+    "tomato__late_blight": "tomato_late_blight",
+    "healthy": "tomato_healthy",
+    "tomato___healthy": "tomato_healthy",
+    "tomato__healthy": "tomato_healthy"
+  }
+}

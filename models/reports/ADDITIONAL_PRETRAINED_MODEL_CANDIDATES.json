@@ -1,0 +1,8 @@
+{
+  "generated_at": "2026-12-20T10:26:47+05:30",
+  "candidates": [
+    {"id": "M10", "crop": "Turmeric", "repo": "loni-lolita/turmeric-disease-model", "url": "https://huggingface.co/loni-lolita/turmeric-disease-model", "format": "keras", "license": "MIT", "status": "VERIFIED_PRETRAINED"},
+    {"crop": "Sorghum", "repo": "rasulgoodway-droid/sorghum-crop-health-monitoring-or-sorghum-disease-detection-tflite-", "format": "tflite", "license": "MIT", "status": "WEIGHTS_UNAVAILABLE"},
+    {"crop": "Pearl Millet", "repo": "srinivasanmurthy/PEARL-MILLET-DISEASE-DETECTION-CNN-MobileNetV2-", "format": "keras/h5", "license": "MIT", "status": "WEIGHTS_UNAVAILABLE"}
+  ]
+}

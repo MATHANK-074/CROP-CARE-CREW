@@ -1,0 +1,185 @@
+{
+  "sources": [
+    {
+      "sourceId": "TNAU-TUR-01",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "turmeric"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TUR-01"
+    },
+    {
+      "sourceId": "TNAU-TOM-01",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "tomato"
+      ],
+      "verificationStatus": "UNVERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TOM-01"
+    },
+    {
+      "sourceId": "TNAU-ONI-01",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "onion"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-ONI-01",
+      "applicableSubtypes": [
+        "small_aggregatum_onion"
+      ]
+    },
+    {
+      "sourceId": "TNAU-GAR-01",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "garlic"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-GAR-01"
+    },
+    {
+      "sourceId": "TNAU-POT-01",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "potato"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-POT-01"
+    },
+    {
+      "sourceId": "TNAU-CAR-01",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "carrot"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-CAR-01"
+    },
+    {
+      "sourceId": "TNAU-TOM-02",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "tomato"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TOM-02"
+    },
+    {
+      "sourceId": "TNAU-TUR-02",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "turmeric"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TUR-02"
+    },
+    {
+      "sourceId": "TNAU-TUR-03",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "turmeric"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TUR-03"
+    },
+    {
+      "sourceId": "IISR-TUR-01",
+      "organization": "ICAR-IISR",
+      "applicableCrops": [
+        "turmeric"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#IISR-TUR-01"
+    },
+    {
+      "sourceId": "TN-TUR-01",
+      "organization": "Tamil Nadu Agriculture Department / TN Agrisnet",
+      "applicableCrops": [
+        "turmeric"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TN-TUR-01"
+    },
+    {
+      "sourceId": "TNAU-TOM-03",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "tomato"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-TOM-03"
+    },
+    {
+      "sourceId": "TNAU-ONI-02",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "onion"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-ONI-02",
+      "applicableSubtypes": [
+        "large_common_bulb_onion"
+      ]
+    },
+    {
+      "sourceId": "TNAU-ONI-03",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "onion"
+      ],
+      "verificationStatus": "CONDITIONALLY_APPLICABLE",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-ONI-03",
+      "applicableSubtypes": [
+        "small_aggregatum_onion",
+        "large_common_bulb_onion"
+      ]
+    },
+    {
+      "sourceId": "TN-POT-01",
+      "organization": "Tamil Nadu Agriculture Department / TN Agrisnet",
+      "applicableCrops": [
+        "potato"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TN-POT-01"
+    },
+    {
+      "sourceId": "ICAR-POT-01",
+      "organization": "ICAR",
+      "applicableCrops": [
+        "potato"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#ICAR-POT-01"
+    },
+    {
+      "sourceId": "ICAR-TOM-01",
+      "organization": "ICAR",
+      "applicableCrops": [
+        "tomato"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#ICAR-TOM-01"
+    },
+    {
+      "sourceId": "TNAU-POT-02",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "potato"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-POT-02"
+    },
+    {
+      "sourceId": "TNAU-CAR-02",
+      "organization": "TNAU Agritech Portal",
+      "applicableCrops": [
+        "carrot"
+      ],
+      "verificationStatus": "SOURCE_VERIFIED",
+      "evidenceRecord": "docs/farm-intelligence/crop-research/source_registry.json#TNAU-CAR-02"
+    }
+  ]
+}

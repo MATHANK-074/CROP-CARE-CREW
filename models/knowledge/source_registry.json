@@ -1,0 +1,34 @@
+{
+  "sources": {
+    "TNAU_RICE": {
+      "name": "Tamil Nadu Agricultural University (TNAU) Agritech Portal — Rice Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_paddy.html",
+      "authority": "TNAU"
+    },
+    "TNAU_MAIZE": {
+      "name": "Tamil Nadu Agricultural University (TNAU) Agritech Portal — Maize Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_maize.html",
+      "authority": "TNAU"
+    },
+    "TNAU_SUGARCANE": {
+      "name": "Tamil Nadu Agricultural University (TNAU) Agritech Portal — Sugarcane Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cash_sugarcane.html",
+      "authority": "TNAU"
+    },
+    "ICAR_CIBRC": {
+      "name": "ICAR / CIB&RC Registered Pesticide Label Guidelines",
+      "url": "https://ppqs.gov.in/",
+      "authority": "Government of India"
+    },
+    "TNAU_POTATO": {
+      "name": "Tamil Nadu Agricultural University (TNAU) Agritech Portal — Potato Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato.html",
+      "authority": "TNAU"
+    },
+    "TNAU_TOMATO": {
+      "name": "Tamil Nadu Agricultural University (TNAU) Agritech Portal — Tomato Crop Protection",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_tomato.html",
+      "authority": "TNAU"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "phase": "CD2.4A",
+  "status": "PLAN_ONLY_NO_TRAINING_EXECUTED",
+  "featureExtractor": {
+    "model": "facebook/dinov2-small",
+    "architecture": "ViT-S/14",
+    "embeddingDim": 384,
+    "frozen": true,
+    "fineTuning": false
+  },
+  "pilotScope": {
+    "firstPilotCrop": "potato",
+    "rationale": "Potato has the largest verified independent field dataset (333 total: 67 reference, 69 calibration, 197 final_test including 20 pest_damage) and clear failure modes in V3-M02.",
+    "deferredCrops": {
+      "tomato": "Deferred until independent field dataset replaces or supplements PlantDoc (which has unresolved LeafNet overlap).",
+      "brinjal": "Deferred until additional disease classes and verified bacterial_wilt/leaf-disease samples are collected; systemic wilt is not reliably separable from leaf images alone."
+    }
+  },
+  "candidateClassifiers": [
+    {
+      "name": "LogisticRegression",
+      "library": "scikit-learn",
+      "hyperparametersToSweep": {
+        "C": [0.1, 1.0, 10.0],
+        "class_weight": [null, "balanced"],
+        "max_iter": 1000
+      },
+      "suitability": {
+        "smallLabelledDatasets": "HIGH — strong L2 regularization prevents overfitting on 384-d embeddings.",
+        "classImbalance": "HIGH — native class_weight='balanced' support.",
+        "nonlinearClassBoundaries": "LOW — linear hyperplane only.",
+        "cpuInferenceLatencyMs": "< 0.2 ms per 384-d vector",
+        "probabilityCalibration": "HIGH — native calibrated log-loss probabilities.",
+        "memoryConsumption": "NEGLIGIBLE — (num_classes x 384) float32 weights (< 10 KB).",
+        "futureAndroidDeployment": "TRIVIAL — pure dot-product + bias + softmax, exportable to JSON/ONNX/TFLite."
+      }
+    },
+    {
+      "name": "LinearSVC_Calibrated",
+      "library": "scikit-learn",
+      "hyperparametersToSweep": {
+        "C": [0.1, 1.0, 10.0],
+        "class_weight": [null, "balanced"],
+        "calibration": "CalibratedClassifierCV (sigmoid, cv=3 or cv=5)"
+      },
+      "suitability": {
+        "smallLabelledDatasets": "HIGH — margin-maximizing linear separator works well in 384-d.",
+        "classImbalance": "HIGH — class_weight='balanced' supported.",
+        "nonlinearClassBoundaries": "LOW — linear hyperplane only.",
+        "cpuInferenceLatencyMs": "< 0.2 ms per 384-d vector",
+        "probabilityCalibration": "MEDIUM — requires Platt scaling (CalibratedClassifierCV), which needs enough CV folds per class.",
+        "memoryConsumption": "NEGLIGIBLE — (< 10 KB).",
+        "futureAndroidDeployment": "TRIVIAL — linear weights + sigmoid calibration parameters."
+      }
+    },
+    {
+      "name": "RBF_SVM",
+      "library": "scikit-learn (SVC kernel='rbf', probability=True)",
+      "hyperparametersToSweep": {
+        "C": [0.5, 1.0, 5.0, 10.0],
+        "gamma": ["scale", "auto"],
+        "class_weight": [null, "balanced"]
+      },
+      "suitability": {
+        "smallLabelledDatasets": "MEDIUM-HIGH — effective when classes are not linearly separable, but higher overfitting risk if gamma/C untuned.",
+        "classImbalance": "HIGH — class_weight='balanced' supported.",
+        "nonlinearClassBoundaries": "HIGH — captures curved manifolds in DINOv2 space.",
+        "cpuInferenceLatencyMs": "0.2 - 1.5 ms depending on support vector count.",
+        "probabilityCalibration": "MEDIUM — internal 5-fold Platt scaling (probability=True) adds training variance on very small classes.",
+        "memoryConsumption": "LOW — stores support vectors (~100-500 x 384 floats, < 1 MB).",
+        "futureAndroidDeployment": "MODERATE — requires kernel evaluation or ONNX runtime."
+      }
+    },
+    {
+      "name": "KNN_Baseline",
+      "library": "NumPy / scikit-learn",
+      "hyperparametersToSweep": {
+        "k": [1, 3, 5],
+        "metric": "cosine",
+        "weights": ["uniform", "distance"]
+      },
+      "suitability": {
+        "smallLabelledDatasets": "HIGH — zero training, non-parametric, directly uses local neighborhood.",
+        "classImbalance": "LOW-MEDIUM — majority class can dominate distance-weighted votes without class priors.",
+        "nonlinearClassBoundaries": "HIGH — locally adaptive.",
+        "cpuInferenceLatencyMs": "0.4 ms for ~183 vectors; scales linearly O(N*384).",
+        "probabilityCalibration": "LOW — similarity/vote ratios are uncalibrated.",
+        "memoryConsumption": "LOW — stores all training embeddings.",
+        "futureAndroidDeployment": "MODERATE — requires shipping reference embedding matrix."
+      }
+    },
+    {
+      "name": "NearestClassCentroid_Baseline",
+      "library": "NumPy / scikit-learn",
+      "hyperparametersToSweep": {
+        "metric": "cosine"
+      },
+      "suitability": {
+        "smallLabelledDatasets": "MEDIUM — very low variance, immune to single-sample noise, but assumes unimodal class clusters.",
+        "classImbalance": "HIGH — each class is represented by 1 normalized centroid.",
+        "nonlinearClassBoundaries": "LOW — linear Voronoi cells on hypersphere.",
+        "cpuInferenceLatencyMs": "< 0.1 ms.",
+        "probabilityCalibration": "LOW — raw cosine similarities need temperature scaling.",
+        "memoryConsumption": "NEGLIGIBLE — 1 vector per class (< 5 KB).",
+        "futureAndroidDeployment": "TRIVIAL — pure dot product with class centroids."
+      }
+    }
+  ],
+  "cd2_4bExecutionPlan": {
+    "step1_datasetExpansion": "Collect targeted original field images for Potato (and negatives) to reach 150-300 train, ~50 cal, >=100 fresh untouched holdout per class while preserving >=3 GB free on E:.",
+    "step2_leakageGuard": "Enforce strict SHA-256 and perceptual-hash deduplication across train, calibration, and fresh holdout splits.",
+    "step3_modelSweep": "Train LogisticRegression, LinearSVC (calibrated), RBF SVM, KNN, and NearestCentroid on frozen DINOv2 train embeddings using 5-fold stratified CV and calibration split.",
+    "step4_rejectionCalibration": "Calibrate OOD/negative rejection (DINOv2 plant-similarity gate + max-probability/entropy threshold) on calibration split only.",
+    "step5_freshHoldoutEval": "Evaluate frozen winner once on fresh untouched holdout + expanded negative set (>=200 negatives)."
+  }
+}

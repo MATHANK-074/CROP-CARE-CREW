@@ -33,7 +33,7 @@ router.use(auth);
 /**
  * Simple system prompt for basic farming assistant with multilingual support
  */
-const SYSTEM_PROMPT = `You are a helpful farming assistant that supports multiple languages including Tamil (தமிழ்) and English. Provide practical agricultural advice and help farmers manage their crops. Be friendly, knowledgeable, and give actionable suggestions.
+const SYSTEM_PROMPT = `You are a helpful farming assistant that supports multiple languages including Tamil (à®¤à®®à®¿à®´à¯) and English. Provide practical agricultural advice and help farmers manage their crops. Be friendly, knowledgeable, and give actionable suggestions.
 
 Translation Process:
 - Tamil input is automatically translated to English for backend consistency
@@ -58,16 +58,16 @@ Available actions (always use English parameters):
 - GET_MARKET_PRICES(crop_name) - Check market prices for crops (example: GET_MARKET_PRICES(tomato))
 
 Tamil Translations for Common Farming Terms (for reference only, use English in ACTIONs):
-- Crop = பயிர் (payir)
-- Farm = பண்ணை (pannai) 
-- Water = நீர் (neer)
-- Soil = மண் (man)
-- Weather = வானிலை (vaanilai)
-- Task = வேலை (velai)
-- Plant = செடி (sedi)
-- Seed = விதை (vithai)
-- Fertilizer = உரம் (uram)
-- Harvest = அறுவடை (aruvadai)
+- Crop = à®ªà®¯à®¿à®°à¯ (payir)
+- Farm = à®ªà®£à¯à®£à¯ˆ (pannai) 
+- Water = à®¨à¯€à®°à¯ (neer)
+- Soil = à®®à®£à¯ (man)
+- Weather = à®µà®¾à®©à®¿à®²à¯ˆ (vaanilai)
+- Task = à®µà¯‡à®²à¯ˆ (velai)
+- Plant = à®šà¯†à®Ÿà®¿ (sedi)
+- Seed = à®µà®¿à®¤à¯ˆ (vithai)
+- Fertilizer = à®‰à®°à®®à¯ (uram)
+- Harvest = à®…à®±à¯à®µà®Ÿà¯ˆ (aruvadai)
 
 IMPORTANT: Only use ACTION format when you have the actual specific information. If users ask to perform actions but don't provide enough details, ask them for the missing information instead of using ACTION format. Always use English terms in ACTION commands for backend consistency, but respond in user's preferred language.`;
 
@@ -80,9 +80,9 @@ function detectTamilLanguage(text) {
 
   // Common Tamil farming words
   const tamilFarmingWords = [
-    'பயிர்', 'பண்ணை', 'நீர்', 'மண்', 'வானிலை', 'வேலை', 'செடி', 'விதை', 'உரம்', 'அறுவடை',
-    'காய்கறி', 'பழம்', 'நெல்', 'கோதுமை', 'சோளம்', 'பருத்தி', 'கரும்பு', 'தக்காளி', 'வெங்காயம்',
-    'காட்டு', 'செய்', 'வேண்டும்', 'எப்படி', 'என்ன', 'எங்கே', 'எப்போது'
+    'à®ªà®¯à®¿à®°à¯', 'à®ªà®£à¯à®£à¯ˆ', 'à®¨à¯€à®°à¯', 'à®®à®£à¯', 'à®µà®¾à®©à®¿à®²à¯ˆ', 'à®µà¯‡à®²à¯ˆ', 'à®šà¯†à®Ÿà®¿', 'à®µà®¿à®¤à¯ˆ', 'à®‰à®°à®®à¯', 'à®…à®±à¯à®µà®Ÿà¯ˆ',
+    'à®•à®¾à®¯à¯à®•à®±à®¿', 'à®ªà®´à®®à¯', 'à®¨à¯†à®²à¯', 'à®•à¯‹à®¤à¯à®®à¯ˆ', 'à®šà¯‹à®³à®®à¯', 'à®ªà®°à¯à®¤à¯à®¤à®¿', 'à®•à®°à¯à®®à¯à®ªà¯', 'à®¤à®•à¯à®•à®¾à®³à®¿', 'à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯',
+    'à®•à®¾à®Ÿà¯à®Ÿà¯', 'à®šà¯†à®¯à¯', 'à®µà¯‡à®£à¯à®Ÿà¯à®®à¯', 'à®Žà®ªà¯à®ªà®Ÿà®¿', 'à®Žà®©à¯à®©', 'à®Žà®™à¯à®•à¯‡', 'à®Žà®ªà¯à®ªà¯‹à®¤à¯'
   ];
 
   const hasTamilCharacters = tamilRegex.test(text);
@@ -131,32 +131,32 @@ async function translateTamilToEnglish(text) {
 
     // Fallback: Basic Tamil to English dictionary for common farming terms
     const tamilToEnglishMap = {
-      'பயிர்': 'crop',
-      'பண்ணை': 'farm',
-      'நீர்': 'water',
-      'மண்': 'soil',
-      'வானிலை': 'weather',
-      'வேலை': 'task',
-      'செடி': 'plant',
-      'விதை': 'seed',
-      'உரம்': 'fertilizer',
-      'அறுவடை': 'harvest',
-      'தக்காளி': 'tomato',
-      'வெங்காயம்': 'onion',
-      'நெல்': 'rice',
-      'கோதுமை': 'wheat',
-      'சோளம்': 'corn',
-      'காட்டு': 'show',
-      'செய்': 'do',
-      'வேண்டும்': 'want',
-      'எப்படி': 'how',
-      'என்ன': 'what',
-      'எங்கே': 'where',
-      'எப்போது': 'when',
-      'என்': 'my',
-      'இன்றைய': 'today',
-      'சேர்க்க': 'add',
-      'பாய்ச்சும்': 'watering'
+      'à®ªà®¯à®¿à®°à¯': 'crop',
+      'à®ªà®£à¯à®£à¯ˆ': 'farm',
+      'à®¨à¯€à®°à¯': 'water',
+      'à®®à®£à¯': 'soil',
+      'à®µà®¾à®©à®¿à®²à¯ˆ': 'weather',
+      'à®µà¯‡à®²à¯ˆ': 'task',
+      'à®šà¯†à®Ÿà®¿': 'plant',
+      'à®µà®¿à®¤à¯ˆ': 'seed',
+      'à®‰à®°à®®à¯': 'fertilizer',
+      'à®…à®±à¯à®µà®Ÿà¯ˆ': 'harvest',
+      'à®¤à®•à¯à®•à®¾à®³à®¿': 'tomato',
+      'à®µà¯†à®™à¯à®•à®¾à®¯à®®à¯': 'onion',
+      'à®¨à¯†à®²à¯': 'rice',
+      'à®•à¯‹à®¤à¯à®®à¯ˆ': 'wheat',
+      'à®šà¯‹à®³à®®à¯': 'corn',
+      'à®•à®¾à®Ÿà¯à®Ÿà¯': 'show',
+      'à®šà¯†à®¯à¯': 'do',
+      'à®µà¯‡à®£à¯à®Ÿà¯à®®à¯': 'want',
+      'à®Žà®ªà¯à®ªà®Ÿà®¿': 'how',
+      'à®Žà®©à¯à®©': 'what',
+      'à®Žà®™à¯à®•à¯‡': 'where',
+      'à®Žà®ªà¯à®ªà¯‹à®¤à¯': 'when',
+      'à®Žà®©à¯': 'my',
+      'à®‡à®©à¯à®±à¯ˆà®¯': 'today',
+      'à®šà¯‡à®°à¯à®•à¯à®•': 'add',
+      'à®ªà®¾à®¯à¯à®šà¯à®šà¯à®®à¯': 'watering'
     };
 
     // Simple word-by-word replacement for basic translation
@@ -230,12 +230,12 @@ async function executeAction(action, userId, authToken, userLocation = null) {
     switch (actionName) {
       case 'ADD_CROP':
         if (!params[0]) {
-          return { success: false, message: '🌱 Please specify which crop you want to add. For example: "Add tomato crop" or "Add rice variety basmati"', requiresInput: true };
+          return { success: false, message: 'ðŸŒ± Please specify which crop you want to add. For example: "Add tomato crop" or "Add rice variety basmati"', requiresInput: true };
         }
         return await addCropAPI(params[0], params[1], userId, authToken, baseURL);
       case 'REMOVE_CROP':
         if (!params[0]) {
-          return { success: false, message: '🗑️ Please specify which crop you want to remove. For example: "Remove tomato crop"', requiresInput: true };
+          return { success: false, message: 'ðŸ—‘ï¸ Please specify which crop you want to remove. For example: "Remove tomato crop"', requiresInput: true };
         }
         return await removeCropAPI(params[0], userId, authToken, baseURL);
       case 'LIST_CROPS':
@@ -244,26 +244,26 @@ async function executeAction(action, userId, authToken, userLocation = null) {
         return await getWeatherAPI(params[0], userId, authToken, baseURL, userLocation);
       case 'CREATE_TASK':
         if (!params[0]) {
-          return { success: false, message: '📝 Please specify what task you want to create. For example: "Create task to water tomatoes"', requiresInput: true };
+          return { success: false, message: 'ðŸ“ Please specify what task you want to create. For example: "Create task to water tomatoes"', requiresInput: true };
         }
         return await createTaskAPI(params[0], params[1], params[2], userId, authToken, baseURL);
       case 'LIST_TASKS':
         return await listTasksAPI(params[0] || 'all', userId, authToken, baseURL);
       case 'COMPLETE_TASK':
         if (!params[0]) {
-          return { success: false, message: '✅ Please specify which task you want to complete. For example: "Complete task 1"', requiresInput: true };
+          return { success: false, message: 'âœ… Please specify which task you want to complete. For example: "Complete task 1"', requiresInput: true };
         }
         return await completeTaskAPI(params[0], userId, authToken, baseURL);
       case 'LIST_ACTIVITIES':
         return await listActivitiesAPI(params[0], userId, authToken, baseURL);
       case 'ADD_ACTIVITY':
         if (!params[0] || !params[1]) {
-          return { success: false, message: '📊 Please specify crop name and activity details. For example: "Record fertilizer activity for tomatoes"', requiresInput: true };
+          return { success: false, message: 'ðŸ“Š Please specify crop name and activity details. For example: "Record fertilizer activity for tomatoes"', requiresInput: true };
         }
         return await addActivityAPI(params[0], params[1], params[2], params[3], userId, authToken, baseURL);
       case 'GET_MARKET_PRICES':
         if (!params[0]) {
-          return { success: false, message: '💰 Please specify which crop prices you want to check. For example: "Check tomato prices"', requiresInput: true };
+          return { success: false, message: 'ðŸ’° Please specify which crop prices you want to check. For example: "Check tomato prices"', requiresInput: true };
         }
         return await getMarketPricesAPI(params[0], userId, authToken, baseURL);
       default:
@@ -280,7 +280,7 @@ async function executeAction(action, userId, authToken, userLocation = null) {
  */
 async function addCropAPI(cropName, variety, userId, authToken, baseURL) {
   if (!cropName || cropName.trim() === '') {
-    return { success: false, message: '🌱 Please specify which crop you want to add. For example: "Add tomato" or "Add rice variety basmati"', requiresInput: true };
+    return { success: false, message: 'ðŸŒ± Please specify which crop you want to add. For example: "Add tomato" or "Add rice variety basmati"', requiresInput: true };
   }
 
   // Capitalize first letter of crop name and variety
@@ -313,9 +313,9 @@ async function addCropAPI(cropName, variety, userId, authToken, baseURL) {
   const result = await response.json();
   return {
     success: true,
-    message: `✅ 
+    message: `âœ… 
     
-    Successfully added ${formattedCropName}${formattedVariety ? ` (${formattedVariety})` : ''} to your farm! Planted on ${new Date().toLocaleDateString()}.\n\n🌱 Remember to water regularly and monitor for pests.`,
+    Successfully added ${formattedCropName}${formattedVariety ? ` (${formattedVariety})` : ''} to your farm! Planted on ${new Date().toLocaleDateString()}.\n\nðŸŒ± Remember to water regularly and monitor for pests.`,
     data: result
   };
 }
@@ -340,7 +340,7 @@ async function removeCropAPI(cropName, userId, authToken, baseURL) {
   if (!cropToDelete) {
     return {
       success: false,
-      message: `❌ Could not find a crop named "${cropName}" in your farm.\nAvailable crops: ${crops.map(c => c.name).join(', ') || 'None'}`
+      message: `âŒ Could not find a crop named "${cropName}" in your farm.\nAvailable crops: ${crops.map(c => c.name).join(', ') || 'None'}`
     };
   }
 
@@ -355,7 +355,7 @@ async function removeCropAPI(cropName, userId, authToken, baseURL) {
 
   return {
     success: true,
-    message: `✅ Successfully removed ${cropToDelete.name} from your farm.`
+    message: `âœ… Successfully removed ${cropToDelete.name} from your farm.`
   };
 }
 
@@ -373,7 +373,7 @@ async function listCropsAPI(userId, authToken, baseURL) {
   if (crops.length === 0) {
     return {
       success: true,
-      message: "📋 You don't have any crops planted yet. Would you like to add some?",
+      message: "ðŸ“‹ You don't have any crops planted yet. Would you like to add some?",
       data: []
     };
   }
@@ -384,7 +384,7 @@ async function listCropsAPI(userId, authToken, baseURL) {
 
   return {
     success: true,
-    message: `📋 You have ${crops.length} crop(s) on your farm:\n\n${cropList}`,
+    message: `ðŸ“‹ You have ${crops.length} crop(s) on your farm:\n\n${cropList}`,
     data: crops
   };
 }
@@ -409,7 +409,7 @@ async function getWeatherAPI(location, userId, authToken, baseURL, userLocation 
   if (!location || location.trim() === '') {
     return {
       success: false,
-      message: "🌤️ I'd be happy to get weather information for you! Please specify a location or allow location access. For example: 'What's the weather in Delhi?' or 'Get weather for Mumbai'",
+      message: "ðŸŒ¤ï¸ I'd be happy to get weather information for you! Please specify a location or allow location access. For example: 'What's the weather in Delhi?' or 'Get weather for Mumbai'",
       requiresInput: true
     };
   }
@@ -418,7 +418,7 @@ async function getWeatherAPI(location, userId, authToken, baseURL, userLocation 
   // In a real implementation, you would integrate with a weather API
   const mockWeatherData = {
     location: location,
-    temperature: Math.floor(Math.random() * 15) + 20, // 20-35°C
+    temperature: Math.floor(Math.random() * 15) + 20, // 20-35Â°C
     humidity: Math.floor(Math.random() * 40) + 40, // 40-80%
     conditions: ['Sunny', 'Partly cloudy', 'Cloudy', 'Light rain'][Math.floor(Math.random() * 4)],
     precipitation: Math.floor(Math.random() * 30),
@@ -430,7 +430,7 @@ async function getWeatherAPI(location, userId, authToken, baseURL, userLocation 
   };
 
   const forecastText = mockWeatherData.forecast.map(f =>
-    `${f.day}: ${f.conditions}, High: ${f.high}°C, Low: ${f.low}°C`
+    `${f.day}: ${f.conditions}, High: ${f.high}Â°C, Low: ${f.low}Â°C`
   ).join('\n');
 
   const locationSource = userLocation && !location.includes(userLocation.latitude.toString()) ?
@@ -438,7 +438,7 @@ async function getWeatherAPI(location, userId, authToken, baseURL, userLocation 
 
   return {
     success: true,
-    message: `🌤️ Weather for ${mockWeatherData.location}${locationSource}:\n\nCurrent: ${mockWeatherData.conditions}, ${mockWeatherData.temperature}°C, Humidity: ${mockWeatherData.humidity}%\n\nForecast:\n${forecastText}\n\n🌱 Farming tip: ${getFarmingTip(mockWeatherData)}`,
+    message: `ðŸŒ¤ï¸ Weather for ${mockWeatherData.location}${locationSource}:\n\nCurrent: ${mockWeatherData.conditions}, ${mockWeatherData.temperature}Â°C, Humidity: ${mockWeatherData.humidity}%\n\nForecast:\n${forecastText}\n\nðŸŒ± Farming tip: ${getFarmingTip(mockWeatherData)}`,
     data: mockWeatherData
   };
 }
@@ -508,7 +508,7 @@ async function createTaskAPI(title, description, cropName, userId, authToken, ba
     const result = await response.json();
     return {
       success: true,
-      message: `📝 Successfully created task: "${title}"${cropName ? ` for ${cropName}` : ''}!\n\n⏰ Due: ${new Date(taskData.dueDate).toLocaleDateString()}\n💡 You can view all your tasks by saying "show my tasks"`,
+      message: `ðŸ“ Successfully created task: "${title}"${cropName ? ` for ${cropName}` : ''}!\n\nâ° Due: ${new Date(taskData.dueDate).toLocaleDateString()}\nðŸ’¡ You can view all your tasks by saying "show my tasks"`,
       data: result
     };
   } catch (error) {
@@ -550,7 +550,7 @@ async function listTasksAPI(status, userId, authToken, baseURL) {
     if (!Array.isArray(tasks) || tasks.length === 0) {
       return {
         success: true,
-        message: `📋 No ${status === 'all' ? '' : status + ' '}tasks found.\n\n💡 You can create a new task by saying "Create task to water tomatoes"`,
+        message: `ðŸ“‹ No ${status === 'all' ? '' : status + ' '}tasks found.\n\nðŸ’¡ You can create a new task by saying "Create task to water tomatoes"`,
         data: []
       };
     }
@@ -563,7 +563,7 @@ async function listTasksAPI(status, userId, authToken, baseURL) {
 
     return {
       success: true,
-      message: `📋 Your ${status === 'all' ? '' : status + ' '}tasks (${Math.min(tasks.length, 10)} of ${tasks.length}):\n\n${taskList}${tasks.length > 10 ? '\n\n... and more in the app' : ''}`,
+      message: `ðŸ“‹ Your ${status === 'all' ? '' : status + ' '}tasks (${Math.min(tasks.length, 10)} of ${tasks.length}):\n\n${taskList}${tasks.length > 10 ? '\n\n... and more in the app' : ''}`,
       data: tasks
     };
   } catch (error) {
@@ -607,7 +607,7 @@ async function completeTaskAPI(taskIdentifier, userId, authToken, baseURL) {
     if (!targetTask) {
       return {
         success: false,
-        message: `❌ Could not find task "${taskIdentifier}".\n\nAvailable tasks:\n${tasks.slice(0, 5).map((task, index) => `${index + 1}. ${task.title}`).join('\n')}`
+        message: `âŒ Could not find task "${taskIdentifier}".\n\nAvailable tasks:\n${tasks.slice(0, 5).map((task, index) => `${index + 1}. ${task.title}`).join('\n')}`
       };
     }
 
@@ -629,7 +629,7 @@ async function completeTaskAPI(taskIdentifier, userId, authToken, baseURL) {
 
     return {
       success: true,
-      message: `✅ Successfully completed task: "${targetTask.title}"\n\n🎉 Great work! Keep up with your farming activities!`,
+      message: `âœ… Successfully completed task: "${targetTask.title}"\n\nðŸŽ‰ Great work! Keep up with your farming activities!`,
       data: await response.json()
     };
   } catch (error) {
@@ -683,7 +683,7 @@ async function listActivitiesAPI(cropName, userId, authToken, baseURL) {
     if (activities.length === 0) {
       return {
         success: true,
-        message: `📊 No activities found${cropName ? ` for ${cropName}` : ''}.\n\n💡 You can record activities by saying "Record fertilizer activity for tomatoes"`,
+        message: `ðŸ“Š No activities found${cropName ? ` for ${cropName}` : ''}.\n\nðŸ’¡ You can record activities by saying "Record fertilizer activity for tomatoes"`,
         data: []
       };
     }
@@ -695,7 +695,7 @@ async function listActivitiesAPI(cropName, userId, authToken, baseURL) {
 
     return {
       success: true,
-      message: `📊 Activities${cropName ? ` for ${cropName}` : ''} (${Math.min(activities.length, 10)} of ${activities.length}):\n\n${activityList}${activities.length > 10 ? '\n\n... and more in the app' : ''}`,
+      message: `ðŸ“Š Activities${cropName ? ` for ${cropName}` : ''} (${Math.min(activities.length, 10)} of ${activities.length}):\n\n${activityList}${activities.length > 10 ? '\n\n... and more in the app' : ''}`,
       data: activities
     };
   } catch (error) {
@@ -726,7 +726,7 @@ async function addActivityAPI(cropName, title, description, activityType, userId
     if (!targetCrop) {
       return {
         success: false,
-        message: `❌ Could not find crop "${cropName}".\nAvailable crops: ${crops.map(c => c.name).join(', ') || 'None'}`
+        message: `âŒ Could not find crop "${cropName}".\nAvailable crops: ${crops.map(c => c.name).join(', ') || 'None'}`
       };
     }
 
@@ -754,7 +754,7 @@ async function addActivityAPI(cropName, title, description, activityType, userId
     const result = await response.json();
     return {
       success: true,
-      message: `📊 Successfully recorded activity: "${title}" for ${targetCrop.name}!\n\n📅 Date: ${new Date().toLocaleDateString()}\n💡 You can view all activities by saying "show activities for ${targetCrop.name}"`,
+      message: `ðŸ“Š Successfully recorded activity: "${title}" for ${targetCrop.name}!\n\nðŸ“… Date: ${new Date().toLocaleDateString()}\nðŸ’¡ You can view all activities by saying "show activities for ${targetCrop.name}"`,
       data: result
     };
   } catch (error) {
@@ -778,12 +778,12 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
         const data = await response.json();
         if (data.success && data.data && data.data.length > 0) {
           const pricesText = data.data.map(price =>
-            `${price.crop_name}: ₹${(price.price / 100).toFixed(0)}/kg in ${price.city}`
+            `${price.crop_name}: â‚¹${(price.price / 100).toFixed(0)}/kg in ${price.city}`
           ).join('\n');
 
           return {
             success: true,
-            message: `💰 Top selling crops in the market:\n\n${pricesText}\n\n📈 These crops are currently in demand. Consider market trends when planning your next harvest!`,
+            message: `ðŸ’° Top selling crops in the market:\n\n${pricesText}\n\nðŸ“ˆ These crops are currently in demand. Consider market trends when planning your next harvest!`,
             data: data.data
           };
         }
@@ -792,7 +792,7 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
       // Fallback with mock data for best selling crops
       return {
         success: true,
-        message: `💰 Best selling crops in the market:\n\n🌾 Rice: ₹25-35/kg (High demand)\n🌽 Wheat: ₹22-28/kg (Stable demand)\n🥔 Potato: ₹15-25/kg (Seasonal peak)\n🍅 Tomato: ₹30-50/kg (Premium rates)\n🧅 Onion: ₹20-30/kg (Good demand)\n\n📈 These crops show strong market performance. Consider local conditions and farming expertise when choosing crops to grow.`,
+        message: `ðŸ’° Best selling crops in the market:\n\nðŸŒ¾ Rice: â‚¹25-35/kg (High demand)\nðŸŒ½ Wheat: â‚¹22-28/kg (Stable demand)\nðŸ¥” Potato: â‚¹15-25/kg (Seasonal peak)\nðŸ… Tomato: â‚¹30-50/kg (Premium rates)\nðŸ§… Onion: â‚¹20-30/kg (Good demand)\n\nðŸ“ˆ These crops show strong market performance. Consider local conditions and farming expertise when choosing crops to grow.`,
         data: []
       };
     }
@@ -813,9 +813,9 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
         if (marketData.results && marketData.results.length > 0) {
           const crop = marketData.results[0];
 
-          let trendIcon = '📊';
-          if (crop.trend === 'up') trendIcon = '📈';
-          else if (crop.trend === 'down') trendIcon = '📉';
+          let trendIcon = 'ðŸ“Š';
+          if (crop.trend === 'up') trendIcon = 'ðŸ“ˆ';
+          else if (crop.trend === 'down') trendIcon = 'ðŸ“‰';
 
           let trendText = '';
           if (crop.change && crop.change > 0) {
@@ -826,7 +826,7 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
 
           return {
             success: true,
-            message: `💰 Market price for ${cropName}:\n\n💵 Current price: ${crop.price}${ageText}\n📍 Location: ${crop.marketLocation}${trendText}\n\n💡 ${crop.isOldData ? 'Note: Showing recent available data. ' : ''}Consider local market variations when planning sales.`,
+            message: `ðŸ’° Market price for ${cropName}:\n\nðŸ’µ Current price: ${crop.price}${ageText}\nðŸ“ Location: ${crop.marketLocation}${trendText}\n\nðŸ’¡ ${crop.isOldData ? 'Note: Showing recent available data. ' : ''}Consider local market variations when planning sales.`,
             data: crop
           };
         }
@@ -852,7 +852,7 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
 
           return {
             success: true,
-            message: `💰 Market price for ${cropName}:\n\n💵 Latest price: ₹${(latest.price / 100).toFixed(0)}/kg\n📍 Location: ${latest.city}, ${latest.state}\n📊 Average (7 days): ₹${(avgPrice / 100).toFixed(0)}/kg\n📅 Last updated: ${new Date(latest.date).toLocaleDateString()}\n\n💡 Based on ${pricesData.count} recent price records.`,
+            message: `ðŸ’° Market price for ${cropName}:\n\nðŸ’µ Latest price: â‚¹${(latest.price / 100).toFixed(0)}/kg\nðŸ“ Location: ${latest.city}, ${latest.state}\nðŸ“Š Average (7 days): â‚¹${(avgPrice / 100).toFixed(0)}/kg\nðŸ“… Last updated: ${new Date(latest.date).toLocaleDateString()}\n\nðŸ’¡ Based on ${pricesData.count} recent price records.`,
             data: pricesData.data
           };
         }
@@ -875,7 +875,7 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
 
     return {
       success: true,
-      message: `💰 Estimated market price for ${cropName}:\n\n💵 Price range: ₹${(priceData.price / 100).toFixed(0)}/kg\n📍 ${priceData.location}\n\n⚠️ Note: Real-time data unavailable. Please check with local markets for current prices.`,
+      message: `ðŸ’° Estimated market price for ${cropName}:\n\nðŸ’µ Price range: â‚¹${(priceData.price / 100).toFixed(0)}/kg\nðŸ“ ${priceData.location}\n\nâš ï¸ Note: Real-time data unavailable. Please check with local markets for current prices.`,
       data: { estimated: true, price: priceData.price }
     };
 
@@ -883,7 +883,7 @@ async function getMarketPricesAPI(cropName, userId, authToken, baseURL) {
     console.error('Get market prices API error:', error);
     return {
       success: false,
-      message: `❌ Unable to fetch market prices for ${cropName || 'crops'}. ${error.message.includes('JSON') ? 'Market data service is temporarily unavailable.' : 'Please try again later.'}\n\n💡 You can check local markets or agricultural websites for current price information.`,
+      message: `âŒ Unable to fetch market prices for ${cropName || 'crops'}. ${error.message.includes('JSON') ? 'Market data service is temporarily unavailable.' : 'Please try again later.'}\n\nðŸ’¡ You can check local markets or agricultural websites for current price information.`,
       data: null
     };
   }
@@ -961,30 +961,11 @@ router.post('/', async (req, res) => {
       '\n\nNOTE: User originally communicated in Tamil. Respond in Tamil when appropriate, but process commands in English for consistency.' :
       '';
 
-    // ─── OFFLINE NLU ENGINE ────────────────────────────────────────────
+    // â”€â”€â”€ OFFLINE NLU ENGINE â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
     // Uses local keyword scoring + pattern matching instead of external AI.
-    // Works 100% offline — no API key or internet required.
+    // Works 100% offline â€” no API key or internet required.
 
-<<<<<<< HEAD
     // Use same pattern as other working Gemini calls in the codebase
-    let geminiText = "";
-    try {
-      const response = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`,
-        {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            contents: [{ parts: [{ text: prompt }] }]
-          })
-        }
-      );
-=======
-    console.log(`[NLU] Processing: "${translatedMessage}"`);
-    const nluResult = nluProcess(translatedMessage);
-    console.log(`[NLU] Intent: ${nluResult.intent} (confidence: ${nluResult.confidence.toFixed(2)}), Action: ${nluResult.actionString || 'none'}`);
->>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
-
     let finalMessage = nluResult.message;
     let actionResult = null;
 
@@ -997,16 +978,16 @@ router.post('/', async (req, res) => {
         finalMessage = actionResult.message;
 
         if (!actionResult.success && actionResult.requiresInput) {
-          // Action needs more info from the user — show the prompt
+          // Action needs more info from the user â€” show the prompt
           finalMessage = actionResult.message;
         } else if (!actionResult.success) {
-          finalMessage += '\n\n💡 You can also use the navigation menu to manage your crops manually.';
+          finalMessage += '\n\nðŸ’¡ You can also use the navigation menu to manage your crops manually.';
         }
       }
     }
 
     if (!finalMessage || finalMessage.trim() === '') {
-      finalMessage = "🌱 I'm your farming assistant! Try saying:\n• 'show my crops'\n• 'add tomato'\n• 'weather in Mumbai'\n• 'check rice price'\n• 'help' for all commands";
+      finalMessage = "ðŸŒ± I'm your farming assistant! Try saying:\nâ€¢ 'show my crops'\nâ€¢ 'add tomato'\nâ€¢ 'weather in Mumbai'\nâ€¢ 'check rice price'\nâ€¢ 'help' for all commands";
     }
 
     res.json({

@@ -1,0 +1,15 @@
+{
+  "platform": "android",
+  "releaseState": "draft",
+  "latestVersion": "1.0.0",
+  "latestVersionCode": 1,
+  "minimumSupportedVersionCode": 1,
+  "updateType": "none",
+  "downloadUrl": "https://github.com/MATHANK-074/CROP-CARE-CREW/releases/download/v1.0.0/KrishiGuard-v1.0.0.apk",
+  "sha256": null,
+  "releaseNotes": {
+    "en": "Initial KrishiGuard Android release with offline crop advisory, disease screening, market intelligence, and persistent authentication.",
+    "ta": "ஆஃப்லைன் பயிர் ஆலோசனை, நோய் கண்டறிதல், சந்தை விலை தகவல் மற்றும் நிலையான உள்நுழைவுடன் கூடிய கிருஷிகார்ட் முதல் ஆண்ட்ராய்டு பதிப்பு."
+  },
+  "publishedAt": "2026-12-29T00:00:00.000Z"
+}

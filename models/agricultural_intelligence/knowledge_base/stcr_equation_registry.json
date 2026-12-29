@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "automaticDosageGenerationEnabled": false,
+  "status": "DISABLED_REQUIRES_VALIDATED_COEFFICIENTS",
+  "preserveFarmerLabPrescription": true,
+  "sourceId": "icar_iiss_stcr",
+  "descriptionEn": "STCR-IPNS quantitative target-yield equations (FN, FP2O5, FK2O) are intentionally disabled until crop-, soil-series-, and region-validated ICAR/TNAU coefficients are formally approved. Any fertilizer dosage printed on the farmer's lab Soil Health Card is preserved verbatim without modification.",
+  "descriptionTa": "ICAR/TNAU பயிர் மற்றும் மண் வகைக்கான சரிபார்க்கப்பட்ட STCR-IPNS சமன்பாட்டுக் குணகங்கள் அங்கீகரிக்கப்படும் வரை தானியங்கி உர அளவு கணக்கீடு நிறுத்தி வைக்கப்பட்டுள்ளது. விவசாயியின் மண் வள அட்டையில் உள்ள ஆய்வக உரப் பரிந்துரை மாற்றமின்றி அப்படியே காட்டப்படும்.",
+  "equations": []
+}
+

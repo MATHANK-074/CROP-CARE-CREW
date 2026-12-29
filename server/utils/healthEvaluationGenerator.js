@@ -1,12 +1,9 @@
-const axios = require('axios');
+﻿const axios = require('axios');
 const LOCAL_AI_URL = process.env.LOCAL_AI_URL || 'http://localhost:8000/generate';
 
 const generateHealthEvaluation = async (cowData, medicalRecords) => {
   try {
-<<<<<<< HEAD
     const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash" });
-=======
->>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
 
     const prompt = `
     You are an expert veterinarian and farm manager AI assistant.

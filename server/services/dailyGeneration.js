@@ -1,9 +1,11 @@
+const { businessStart, assessment } = require('../utils/irrigationSafety');
 const Task = require('../models/Task');
 const Crop = require('../models/Crop');
 const Activity = require('../models/Activity');
 
 // Helper used by both route and testing endpoint
-async function generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay = 5) {
+async function generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay = 5, now = new Date()) {
+  today = businessStart(today);
   const tasks = [];
   const cropName = crop.name || crop.cropName;
   const userId = crop.user;
@@ -12,7 +14,7 @@ async function generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay 
 
   // Get recent activities for this crop (last 30 days)
   const thirtyDaysAgo = new Date(today);
-  thirtyDaysAgo.setDate(thirtyDaysAgo.getDate() - 30);
+  thirtyDaysAgo.setUTCDate(thirtyDaysAgo.getUTCDate() - 30);
 
   const recentActivities = await Activity.find({
     crop: crop._id,
@@ -23,7 +25,7 @@ async function generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay 
   const getLastActivityOfType = (activityType) => {
     return recentActivities.find(activity =>
       activity.activityType === activityType ||
-      activity.title.toLowerCase().includes(activityType.toLowerCase())
+      (activity.title || '').toLowerCase().includes(activityType.toLowerCase())
     );
   };
 
@@ -40,56 +42,8 @@ async function generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay 
 
   // 1) Irrigation recommendation
   if (crop.status === 'Growing') {
-    const lastWateringActivity = getLastActivityOfType('watering') ||
-      getLastActivityOfType('irrigation') ||
-      recentActivities.find(a => a.title.toLowerCase().includes('water'));
-
-    const lastWatered = lastWateringActivity ? lastWateringActivity.date :
-      (crop.lastIrrigation ? new Date(crop.lastIrrigation) : null);
-
-    const daysSinceWater = lastWatered
-      ? Math.floor((today - lastWatered) / (1000 * 60 * 60 * 24))
-      : 5;
-
-    let waterInterval = 2;
-    let waterAdvice = '';
-
-    if (cropName.toLowerCase().includes('rice') || cropName.toLowerCase().includes('paddy')) {
-      waterInterval = 1;
-      waterAdvice = 'Keep water level 2-3 inches above soil. Rice requires constant moisture.';
-    } else if (cropName.toLowerCase().includes('wheat') || cropName.toLowerCase().includes('corn') ||
-      cropName.toLowerCase().includes('maize')) {
-      waterInterval = 3;
-      waterAdvice = 'Deep watering is better than frequent shallow watering for grain crops.';
-    } else if (cropName.toLowerCase().includes('tomato') || cropName.toLowerCase().includes('pepper')) {
-      waterInterval = 2;
-      waterAdvice = 'Water at soil level to avoid wetting leaves and preventing disease.';
-    } else if (cropName.toLowerCase().includes('lettuce') || cropName.toLowerCase().includes('spinach')) {
-      waterInterval = 1;
-      waterAdvice = 'Leafy greens need consistent moisture but avoid waterlogging.';
-    } else {
-      waterAdvice = 'Check soil moisture 2 inches deep - water if dry to touch.';
-    }
-
-    if (daysSinceWater >= waterInterval) {
-      const urgency = daysSinceWater > waterInterval + 2 ? 'URGENT' : '';
-      const lastWaterInfo = lastWateringActivity ?
-        `Last watered on ${lastWateringActivity.date.toLocaleDateString()} (${daysSinceWater} days ago)` :
-        `No recent watering recorded (${daysSinceWater} days since last irrigation)`;
-
-      tasks.push({
-        crop: crop._id,
-        user: crop.user,
-        title: `${urgency ? urgency + ' - ' : ''}Water ${cropName}`,
-        description: `🚿 IRRIGATION NEEDED\n\n📅 ${lastWaterInfo}\n\n💡 ${waterAdvice}\n\n🔍 Check: Soil moisture at root level, leaf drooping, and weather forecast before watering.`,
-        category: 'irrigation',
-        priority: daysSinceWater > waterInterval + 2 ? 'high' : 'medium',
-        dueDate: today,
-        images: [], resources: [], feedback: {},
-        source: 'system_generated',
-        generationFactors: { cropStage: crop.status, weather: { daysSinceWater } }
-      });
-    }
+    const check = assessment(crop, recentActivities, today, now);
+    if (check) tasks.push(check);
 
     // 2) Fertilization
 
@@ -262,15 +216,25 @@ async function generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay 
   return limitedTasks;
 }
 
-async function ensureDailyTasksForUser(userId, maxTasksPerDay = 5) {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
+const inFlight = new Map();
+function ensureDailyTasksForUser(userId, maxTasksPerDay = 5) {
+  const now = new Date();
+  const today = businessStart(now);
+  const key = String(userId) + ':' + today.getTime();
+  if (!inFlight.has(key)) {
+    inFlight.set(key, generateForDay(userId, maxTasksPerDay, today, now)
+      .finally(() => inFlight.delete(key)));
+  }
+  return inFlight.get(key);
+}
+
+async function generateForDay(userId, maxTasksPerDay, today, now) {
 
   console.log(`Ensuring daily tasks for user ${userId} (max: ${maxTasksPerDay} per crop)`);
 
-  const existing = await Task.getTodaysGeneration(userId);
+  const existing = await Task.getTodaysGeneration(userId, today);
   if (existing && existing.status === 'done') {
-    const tasks = await Task.find({ _id: { $in: existing.dailyGeneration.taskIds }, status: 'pending' })
+    const tasks = await Task.find({ user: userId, _id: { $in: existing.dailyGeneration.taskIds }, status: 'pending' })
       .populate('crop', 'name variety status')
       .sort({ priority: -1 });
     return { success: true, tasks, generated: false, generatedAt: existing.createdAt, totalGenerated: existing.dailyGeneration.tasksGenerated, completionPercentage: existing.completionPercentage };
@@ -285,10 +249,10 @@ async function ensureDailyTasksForUser(userId, maxTasksPerDay = 5) {
   const tasks = [];
   const taskIds = [];
   const cropsProcessed = [];
-  const dayOfWeek = today.getDay();
+  const dayOfWeek = new Date(today.getTime() + 12 * 3600000).getUTCDay();
 
   for (const crop of crops) {
-    const cropTasks = await generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay);
+    const cropTasks = await generateDailyTasksForCrop(crop, today, dayOfWeek, maxTasksPerDay, now);
     if (cropTasks.length > 0) {
       const savedTasks = await Task.insertMany(cropTasks);
       tasks.push(...savedTasks);
@@ -299,7 +263,7 @@ async function ensureDailyTasksForUser(userId, maxTasksPerDay = 5) {
 
   const tracker = new Task({
     user: userId,
-    title: `Daily Generation - ${today.toDateString()}`,
+    title: `Daily Generation - ${today.toLocaleDateString('sv-SE', { timeZone: 'Asia/Kolkata' })}`,
     description: `Daily task generation tracking record`,
     category: 'general',
     dueDate: today,
@@ -316,7 +280,7 @@ async function ensureDailyTasksForUser(userId, maxTasksPerDay = 5) {
   });
   await tracker.save();
 
-  const populatedTasks = await Task.find({ _id: { $in: taskIds } })
+  const populatedTasks = await Task.find({ user: userId, _id: { $in: taskIds } })
     .populate('crop', 'name variety status')
     .sort({ priority: -1 });
 

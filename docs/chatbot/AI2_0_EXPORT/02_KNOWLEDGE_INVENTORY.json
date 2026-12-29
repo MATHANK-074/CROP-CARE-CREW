@@ -1,0 +1,127 @@
+{
+  "exportedAt": "2026-12-28T04:22:16.268Z",
+  "totalDatasets": 14,
+  "datasets": [
+    {
+      "id": "crop_suitability_v1",
+      "domain": "crop_suitability",
+      "path": "server/data/crops/krishiguard_crop_knowledge_v1.json",
+      "format": "json",
+      "recordCount": 12,
+      "status": "research_seed_requires_local_agronomist_validation"
+    },
+    {
+      "id": "disease_symptom_v1",
+      "domain": "plant_diseases",
+      "path": "server/data/disease/disease_symptom_knowledge_v1.json",
+      "format": "json",
+      "recordCount": 5,
+      "status": "SCREENING_ONLY"
+    },
+    {
+      "id": "pest_knowledge_v2",
+      "domain": "pest_and_crop_protection",
+      "path": "server/data/pests/krishiguard_pest_knowledge_v2.json",
+      "format": "json",
+      "recordCount": 62,
+      "beneficialGroups": 11,
+      "status": "SOURCE_BACKED_EXPANSION_NOT_FIELD_VALIDATED"
+    },
+    {
+      "id": "nutrient_deficiency_v1",
+      "domain": "nutrient_deficiency",
+      "path": "server/data/nutrients/krishiguard_nutrient_deficiency_knowledge_v1.json",
+      "format": "json",
+      "recordCount": 36,
+      "status": "Six originally discussed farm crops, independent of Mesabo disease model coverage. No crop inference or cross-crop rule reuse. Confirm actual project crop IDs during integration."
+    },
+    {
+      "id": "stcr_rules",
+      "domain": "soil_and_fertilizer",
+      "path": "server/data/stcrRules.json",
+      "format": "json",
+      "recordCount": 5,
+      "status": "STCR_GATED"
+    },
+    {
+      "id": "cattle_care_v1",
+      "domain": "livestock",
+      "path": "server/data/livestock/cattle_care_knowledge_v1.json",
+      "format": "json",
+      "recordCount": 28,
+      "status": "PROTOTYPE_REFERENCE"
+    },
+    {
+      "id": "cattle_feed_rules_v1",
+      "domain": "livestock",
+      "path": "server/data/livestock/cattle_feed_rules_v1.json",
+      "format": "json",
+      "recordCount": 11,
+      "status": "PROTOTYPE_REFERENCE"
+    },
+    {
+      "id": "tn_cattle_feed_v1",
+      "domain": "livestock",
+      "path": "server/data/livestock/tamil_nadu_cattle_feed_v1.json",
+      "format": "json",
+      "recordCount": 30,
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "id": "crop_task_profiles",
+      "domain": "farm_tasks",
+      "path": "server/knowledge/cropTaskKnowledge/crops/*/cropProfile.json",
+      "format": "json",
+      "recordCount": 6,
+      "status": "DETERMINISTIC_RULES"
+    },
+    {
+      "id": "crop_task_rules",
+      "domain": "farm_tasks",
+      "path": "server/knowledge/cropTaskKnowledge/rules.json",
+      "format": "json",
+      "recordCount": 8,
+      "status": "DETERMINISTIC_RULES"
+    },
+    {
+      "id": "disease_recovery_advisories",
+      "domain": "disease_recovery",
+      "path": "server/services/treatmentRecoveryAdvisoryService.js",
+      "format": "js_module",
+      "recordCount": 11,
+      "status": "SOURCE_BACKED_SCREENING"
+    },
+    {
+      "id": "fertilizer_catalogue_ts",
+      "domain": "chemical_and_organic_fertilizers",
+      "path": "mobile app/data/fertilizerCatalogue.ts",
+      "format": "typescript",
+      "recordCount": 45,
+      "breakdown": {
+        "chemical": 30,
+        "organic": 15
+      },
+      "status": "REFERENCE_CATALOGUE"
+    },
+    {
+      "id": "tools_references_ts",
+      "domain": "disease_and_protection_references",
+      "path": "mobile app/data/toolsReferences.ts",
+      "format": "typescript",
+      "recordCount": 20,
+      "breakdown": {
+        "diseaseAdvisories": 10,
+        "protectionReferences": 10
+      },
+      "status": "REFERENCE_CATALOGUE"
+    },
+    {
+      "id": "chatbot_knowledge_index_v1",
+      "domain": "unified_assistant_index",
+      "path": "server/data/assistant/krishiguard_chatbot_knowledge_index_v1.json",
+      "format": "json",
+      "recordCount": 183,
+      "status": "AI2_NORMALIZED_INDEX"
+    }
+  ]
+}

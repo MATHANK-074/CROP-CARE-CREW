@@ -1,13 +1,34 @@
+const { businessStart } = require('../utils/irrigationSafety');
 const mongoose = require('mongoose');
+const crypto = require('crypto');
 
 const taskSchema = new mongoose.Schema({
+  taskId: {
+    type: String,
+    default: () => crypto.randomUUID(),
+    index: true
+  },
+  farmId: {
+    type: String,
+    default: null,
+    index: true
+  },
+  cycleId: {
+    type: String,
+    default: null,
+    index: true
+  },
+  cropName: {
+    type: String,
+    default: '',
+    trim: true
+  },
   crop: {
     type: mongoose.Schema.Types.ObjectId,
     ref: 'Crop',
     required: function () {
-      // Only required for individual tasks, not for daily generation trackers
-      // Allow null for general tasks that aren't crop-specific
-      return this.generationType !== 'daily_generation_tracker' &&
+      return !this.farmId &&
+        this.generationType !== 'daily_generation_tracker' &&
         this.category !== 'general';
     }
   },
@@ -57,9 +78,113 @@ const taskSchema = new mongoose.Schema({
   // Status tracking
   status: {
     type: String,
-    enum: ['pending', 'done', 'skipped'],
+    enum: ['pending', 'in_progress', 'done', 'skipped', 'postponed', 'cancelled', 'unconfirmed'],
     default: 'pending'
   },
+  uiCategory: {
+    type: String,
+    enum: ['irrigation', 'nutrition', 'crop_protection', 'field_work', 'harvest', 'personal', 'cattle_care', 'cattle_feeding', null],
+    default: null
+  },
+  taskDomain: {
+    type: String,
+    enum: ['crop', 'cattle_care', 'cattle_feeding', 'general'],
+    default: 'crop',
+    index: true
+  },
+  animalId: {
+    type: mongoose.Schema.Types.ObjectId,
+    ref: 'Livestock',
+    default: null,
+    index: true
+  },
+  animalName: { type: String, default: '', trim: true },
+  careTemplateId: { type: String, default: '', trim: true, index: true },
+  careCategory: { type: String, default: '', trim: true },
+  session: {
+    type: String,
+    enum: ['morning', 'afternoon', 'evening', 'custom', null],
+    default: null
+  },
+  scheduledLocalDate: { type: String, default: '', trim: true },
+  safetyWarning: { type: String, default: '', trim: true },
+  titleTa: { type: String, default: '', trim: true },
+  descriptionTa: { type: String, default: '', trim: true },
+  safetyWarningTa: { type: String, default: '', trim: true },
+  customCategory: { type: String, default: '', trim: true, maxlength: 60 },
+  dueTime: { type: String, default: '', trim: true, maxlength: 20 },
+  originalDueDate: { type: Date, default: null },
+  followUpDate: { type: Date, default: null },
+  postponedCount: { type: Number, default: 0 },
+  reasonCode: { type: String, default: '', trim: true, maxlength: 60 },
+  remarks: { type: String, default: '', trim: true, maxlength: 500 },
+  completionIdempotencyKey: { type: String, default: '' },
+  postponementHistory: {
+    type: [
+      {
+        fromDate: Date,
+        toDate: Date,
+        reasonCode: String,
+        reason: String,
+        recordedAt: { type: Date, default: Date.now },
+      },
+    ],
+    default: [],
+  },
+  taskHistory: {
+    type: [
+      {
+        eventType: String,
+        fromStatus: String,
+        toStatus: String,
+        originalDueDate: Date,
+        followUpDate: Date,
+        reasonCode: String,
+        remarks: String,
+        actualActivityDate: Date,
+        linkedRecordId: String,
+        recordedAt: { type: Date, default: Date.now },
+      },
+    ],
+    default: [],
+  },
+  taskSource: {
+    type: String,
+    enum: [
+      'auto_lifecycle',
+      'adaptive_assessment',
+      'farmer_created',
+      'recurring_reminder',
+      'cattle_auto_care',
+      'cattle_farmer_configured',
+      'cattle_event_review',
+      'cattle_vet_confirmed'
+    ],
+    default: 'auto_lifecycle',
+  },
+  ruleRef: { type: String, default: '' },
+  ruleVersion: { type: String, default: '' },
+  generationReason: { type: String, default: '' },
+  generationKey: { type: String, default: undefined },
+  idempotencyKey: { type: String, default: undefined },
+  recurrence: {
+    frequency: {
+      type: String,
+      enum: ['none', 'daily', 'weekly', 'monthly', 'custom'],
+      default: 'none',
+    },
+    intervalDays: { type: Number, default: null },
+    seriesId: { type: String, default: null },
+  },
+  reminderEnabled: { type: Boolean, default: false },
+  linkedRecordType: { type: String, default: '' },
+  linkedRecordId: { type: String, default: '' },
+  activityRecordType: { type: String, default: '' },
+  activityRecordId: { type: String, default: '' },
+  completedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User', default: null },
+  completionOutcome: { type: String, default: '' },
+  completionNotes: { type: String, default: '' },
+  completionPhotos: { type: [String], default: [] },
   completedDate: {
     type: Date
   },
@@ -76,6 +201,7 @@ const taskSchema = new mongoose.Schema({
       temperature: Number,
       rainfall: Number
     },
+    irrigationHistoryState: { type: String, enum: ['UNKNOWN', 'INVALID', 'RECORDED'] },
     cropStage: String,
     diseaseRisk: {
       disease: String,
@@ -100,9 +226,7 @@ const taskSchema = new mongoose.Schema({
       type: Date,
       set: function (date) {
         if (!date) return date;
-        const d = new Date(date);
-        d.setHours(0, 0, 0, 0); // Set to start of day
-        return d;
+        return businessStart(date);
       }
     },
 
@@ -188,6 +312,14 @@ taskSchema.index({ category: 1 });
 // Indexes for daily generation tracking
 taskSchema.index({ user: 1, generationType: 1, 'dailyGeneration.date': 1 }, { unique: true, partialFilterExpression: { generationType: 'daily_generation_tracker' } });
 taskSchema.index({ generationType: 1, 'dailyGeneration.date': 1, status: 1 });
+taskSchema.index(
+  { user: 1, farmId: 1, generationKey: 1 },
+  { unique: true, partialFilterExpression: { generationKey: { $type: 'string' } } }
+);
+taskSchema.index(
+  { user: 1, idempotencyKey: 1 },
+  { unique: true, partialFilterExpression: { idempotencyKey: { $type: 'string' } } }
+);
 
 // Virtual for completion percentage (only for daily generation trackers)
 taskSchema.virtual('completionPercentage').get(function () {
@@ -201,9 +333,8 @@ taskSchema.set('toJSON', { virtuals: true });
 taskSchema.set('toObject', { virtuals: true });
 
 // Static method to check if tasks were already generated for today
-taskSchema.statics.isGeneratedToday = async function (userId) {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
+taskSchema.statics.isGeneratedToday = async function (userId, now = new Date()) {
+  const today = businessStart(now);
 
   const generation = await this.findOne({
     user: userId,
@@ -216,9 +347,8 @@ taskSchema.statics.isGeneratedToday = async function (userId) {
 };
 
 // Static method to get today's generation record
-taskSchema.statics.getTodaysGeneration = async function (userId) {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
+taskSchema.statics.getTodaysGeneration = async function (userId, now = new Date()) {
+  const today = businessStart(now);
 
   return await this.findOne({
     user: userId,

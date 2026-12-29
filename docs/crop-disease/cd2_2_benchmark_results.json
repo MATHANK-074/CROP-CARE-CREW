@@ -1,0 +1,1686 @@
+{
+  "runtime": {
+    "python": "3.12.10",
+    "torch": "2.16.0+cpu",
+    "cuda": false,
+    "cpu_threads": 10
+  },
+  "models": {
+    "V3-M01_tomato_224": {
+      "load_ms": 2563.5,
+      "cold_ms": 766.8,
+      "warm_ms": 583.53,
+      "rss_mb": 566.1,
+      "num_classes": 13
+    },
+    "V3-M01_tomato_288": {
+      "load_ms": 2593.2,
+      "cold_ms": 821.83,
+      "warm_ms": 763.29,
+      "rss_mb": 777.8,
+      "num_classes": 13
+    },
+    "V3-M02_potato_224": {
+      "load_ms": 2628.6,
+      "cold_ms": 725.56,
+      "warm_ms": 534.55,
+      "rss_mb": 974.1,
+      "num_classes": 3
+    },
+    "V3-M02_potato_288": {
+      "load_ms": 2793.7,
+      "cold_ms": 803.11,
+      "warm_ms": 770.61,
+      "rss_mb": 1158.9,
+      "num_classes": 3
+    },
+    "M04_agromind_512": {
+      "load_ms": 7583.1,
+      "cold_ms": 3758.59,
+      "warm_ms": 3741.96,
+      "rss_mb": 1690.5,
+      "num_classes": 88
+    },
+    "M05_mesabo_224": {
+      "load_ms": 1441.4,
+      "cold_ms": 389.96,
+      "warm_ms": 331.89,
+      "rss_mb": 1777.8,
+      "num_classes": 38
+    }
+  },
+  "independent_predictions": [
+    {
+      "file": "potato_late_blight_1.jpg",
+      "ground_truth": "potato_late_blight",
+      "license": "CC BY-SA 4.0",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.5193
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.5193
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.4126
+            },
+            {
+              "label": "Septoria Leaf Spot",
+              "score": 0.0156
+            }
+          ],
+          "ms": 578.13
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.4454
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.4454
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.4418
+            },
+            {
+              "label": "Spider Mites",
+              "score": 0.0236
+            }
+          ],
+          "ms": 803.6
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.8451
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.8451
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1169
+            },
+            {
+              "label": "Healthy",
+              "score": 0.038
+            }
+          ],
+          "ms": 570.96
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7753
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7753
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1591
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0656
+            }
+          ],
+          "ms": 796.94
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Pepper_bell__healthy",
+            "score": 0.3042
+          },
+          "top3": [
+            {
+              "label": "Pepper_bell__healthy",
+              "score": 0.3042
+            },
+            {
+              "label": "Potato__late_blight",
+              "score": 0.3038
+            },
+            {
+              "label": "Potato__early_blight",
+              "score": 0.23
+            }
+          ],
+          "ms": 3958.83
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Tomato___Late_blight",
+            "score": 0.2578
+          },
+          "top3": [
+            {
+              "label": "Tomato___Late_blight",
+              "score": 0.2578
+            },
+            {
+              "label": "Squash___Powdery_mildew",
+              "score": 0.1844
+            },
+            {
+              "label": "Strawberry___Leaf_scorch",
+              "score": 0.0724
+            }
+          ],
+          "ms": 345.53
+        }
+      }
+    },
+    {
+      "file": "potato_late_blight_2.jpg",
+      "ground_truth": "potato_late_blight",
+      "license": "CC BY 3.0 us",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.619
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.619
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1595
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0387
+            }
+          ],
+          "ms": 568.83
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.5639
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.5639
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1766
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0639
+            }
+          ],
+          "ms": 799.78
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.8283
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.8283
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1584
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0134
+            }
+          ],
+          "ms": 571.51
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7743
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7743
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1873
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0385
+            }
+          ],
+          "ms": 784.13
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Potato__late_blight",
+            "score": 0.6857
+          },
+          "top3": [
+            {
+              "label": "Potato__late_blight",
+              "score": 0.6857
+            },
+            {
+              "label": "Rice__neck_blast",
+              "score": 0.3059
+            },
+            {
+              "label": "Potato__early_blight",
+              "score": 0.0047
+            }
+          ],
+          "ms": 3785.89
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Tomato___healthy",
+            "score": 0.4433
+          },
+          "top3": [
+            {
+              "label": "Tomato___healthy",
+              "score": 0.4433
+            },
+            {
+              "label": "Potato___healthy",
+              "score": 0.08
+            },
+            {
+              "label": "Grape___healthy",
+              "score": 0.0444
+            }
+          ],
+          "ms": 340.61
+        }
+      }
+    },
+    {
+      "file": "tomato_late_blight_1.jpg",
+      "ground_truth": "tomato_late_blight",
+      "license": "CC BY 2.0",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.932
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.932
+            },
+            {
+              "label": "Leaf Mold",
+              "score": 0.016
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.0094
+            }
+          ],
+          "ms": 574.47
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.8031
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.8031
+            },
+            {
+              "label": "Leaf Mold",
+              "score": 0.0683
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.04
+            }
+          ],
+          "ms": 776.64
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7986
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7986
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1789
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0225
+            }
+          ],
+          "ms": 575.86
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7695
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7695
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1817
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0487
+            }
+          ],
+          "ms": 792.32
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Potato__late_blight",
+            "score": 0.962
+          },
+          "top3": [
+            {
+              "label": "Potato__late_blight",
+              "score": 0.962
+            },
+            {
+              "label": "Potato__early_blight",
+              "score": 0.0186
+            },
+            {
+              "label": "Wheat__healthy",
+              "score": 0.0119
+            }
+          ],
+          "ms": 3695.86
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Potato___Late_blight",
+            "score": 0.4272
+          },
+          "top3": [
+            {
+              "label": "Potato___Late_blight",
+              "score": 0.4272
+            },
+            {
+              "label": "Tomato___Late_blight",
+              "score": 0.3946
+            },
+            {
+              "label": "Tomato___Early_blight",
+              "score": 0.0968
+            }
+          ],
+          "ms": 340.53
+        }
+      }
+    },
+    {
+      "file": "tomato_late_blight_2.jpg",
+      "ground_truth": "tomato_late_blight",
+      "license": "CC BY-SA 2.0",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.3495
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.3495
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.3206
+            },
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.0583
+            }
+          ],
+          "ms": 579.78
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.424
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.424
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1429
+            },
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.0938
+            }
+          ],
+          "ms": 806.71
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.8539
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.8539
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.1086
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0375
+            }
+          ],
+          "ms": 589.64
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7541
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7541
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.166
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0798
+            }
+          ],
+          "ms": 811.28
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Sugarcane__healthy",
+            "score": 0.9719
+          },
+          "top3": [
+            {
+              "label": "Sugarcane__healthy",
+              "score": 0.9719
+            },
+            {
+              "label": "Potato__late_blight",
+              "score": 0.0225
+            },
+            {
+              "label": "Coffee__healthy",
+              "score": 0.0026
+            }
+          ],
+          "ms": 4272.66
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Tomato___Late_blight",
+            "score": 0.9662
+          },
+          "top3": [
+            {
+              "label": "Tomato___Late_blight",
+              "score": 0.9662
+            },
+            {
+              "label": "Apple___Apple_scab",
+              "score": 0.0177
+            },
+            {
+              "label": "Tomato___Early_blight",
+              "score": 0.0083
+            }
+          ],
+          "ms": 381.33
+        }
+      }
+    },
+    {
+      "file": "negative_soil_1.jpg",
+      "ground_truth": "negative_soil",
+      "license": "Public domain",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Verticillium Wilt",
+            "score": 0.1826
+          },
+          "top3": [
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.1826
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.148
+            },
+            {
+              "label": "Fusarium Wilt",
+              "score": 0.1169
+            }
+          ],
+          "ms": 558.81
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Verticillium Wilt",
+            "score": 0.1391
+          },
+          "top3": [
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.1391
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.1288
+            },
+            {
+              "label": "Healthy",
+              "score": 0.1187
+            }
+          ],
+          "ms": 803.39
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.5499
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.5499
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.386
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0641
+            }
+          ],
+          "ms": 579.46
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.5991
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.5991
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.3299
+            },
+            {
+              "label": "Healthy",
+              "score": 0.071
+            }
+          ],
+          "ms": 789.05
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Potato__early_blight",
+            "score": 0.8007
+          },
+          "top3": [
+            {
+              "label": "Potato__early_blight",
+              "score": 0.8007
+            },
+            {
+              "label": "Wheat__healthy",
+              "score": 0.1257
+            },
+            {
+              "label": "Pepper_bell__healthy",
+              "score": 0.0285
+            }
+          ],
+          "ms": 3986.37
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+            "score": 0.37
+          },
+          "top3": [
+            {
+              "label": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+              "score": 0.37
+            },
+            {
+              "label": "Squash___Powdery_mildew",
+              "score": 0.0738
+            },
+            {
+              "label": "Grape___healthy",
+              "score": 0.0631
+            }
+          ],
+          "ms": 327.74
+        }
+      }
+    },
+    {
+      "file": "negative_soil_2.jpg",
+      "ground_truth": "negative_soil",
+      "license": "Public domain",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Fusarium Wilt",
+            "score": 0.3732
+          },
+          "top3": [
+            {
+              "label": "Fusarium Wilt",
+              "score": 0.3732
+            },
+            {
+              "label": "Septoria Leaf Spot",
+              "score": 0.2001
+            },
+            {
+              "label": "Target Spot",
+              "score": 0.0804
+            }
+          ],
+          "ms": 574.06
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Fusarium Wilt",
+            "score": 0.3241
+          },
+          "top3": [
+            {
+              "label": "Fusarium Wilt",
+              "score": 0.3241
+            },
+            {
+              "label": "Septoria Leaf Spot",
+              "score": 0.2101
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0888
+            }
+          ],
+          "ms": 804.66
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.8252
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.8252
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.1311
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0437
+            }
+          ],
+          "ms": 581.58
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.6656
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.6656
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.2779
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0565
+            }
+          ],
+          "ms": 784.98
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Wheat__healthy",
+            "score": 1.0
+          },
+          "top3": [
+            {
+              "label": "Wheat__healthy",
+              "score": 1.0
+            },
+            {
+              "label": "Apple__black_rot",
+              "score": 0.0
+            },
+            {
+              "label": "Apple__healthy",
+              "score": 0.0
+            }
+          ],
+          "ms": 3812.39
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Tomato___Late_blight",
+            "score": 0.1709
+          },
+          "top3": [
+            {
+              "label": "Tomato___Late_blight",
+              "score": 0.1709
+            },
+            {
+              "label": "Potato___Late_blight",
+              "score": 0.1361
+            },
+            {
+              "label": "Tomato___healthy",
+              "score": 0.0964
+            }
+          ],
+          "ms": 368.7
+        }
+      }
+    },
+    {
+      "file": "potato_early_blight_1.jpg",
+      "ground_truth": "potato_early_blight",
+      "license": "CC BY 3.0 us",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.9377
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.9377
+            },
+            {
+              "label": "Septoria Leaf Spot",
+              "score": 0.0099
+            },
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.0083
+            }
+          ],
+          "ms": 720.37
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.8795
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.8795
+            },
+            {
+              "label": "Septoria Leaf Spot",
+              "score": 0.0222
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.0145
+            }
+          ],
+          "ms": 896.02
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7556
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7556
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.2238
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0206
+            }
+          ],
+          "ms": 578.24
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.69
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.69
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.2629
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0471
+            }
+          ],
+          "ms": 804.68
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Potato__early_blight",
+            "score": 0.9936
+          },
+          "top3": [
+            {
+              "label": "Potato__early_blight",
+              "score": 0.9936
+            },
+            {
+              "label": "Potato__late_blight",
+              "score": 0.0062
+            },
+            {
+              "label": "Pepper_bell__bacterial_spot",
+              "score": 0.0001
+            }
+          ],
+          "ms": 3974.19
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Tomato___Late_blight",
+            "score": 0.5242
+          },
+          "top3": [
+            {
+              "label": "Tomato___Late_blight",
+              "score": 0.5242
+            },
+            {
+              "label": "Potato___Late_blight",
+              "score": 0.1362
+            },
+            {
+              "label": "Tomato___Early_blight",
+              "score": 0.1328
+            }
+          ],
+          "ms": 362.46
+        }
+      }
+    },
+    {
+      "file": "potato_early_blight_2.jpg",
+      "ground_truth": "potato_early_blight",
+      "license": "CC BY 3.0 us",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Fusarium Wilt",
+            "score": 0.647
+          },
+          "top3": [
+            {
+              "label": "Fusarium Wilt",
+              "score": 0.647
+            },
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.1731
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.0617
+            }
+          ],
+          "ms": 539.18
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Fusarium Wilt",
+            "score": 0.3529
+          },
+          "top3": [
+            {
+              "label": "Fusarium Wilt",
+              "score": 0.3529
+            },
+            {
+              "label": "Verticillium Wilt",
+              "score": 0.3249
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.1458
+            }
+          ],
+          "ms": 798.9
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.7641
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.7641
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.2096
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0262
+            }
+          ],
+          "ms": 602.21
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Late Blight",
+            "score": 0.658
+          },
+          "top3": [
+            {
+              "label": "Late Blight",
+              "score": 0.658
+            },
+            {
+              "label": "Early Blight",
+              "score": 0.2881
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0539
+            }
+          ],
+          "ms": 768.07
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Rice__neck_blast",
+            "score": 0.2879
+          },
+          "top3": [
+            {
+              "label": "Rice__neck_blast",
+              "score": 0.2879
+            },
+            {
+              "label": "Potato__late_blight",
+              "score": 0.2864
+            },
+            {
+              "label": "Potato__early_blight",
+              "score": 0.2481
+            }
+          ],
+          "ms": 3746.22
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Tomato___Late_blight",
+            "score": 0.5017
+          },
+          "top3": [
+            {
+              "label": "Tomato___Late_blight",
+              "score": 0.5017
+            },
+            {
+              "label": "Potato___Late_blight",
+              "score": 0.1851
+            },
+            {
+              "label": "Tomato___Early_blight",
+              "score": 0.1819
+            }
+          ],
+          "ms": 368.6
+        }
+      }
+    },
+    {
+      "file": "tomato_early_blight_1.jpg",
+      "ground_truth": "tomato_early_blight",
+      "license": "CC BY 2.0",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.9578
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.9578
+            },
+            {
+              "label": "Bacterial Spot",
+              "score": 0.0061
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.0052
+            }
+          ],
+          "ms": 576.77
+        },
+        "V3-M01_tomato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.919
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.919
+            },
+            {
+              "label": "Bacterial Spot",
+              "score": 0.0123
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.0095
+            }
+          ],
+          "ms": 791.91
+        },
+        "V3-M02_potato_224": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.7894
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.7894
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.1818
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0288
+            }
+          ],
+          "ms": 571.1
+        },
+        "V3-M02_potato_288": {
+          "top1": {
+            "label": "Early Blight",
+            "score": 0.7284
+          },
+          "top3": [
+            {
+              "label": "Early Blight",
+              "score": 0.7284
+            },
+            {
+              "label": "Late Blight",
+              "score": 0.2319
+            },
+            {
+              "label": "Healthy",
+              "score": 0.0397
+            }
+          ],
+          "ms": 818.83
+        },
+        "M04_agromind_512": {
+          "top1": {
+            "label": "Potato__early_blight",
+            "score": 0.7066
+          },
+          "top3": [
+            {
+              "label": "Potato__early_blight",
+              "score": 0.7066
+            },
+            {
+              "label": "Coffee__cercospora_leaf_spot",
+              "score": 0.0942
+            },
+            {
+              "label": "Apple__scab",
+              "score": 0.0608
+            }
+          ],
+          "ms": 3982.2
+        },
+        "M05_mesabo_224": {
+          "top1": {
+            "label": "Grape___Black_rot",
+            "score": 0.5178
+          },
+          "top3": [
+            {
+              "label": "Grape___Black_rot",
+              "score": 0.5178
+            },
+            {
+              "label": "Tomato___Early_blight",
+              "score": 0.0906
+            },
+            {
+              "label": "Apple___Black_rot",
+              "score": 0.0464
+            }
+          ],
+          "ms": 346.0
+        }
+      }
+    }
+  ],
+  "negative_and_quality_tests": [
+    {
+      "case": "uniform_green",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Healthy",
+          "score": 0.2054
+        },
+        "V3-M02_potato_224": {
+          "label": "Healthy",
+          "score": 0.5378
+        },
+        "V3-M02_potato_288": {
+          "label": "Healthy",
+          "score": 0.4785
+        }
+      }
+    },
+    {
+      "case": "dark_leaf",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Early Blight",
+          "score": 0.8323
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.563
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.5049
+        }
+      }
+    },
+    {
+      "case": "overexposed_leaf",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Late Blight",
+          "score": 0.8067
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.5714
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.5264
+        }
+      }
+    },
+    {
+      "case": "blurry_leaf",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Early Blight",
+          "score": 0.8135
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.6961
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.6489
+        }
+      }
+    }
+  ],
+  "unverified_local_uploads": [
+    {
+      "sha12": "a1ade00513da",
+      "file": "18778e92-b6f2-480f-a88f-c7ab911a58b5.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Healthy",
+          "score": 0.9477
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.6878
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.5333
+        },
+        "M04_agromind_512": {
+          "label": "Pepper_bell__healthy",
+          "score": 0.8488
+        },
+        "M05_mesabo_224": {
+          "label": "Potato___healthy",
+          "score": 0.2716
+        }
+      }
+    },
+    {
+      "sha12": "ea499111b375",
+      "file": "19a2c100-a526-449f-ba06-26310dd6a13d.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Early Blight",
+          "score": 0.7773
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.8257
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.7653
+        },
+        "M04_agromind_512": {
+          "label": "Soybean__powdery_mildew",
+          "score": 0.182
+        },
+        "M05_mesabo_224": {
+          "label": "Tomato___Early_blight",
+          "score": 0.3495
+        }
+      }
+    },
+    {
+      "sha12": "2b14aa4faa09",
+      "file": "1e1e703b-bbb5-4ca5-aa90-45a2c05f25e3.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Bacterial Spot",
+          "score": 0.3864
+        },
+        "V3-M02_potato_224": {
+          "label": "Early Blight",
+          "score": 0.9267
+        },
+        "V3-M02_potato_288": {
+          "label": "Early Blight",
+          "score": 0.885
+        },
+        "M04_agromind_512": {
+          "label": "Cassava__bacterial_blight",
+          "score": 0.5095
+        },
+        "M05_mesabo_224": {
+          "label": "Strawberry___Leaf_scorch",
+          "score": 0.1487
+        }
+      }
+    },
+    {
+      "sha12": "0212006257ca",
+      "file": "372ad47e-ff2a-44c5-8602-24feb66084d0.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Late Blight",
+          "score": 0.7131
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.8547
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.791
+        },
+        "M04_agromind_512": {
+          "label": "Cassava__healthy",
+          "score": 0.5905
+        },
+        "M05_mesabo_224": {
+          "label": "Tomato___Early_blight",
+          "score": 0.8619
+        }
+      }
+    },
+    {
+      "sha12": "718b279bb135",
+      "file": "496ac8dd-ac3b-4d4f-883a-b1a06fed748d.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Early Blight",
+          "score": 0.8728
+        },
+        "V3-M02_potato_224": {
+          "label": "Early Blight",
+          "score": 0.7215
+        },
+        "V3-M02_potato_288": {
+          "label": "Early Blight",
+          "score": 0.6666
+        },
+        "M04_agromind_512": {
+          "label": "Potato__early_blight",
+          "score": 0.9252
+        },
+        "M05_mesabo_224": {
+          "label": "Pepper,_bell___Bacterial_spot",
+          "score": 0.6036
+        }
+      }
+    },
+    {
+      "sha12": "cb9b9e8c81e0",
+      "file": "5681b0aa-4f9e-49f2-838a-43b1bb7edf8b.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Late Blight",
+          "score": 0.8998
+        },
+        "V3-M02_potato_224": {
+          "label": "Late Blight",
+          "score": 0.9194
+        },
+        "V3-M02_potato_288": {
+          "label": "Late Blight",
+          "score": 0.8746
+        },
+        "M04_agromind_512": {
+          "label": "Potato__late_blight",
+          "score": 0.8289
+        },
+        "M05_mesabo_224": {
+          "label": "Potato___Late_blight",
+          "score": 0.7574
+        }
+      }
+    },
+    {
+      "sha12": "06118dafe886",
+      "file": "dcb40dd4-d408-42c0-a7a2-c4241675727a.png",
+      "preds": {
+        "V3-M01_tomato_224": {
+          "label": "Early Blight",
+          "score": 0.8885
+        },
+        "V3-M02_potato_224": {
+          "label": "Early Blight",
+          "score": 0.7231
+        },
+        "V3-M02_potato_288": {
+          "label": "Early Blight",
+          "score": 0.6987
+        },
+        "M04_agromind_512": {
+          "label": "Potato__early_blight",
+          "score": 0.9999
+        },
+        "M05_mesabo_224": {
+          "label": "Pepper,_bell___Bacterial_spot",
+          "score": 0.6104
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "potato_independent": {
+      "sample_count": 4,
+      "models": {
+        "V3-M02_potato_224": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4,
+          "high_conf_wrong_ge_0_70": 2,
+          "per_class": {
+            "late_blight": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0
+            },
+            "early_blight": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            }
+          }
+        },
+        "V3-M02_potato_288": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4,
+          "high_conf_wrong_ge_0_70": 0,
+          "per_class": {
+            "late_blight": {
+              "tp": 2,
+              "fp": 2,
+              "fn": 0
+            },
+            "early_blight": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            }
+          }
+        },
+        "M04_agromind_512": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4,
+          "high_conf_wrong_ge_0_70": 0,
+          "per_class": {
+            "late_blight": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1
+            },
+            "healthy": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "early_blight": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1
+            },
+            "rice__neck_blast": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            }
+          }
+        },
+        "M05_mesabo_224": {
+          "accuracy": 0.25,
+          "correct": 1,
+          "total": 4,
+          "high_conf_wrong_ge_0_70": 0,
+          "per_class": {
+            "late_blight": {
+              "tp": 1,
+              "fp": 2,
+              "fn": 1
+            },
+            "healthy": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "early_blight": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            }
+          }
+        }
+      }
+    },
+    "tomato_independent": {
+      "sample_count": 3,
+      "models": {
+        "V3-M01_tomato_224": {
+          "accuracy": 0.6667,
+          "correct": 2,
+          "total": 3,
+          "high_conf_wrong_ge_0_70": 1,
+          "per_class": {
+            "late_blight": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1
+            },
+            "early_blight": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 0
+            }
+          }
+        },
+        "V3-M01_tomato_288": {
+          "accuracy": 0.6667,
+          "correct": 2,
+          "total": 3,
+          "high_conf_wrong_ge_0_70": 1,
+          "per_class": {
+            "late_blight": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1
+            },
+            "early_blight": {
+              "tp": 1,
+              "fp": 1,
+              "fn": 0
+            }
+          }
+        },
+        "M04_agromind_512": {
+          "accuracy": 0.6667,
+          "correct": 2,
+          "total": 3,
+          "high_conf_wrong_ge_0_70": 1,
+          "per_class": {
+            "late_blight": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 1
+            },
+            "healthy": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "early_blight": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        "M05_mesabo_224": {
+          "accuracy": 0.6667,
+          "correct": 2,
+          "total": 3,
+          "high_conf_wrong_ge_0_70": 0,
+          "per_class": {
+            "late_blight": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0
+            },
+            "early_blight": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "grape___black_rot": {
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

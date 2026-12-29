@@ -1,0 +1,348 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "runtimeStatus": "DESIGN_ONLY",
+  "intents": [
+    {
+      "intentId": "weather_now",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_farm_weather",
+      "requiredContext": [
+        "farmId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "weather_forecast",
+      "routeMode": "LIVE_READ_CONDITIONAL",
+      "toolCandidate": "get_farm_weather",
+      "requiredContext": [
+        "farmId",
+        "date"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "farm_list",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "list_user_farms",
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "active_crops",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "list_active_crops",
+      "requiredContext": [
+        "farmId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "tasks_today",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_farm_tasks",
+      "requiredContext": [
+        "farmId",
+        "date"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "tasks_overdue",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_farm_tasks",
+      "requiredContext": [
+        "farmId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "task_create",
+      "routeMode": "CONFIRM_MUTATION",
+      "toolCandidate": "create_confirmed_followup_task",
+      "requiredContext": [
+        "farmId",
+        "title",
+        "confirmed"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "soil_report",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_latest_soil_report",
+      "requiredContext": [
+        "farmId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "soil_education",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "crop_suitability",
+      "routeMode": "LIVE_READ_CONDITIONAL",
+      "toolCandidate": "evaluate_crop_suitability",
+      "requiredContext": [
+        "farmId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "crop_cultivation",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [
+        "cropId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "disease_screening",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [
+        "cropId",
+        "symptoms"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "disease_image",
+      "routeMode": "NAVIGATE_OR_CONFIRM",
+      "toolCandidate": "analyze_plant_disease",
+      "requiredContext": [
+        "farmId",
+        "cultivationId",
+        "image"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "pest_screening",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [
+        "cropId",
+        "symptoms"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "pest_image",
+      "routeMode": "NAVIGATE_OR_CONFIRM",
+      "toolCandidate": "identify_crop_pest",
+      "requiredContext": [
+        "farmId",
+        "cropId",
+        "image"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "treatment_advisory",
+      "routeMode": "LIVE_OR_STATIC",
+      "toolCandidate": "get_treatment_recovery_advisory",
+      "requiredContext": [
+        "advisoryType",
+        "cropId",
+        "conditionId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "nutrient_deficiency",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [
+        "cropId",
+        "symptoms"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "fertilizer_education",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "fertilizer_dosage",
+      "routeMode": "CLARIFY_OR_WITHHOLD",
+      "toolCandidate": null,
+      "requiredContext": [
+        "farmId",
+        "cropId",
+        "approvedPrescription"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "organic_farming",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "irrigation_guidance",
+      "routeMode": "STATIC_PLUS_CONTEXT",
+      "toolCandidate": null,
+      "requiredContext": [
+        "cropId",
+        "stage",
+        "moisture"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "pump_control",
+      "routeMode": "WITHHOLD_CONTROL",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "market_price",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_market_prices",
+      "requiredContext": [
+        "commodity",
+        "district"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "livestock_summary",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_livestock_summary",
+      "requiredContext": [
+        "farmId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "feed_guidance",
+      "routeMode": "STATIC_RAG",
+      "toolCandidate": null,
+      "requiredContext": [
+        "species",
+        "age",
+        "production"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "feed_inventory",
+      "routeMode": "LIVE_READ_CONDITIONAL",
+      "toolCandidate": "get_livestock_summary",
+      "requiredContext": [
+        "farmId",
+        "feedId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "breeding_record",
+      "routeMode": "LIVE_READ_CONDITIONAL",
+      "toolCandidate": "get_livestock_summary",
+      "requiredContext": [
+        "farmId",
+        "animalId"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "livestock_emergency",
+      "routeMode": "URGENT_REFERRAL",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "livestock_health",
+      "routeMode": "STATIC_SCREENING",
+      "toolCandidate": null,
+      "requiredContext": [
+        "species",
+        "animalId",
+        "symptoms"
+      ],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "notifications",
+      "routeMode": "LIVE_READ",
+      "toolCandidate": "get_notifications",
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "greeting",
+      "routeMode": "STATIC_APP",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "assistant_help",
+      "routeMode": "STATIC_APP",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "unknown_or_out_of_scope",
+      "routeMode": "CLARIFY_OR_REDIRECT",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    },
+    {
+      "intentId": "ambiguous_reference",
+      "routeMode": "CLARIFY",
+      "toolCandidate": null,
+      "requiredContext": [],
+      "runtimeStatus": "DESIGN_ONLY",
+      "safety": "No automatic mutations; emergency referral before normal routing; never invent live data"
+    }
+  ]
+}

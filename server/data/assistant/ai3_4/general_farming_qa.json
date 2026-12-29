@@ -1,0 +1,563 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "recordCount": 24,
+  "purpose": "Alternative questions and inherited reference answer; link to canonical prior record, do not create duplicate knowledge",
+  "records": [
+    {
+      "id": "AI3_4_FAQ_01",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_CULT01",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "C01"
+      ],
+      "questions": {
+        "en": "What month is good for tomato planting?",
+        "ta": "தக்காளி நடவுக்கு ஏற்ற மாதம் எது?",
+        "tanglish": "Tomato nadavukku endha month?"
+      },
+      "referenceAnswers": {
+        "en": "TNAU lists May-June and November-December sowing windows for the referenced system. Prefer organic-matter-rich loam with drainage and pH 6.5-7.5. Confirm local heat, rain and variety before selecting a date.",
+        "ta": "குறிப்பிட்ட சாகுபடி முறைக்கு மே–ஜூன், நவம்பர்–டிசம்பர் விதைப்புப் பருவங்கள் குறிப்பிடப்பட்டுள்ளன. வடிகால் வசதியுள்ள கரிமச்சத்து நிறைந்த மண், pH 6.5–7.5 விரும்பத்தக்கது. உள்ளூர் வானிலை மற்றும் ரகத்தைச் சரிபார்க்கவும்.",
+        "tanglish": "May-June, November-December sowing windows reference-la irukku. Drainage nalla irukkura loam soil, pH 6.5-7.5 prefer pannunga. Local weather, variety check pannunga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_02",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_CULT02",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "C02"
+      ],
+      "questions": {
+        "en": "What season suits small onion bulbs?",
+        "ta": "சின்ன வெங்காயக் குமிழ்களை எந்தப் பருவத்தில் நடலாம்?",
+        "tanglish": "Chinna onion bulb season enna?"
+      },
+      "referenceAnswers": {
+        "en": "For medium-sized planting bulbs, the guide lists April-May or October-November and well-drained red loam to black soil around pH 6-7. Heavy rain during bulb development is a risk. Do not apply this calendar to big onion automatically.",
+        "ta": "நடுத்தர அளவு நடவுக் குமிழ்களுக்கு ஏப்ரல்–மே அல்லது அக்டோபர்–நவம்பர் பரிந்துரைக்கப்படுகிறது. நல்ல வடிகால் கொண்ட செம்மண் முதல் கரிசல் மண் வரை, pH 6–7 விரும்பத்தக்கது. குமிழ் வளரும் போது கனமழை பாதிக்கலாம். பெரிய வெங்காயத்திற்கு இதை நேரடியாகப் பயன்படுத்த வேண்டாம்.",
+        "tanglish": "Chinna vengaya bulbs-ku April-May illa October-November reference. Drainage, pH 6-7 check pannunga. Bulb growth time heavy rain risk. Periya vengayathukku same calendar apply pannadheenga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_03",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_CULT04",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "C04"
+      ],
+      "questions": {
+        "en": "What kind of soil helps carrots grow straight?",
+        "ta": "கேரட் நேராக வளர எந்த மண் உதவும்?",
+        "tanglish": "Carrot straight grow aaga enna soil?"
+      },
+      "referenceAnswers": {
+        "en": "Deep friable loam supports straight root growth. TNAU describes good colour at 15-20 C and a preferred pH of 6-7. Avoid compacted beds and large changes in soil moisture; planting periods vary with elevation.",
+        "ta": "ஆழமான, தளர்ந்த வண்டல் மண் நேரான வேர் வளர்ச்சிக்கு உதவும். 15–20 டிகிரி செல்சியஸ் மற்றும் pH 6–7 விரும்பத்தக்கவை. இறுகிய மண்ணையும் ஈரப்பதத்தில் திடீர் மாற்றத்தையும் தவிர்க்கவும். உயரத்தைப் பொறுத்து பருவம் மாறும்.",
+        "tanglish": "Deep loose loam nalla irukkum. 15-20 C, pH 6-7 reference. Hard soil, sudden moisture change avoid pannunga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_04",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_DIS01",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "D01"
+      ],
+      "questions": {
+        "en": "Could dark rings on lower tomato leaves be blight?",
+        "ta": "தக்காளி கீழ் இலையின் கருப்பு வளையம் கருகல் நோயாக இருக்குமா?",
+        "tanglish": "Tomato lower leaf ring early blight-ah?"
+      },
+      "referenceAnswers": {
+        "en": "Early blight is one possibility when lower foliage develops dark target-like lesions and surrounding yellowing. Remove infected debris safely and consider rotation away from related crops. A photo alone does not establish the cause.",
+        "ta": "கீழ் இலைகளில் வளையங்களுடன் கரும்புள்ளிகளும் சுற்றிலும் மஞ்சள் நிறமும் இருந்தால் ஆரம்பக் கருகல் ஒரு சாத்தியம். பாதிக்கப்பட்ட பயிர் எச்சங்களை பாதுகாப்பாக அகற்றி, தொடர்பில்லாத பயிர்களுடன் சுழற்சி முறையைப் பரிசீலிக்கவும். படம் மட்டும் நோயை உறுதிப்படுத்தாது.",
+        "tanglish": "Lower leaves-la ring spots, yellowing irundha early blight possibility. Infected debris safe-ah remove pannunga; crop rotation consider pannunga. Photo mattum confirmation illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_05",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_DIS07",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "D05"
+      ],
+      "questions": {
+        "en": "Why are turmeric bases wet and rotting?",
+        "ta": "மஞ்சள் செடியின் அடிப்பகுதி ஈரமாக அழுகுவது ஏன்?",
+        "tanglish": "Manjal base wet rot yen?"
+      },
+      "referenceAnswers": {
+        "en": "Rhizome rot is plausible with lower-leaf yellowing, wet or soft basal tissue and decaying rhizomes. Check drainage, arrange inspection, and use clean rhizomes and rotation for prevention. Yellow leaves alone are insufficient for diagnosis.",
+        "ta": "கீழ் இலை மஞ்சளாதல், ஈரமான மென்மையான அடிப்பகுதி, கிழங்கு அழுகல் ஆகியவை இருந்தால் கிழங்கு அழுகல் ஒரு சாத்தியம். வடிகாலைச் சரிபார்த்து நிபுணர் ஆய்வு பெறவும். நோயற்ற கிழங்கு மற்றும் பயிர்ச் சுழற்சி தடுப்புக்கு உதவும்.",
+        "tanglish": "Lower leaf yellow, base wet/soft and rhizome rot irundha rot possibility. Drainage check, expert inspection, clean planting rhizome and rotation. Yellow leaf mattum proof illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_06",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_PST02",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "P02"
+      ],
+      "questions": {
+        "en": "Small white insects on tomato, what should I check?",
+        "ta": "தக்காளியில் சிறிய வெள்ளைப் பூச்சி இருந்தால் என்ன பார்க்க வேண்டும்?",
+        "tanglish": "Tomato white poochi irundha enna check?"
+      },
+      "referenceAnswers": {
+        "en": "Whiteflies are a candidate; inspect the leaf undersides for immature stages. Yellow adhesive traps support monitoring, and weed-host management is useful. Leaf curl can have multiple causes; confirm before treatment.",
+        "ta": "வெள்ளை ஈ ஒரு சாத்தியம்; இலையின் அடிப்பகுதியில் இளம் நிலைகளைப் பாருங்கள். மஞ்சள் ஒட்டுப்பொறி கண்காணிப்புக்கு உதவும். மாற்றுத் தாவரக் களைகளை நிர்வகிக்கவும். இலை சுருட்டலுக்கு பல காரணங்கள் இருக்கலாம்.",
+        "tanglish": "Whitefly possibility. Leaf underside-la immature insects check; yellow sticky trap monitoring, weed management. Curl mattum diagnosis illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_07",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_1_PST03",
+      "sourcePack": "AI3_1",
+      "sourceIds": [
+        "P03"
+      ],
+      "questions": {
+        "en": "What might cause onion silver-coloured leaves?",
+        "ta": "வெங்காய இலை வெள்ளி நிறமாவது ஏன்?",
+        "tanglish": "Vengaya leaf silver colour yen?"
+      },
+      "referenceAnswers": {
+        "en": "Thrips feeding may produce pale silvery marks and drying tips. Examine tender leaves for small insects and maintain a clean, weed-managed field. Do not infer infestation from tip drying alone.",
+        "ta": "இலைப்பேன் தாக்குதலால் வெள்ளி நிறத் திட்டுகளும் நுனி உலர்தலும் ஏற்படலாம். இளம் இலைகளில் சிறிய பூச்சிகளைத் தேடி, வயலில் களைகளை நிர்வகிக்கவும். நுனி உலர்தல் மட்டும் தாக்குதலை உறுதிப்படுத்தாது.",
+        "tanglish": "Silver marks and tip dry-na thrips possibility. Tender leaf-la tiny insect check, weeds manage pannunga. Tip dry mattum proof illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_08",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_SO01",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_S01"
+      ],
+      "questions": {
+        "en": "Which nutrients appear on a Soil Health Card?",
+        "ta": "மண் வள அட்டையில் எந்தச் சத்துகள் உள்ளன?",
+        "tanglish": "Soil card-la entha nutrients?"
+      },
+      "referenceAnswers": {
+        "en": "The Indian Soil Health Card covers twelve indicators: N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC and organic carbon. Read the report for crop-specific lab guidance; do not substitute a different farm's report.",
+        "ta": "மண் வள அட்டையில் N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC, கரிமக் கார்பன் ஆகிய 12 அளவீடுகள் உள்ளன. உங்கள் வயலுக்கான ஆய்வகப் பரிந்துரையைப் பார்க்கவும்.",
+        "tanglish": "Soil card-la 12 indicators irukku: NPK, S, Zn, Fe, Cu, Mn, B, pH, EC, OC. Unga farm report mattum use pannunga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_09",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_SO02",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_S02"
+      ],
+      "questions": {
+        "en": "Does alkaline soil always require gypsum?",
+        "ta": "கார மண்ணுக்கு எப்போதும் ஜிப்சம் தேவையா?",
+        "tanglish": "Alkaline soil-na gypsum kandippa venuma?"
+      },
+      "referenceAnswers": {
+        "en": "pH 8 indicates alkaline conditions, not automatically sodicity. Check crop tolerance, lab EC and exchangeable sodium information before choosing an amendment. Do not prescribe gypsum from pH alone.",
+        "ta": "pH 8 காரத்தன்மையைக் குறிக்கிறது; சோடியம் பாதிப்பை மட்டும் உறுதிப்படுத்தாது. பயிரின் தாங்குதிறன், EC மற்றும் பரிமாற்றக்கூடிய சோடியம் அளவைச் சரிபார்க்கவும். pH மட்டும் வைத்து ஜிப்சம் அளிக்க வேண்டாம்.",
+        "tanglish": "pH 8 alkaline. Sodic-nu confirm panna mudiyadhu. Crop tolerance, EC, sodium result check pannunga. pH mattum vechu gypsum podadheenga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_10",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_SO06",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_S03"
+      ],
+      "questions": {
+        "en": "Can raw NPK sensor readings replace lab results?",
+        "ta": "NPK சென்சார் அளவுகள் ஆய்வக முடிவுகளுக்கு மாற்றா?",
+        "tanglish": "Raw NPK sensor lab-ku substitute-ah?"
+      },
+      "referenceAnswers": {
+        "en": "Not directly without validated calibration, units and extraction methods. Available soil P measured by Olsen and Bray methods has different reference bands. Keep raw sensor readings separate from lab values.",
+        "ta": "சரிபார்க்கப்பட்ட அளவுத்திருத்தம், அலகுகள், ஆய்வக முறை இல்லாமல் நேரடியாக ஒப்பிட வேண்டாம். Olsen மற்றும் Bray பாஸ்பரஸ் முறைகளின் வழிகாட்டும் அளவுகள் வேறுபடும். சென்சார் மதிப்புகளைத் தனியாக வைத்திருக்கவும்.",
+        "tanglish": "Direct compare pannadheenga. Calibration, units, extraction method match venum. Olsen/Bray P reference different; sensor raw separate-ah store pannunga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_11",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_NU03",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_S04",
+        "AI3_2_S05"
+      ],
+      "questions": {
+        "en": "Do burnt leaf edges prove potassium shortage?",
+        "ta": "இலை ஓரக் கருகல் பொட்டாசியம் குறைவை உறுதிப்படுத்துமா?",
+        "tanglish": "Leaf edge burn-na K deficiency confirm-ah?"
+      },
+      "referenceAnswers": {
+        "en": "Potassium shortage is one candidate for older-leaf margin scorch. Salinity and fertilizer injury can look similar. Check soil K, EC and recent applications rather than automatically adding potash.",
+        "ta": "பழைய இலை ஓரக் கருகலுக்கு பொட்டாசியம் குறைபாடு ஒரு சாத்தியம். உப்புத்தன்மை அல்லது உரப் பாதிப்பும் காரணமாக இருக்கலாம். மண் K, EC, சமீபத்திய உரத்தைச் சரிபார்க்கவும்.",
+        "tanglish": "Old leaf edge scorch-na K deficiency possibility. Salt or fertiliser injury-um similar. Soil K, EC and recent inputs check."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_12",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_FE01",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_F01"
+      ],
+      "questions": {
+        "en": "How do I read the numbers on a fertilizer bag?",
+        "ta": "உர மூட்டையில் உள்ள NPK எண்களை எப்படி வாசிப்பது?",
+        "tanglish": "Uram bag NPK numbers epdi padikradhu?"
+      },
+      "referenceAnswers": {
+        "en": "The grade indicates nominal mass percentages of N, P2O5 and K2O. A 19-19-19 grade has 19% of each declared nutrient form. This is composition, not a field application rate.",
+        "ta": "உரத்தின் தர எண்கள் N, P2O5, K2O ஆகியவற்றின் எடை சதவீதத்தைக் குறிக்கும். 19-19-19ல் ஒவ்வொன்றும் 19% ஆகும். இது உரத்தின் கலவை; வயலுக்கான அளவு அல்ல.",
+        "tanglish": "19-19-19-na N, P2O5, K2O each 19% by weight. Composition dhaan; application dose illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_13",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_FE02",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_F01"
+      ],
+      "questions": {
+        "en": "Are DAP and urea interchangeable?",
+        "ta": "DAP மற்றும் யூரியா ஒன்றுக்கொன்று மாற்றா?",
+        "tanglish": "DAP urea same use-ah?"
+      },
+      "referenceAnswers": {
+        "en": "The guide lists urea at 46% N, while DAP 18-46-0 supplies both N and phosphate. They are not kilogram-for-kilogram substitutes; base selection on the lab nutrient plan and label.",
+        "ta": "யூரியாவில் 46% N உள்ளது; DAP 18-46-0 நைட்ரஜன் மற்றும் பாஸ்பேட்டை வழங்குகிறது. சம எடையில் ஒன்றுக்கு ஒன்று மாற்றாகப் பயன்படுத்தக்கூடாது. மண் ஆய்வுப் பரிந்துரையைப் பின்பற்றவும்.",
+        "tanglish": "Urea 46% N; DAP 18-46-0 N plus phosphate. Same kg substitute panna koodadhu. Soil lab plan check pannunga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_14",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_FE07",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_F02",
+        "AI3_2_S01"
+      ],
+      "questions": {
+        "en": "Can fertilizer quantity be calculated without verified data?",
+        "ta": "உறுதியான தரவு இல்லாமல் உர அளவு கணக்கிடலாமா?",
+        "tanglish": "Verified data illama fertiliser kg calculate pannalama?"
+      },
+      "referenceAnswers": {
+        "en": "Read any applicable lab-issued prescription as supplied. A new calculated plan needs an approved equation, compatible inputs, validated limits and the actual product grade. When these are missing, no numerical plan is available.",
+        "ta": "பொருந்தும் ஆய்வகப் பரிந்துரையை அப்படியே பயன்படுத்தவும். புதிய கணக்கீட்டுக்கு அங்கீகரிக்கப்பட்ட சமன்பாடு, பொருந்தும் அளவீடுகள், வரம்புகள், உரத்தின் தரம் தேவை. இவை இல்லையெனில் அளவு கணக்கிட முடியாது.",
+        "tanglish": "Applicable lab prescription as-is kaatunga. New calculation-ku approved formula, compatible inputs, bounds, product grade venum. Illana numeric plan illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_15",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_OR03",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_O03"
+      ],
+      "questions": {
+        "en": "What conditions are needed for a worm compost bed?",
+        "ta": "மண்புழு உரப் படுக்கைக்கு என்ன சூழல் தேவை?",
+        "tanglish": "Worm compost bed-ku enna condition?"
+      },
+      "referenceAnswers": {
+        "en": "Choose a cool shaded site with drainage. Use suitable composting earthworms and prepared organic feedstock. Maintain moist, aerated bedding without waterlogging or excessive heat; harvest after decomposition and separate the worms.",
+        "ta": "குளிர்ச்சியான நிழல் மற்றும் வடிகால் வசதியுள்ள இடத்தைத் தேர்ந்தெடுக்கவும். ஏற்ற மண்புழுக்கள் மற்றும் தயாரித்த கரிமக் கழிவுகளைப் பயன்படுத்தவும். ஈரமும் காற்றோட்டமும் பராமரித்து, நீர் தேக்கம் மற்றும் அதிக வெப்பத்தைத் தவிர்க்கவும். மக்கிய பிறகு புழுக்களைப் பிரிக்கவும்.",
+        "tanglish": "Cool shade and drainage irukkura place choose pannunga. Suitable compost worms and prepared feedstock use pannunga. Moist not waterlogged; heat avoid. Mature aana apram worms separate."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_16",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_2_OR09",
+      "sourcePack": "AI3_2",
+      "sourceIds": [
+        "AI3_2_O07"
+      ],
+      "questions": {
+        "en": "Can Jeevamrit meet every nutrient requirement?",
+        "ta": "ஜீவாமிர்தம் அனைத்துச் சத்துத் தேவையையும் நிறைவேற்றுமா?",
+        "tanglish": "Jeevamrit all nutrient cover pannuma?"
+      },
+      "referenceAnswers": {
+        "en": "The national guidelines describe Jeevamrit as one component of natural farming. Do not assume it meets all crop nutrient needs or cures deficiencies. Monitor the crop and soil; seek locally appropriate advice.",
+        "ta": "ஜீவாமிர்தம் இயற்கை விவசாயத்தின் ஒரு கூறாக தேசிய வழிகாட்டியில் குறிப்பிடப்படுகிறது. அனைத்து ஊட்டச்சத்துத் தேவைகளையும் நிறைவேற்றும் அல்லது குறைபாடுகளைக் குணப்படுத்தும் எனக் கருத வேண்டாம். மண்ணையும் பயிரையும் கண்காணிக்கவும்.",
+        "tanglish": "Jeevamrit natural farming component. Ella nutrients cover pannum or deficiency cure pannum-nu assume pannadheenga. Soil/crop monitor pannunga."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_17",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_IR03",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_W02"
+      ],
+      "questions": {
+        "en": "Does forecast rain count as irrigation already received?",
+        "ta": "மழை முன்னறிவிப்பை கிடைத்த பாசனமாகக் கணக்கிடலாமா?",
+        "tanglish": "Forecast rain already irrigation-nu count pannalama?"
+      },
+      "referenceAnswers": {
+        "en": "Only rainfall retained where roots can use it offsets irrigation demand. Runoff and deep losses may reduce the benefit. Check actual rain and soil rather than treating the forecast as measured rain.",
+        "ta": "வேர்கள் பயன்படுத்தக்கூடிய மழைநீர் மட்டுமே பாசனத் தேவையைக் குறைக்கும். நீரோட்டம் மற்றும் ஆழ ஊடுருவல் இழப்புகளை ஏற்படுத்தலாம். உண்மையான மழை மற்றும் மண் ஈரத்தைப் பார்க்கவும்.",
+        "tanglish": "Root zone-la retain aana rain dhaan useful. Runoff/deep loss irukkalam. Forecast-a measured rain-nu assume panna koodadhu."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_18",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_IR04",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_W04"
+      ],
+      "questions": {
+        "en": "Can one moisture percentage decide pump use?",
+        "ta": "ஒரு ஈரப்பத சதவீதத்தை மட்டும் வைத்து மோட்டார் இயக்கலாமா?",
+        "tanglish": "Single moisture percent vechu motor decide pannalama?"
+      },
+      "referenceAnswers": {
+        "en": "A displayed percentage may be calibrated volumetric water content or a device-specific relative reading. Interpret against field capacity, soil type, root depth and crop threshold. A single uncalibrated reading is insufficient.",
+        "ta": "காட்டப்படும் சதவீதம் அளவுத்திருத்தப்பட்ட மண் நீர் அளவாகவோ கருவிக்குரிய சார்பு மதிப்பாகவோ இருக்கலாம். மண்ணின் நீர்தாங்கும் திறன், வேர் ஆழம் மற்றும் பயிர் வரம்பை ஒப்பிடவும்.",
+        "tanglish": "30% calibrated VWC-ah illa device relative reading-ah check. Soil, root depth, field capacity, crop limit venum. Single raw reading podhadhu."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_19",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_IR10",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_W08"
+      ],
+      "questions": {
+        "en": "Which groundnut stages need moisture attention?",
+        "ta": "நிலக்கடலையின் எந்த நிலைகளில் ஈரம் முக்கியம்?",
+        "tanglish": "Groundnut stage-la moisture mukkiyam eppo?"
+      },
+      "referenceAnswers": {
+        "en": "Flowering, pegging and pod development are moisture-sensitive phases in the referenced groundnut guide. Use actual stage and soil conditions, not a universal day-based pump command.",
+        "ta": "பூத்தல், விழுது இறங்குதல், காய் வளர்ச்சி ஆகியவை ஈரம் முக்கியமான நிலைகள். உண்மையான வளர்ச்சி நிலை மற்றும் மண் சூழலைப் பார்க்கவும்.",
+        "tanglish": "Flowering, pegging, pod development moisture critical. Actual stage and soil check; fixed day pump command illa."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_20",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_LM01",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_L01"
+      ],
+      "questions": {
+        "en": "What information is needed to plan cattle feed?",
+        "ta": "மாட்டுத் தீவனத் திட்டத்திற்கு எந்தத் தகவல்கள் தேவை?",
+        "tanglish": "Cattle feed plan-ku enna details?"
+      },
+      "referenceAnswers": {
+        "en": "A balanced ration matches energy, protein and mineral needs to species, age, production and feeding conditions. NDDB uses individual animal data. An exact ration requires current animal profile and feed composition plus validated nutrition guidance.",
+        "ta": "சமச்சீர் தீவனம் விலங்கு இனம், வயது, உற்பத்தி மற்றும் உணவுச் சூழலுக்கு ஏற்ற ஆற்றல், புரதம், தாது தேவைகளை நிறைவேற்ற வேண்டும். துல்லிய அளவுக்கு விலங்கு விவரமும் தீவனக் கலவையும் நிபுணர் வழிகாட்டுதலும் தேவை.",
+        "tanglish": "Balanced ration species, age, milk production, energy/protein/minerals base pannum. Exact kg-ku animal profile, feed composition, nutrition approval venum."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_21",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_LM06",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_L07",
+        "AI3_3_L13"
+      ],
+      "questions": {
+        "en": "Is damp mold-covered feed safe?",
+        "ta": "ஈரமான பூஞ்சை தீவனம் பாதுகாப்பானதா?",
+        "tanglish": "Damp moldy feed safe-ah?"
+      },
+      "referenceAnswers": {
+        "en": "Do not feed visibly moldy or damp-spoiled feed. Fungal toxins can affect animal health and contaminate milk. Segregate suspect lots and contact a veterinarian and dairy quality adviser if exposure has occurred.",
+        "ta": "பூஞ்சை பிடித்த அல்லது ஈரத்தால் கெட்ட தீவனத்தை மாட்டுக்குக் கொடுக்க வேண்டாம். பூஞ்சை நச்சுகள் உடல்நலத்தையும் பாலின் பாதுகாப்பையும் பாதிக்கலாம். சந்தேகப் பொருளைப் பிரித்து, ஏற்கெனவே கொடுத்திருந்தால் மருத்துவரையும் பால் தர ஆலோசகரையும் அணுகவும்.",
+        "tanglish": "Moldy/damp spoiled feed kudukka koodadhu. Toxins animal and milk safety affect pannalam. Suspect lot separate; already fed-na vet/dairy quality adviser call."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "PROMPT_VET_IF_EXPOSED",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_22",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_LM07",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_L06"
+      ],
+      "questions": {
+        "en": "Can an app reminder confirm cattle pregnancy?",
+        "ta": "செயலியின் நினைவூட்டல் மாட்டின் கர்ப்பத்தை உறுதி செய்யுமா?",
+        "tanglish": "App reminder pregnancy confirm pannuma?"
+      },
+      "referenceAnswers": {
+        "en": "Record animal ID, observed heat date, service or insemination date, pregnancy examination and calving. A calculated follow-up can only be an estimate or reminder; confirm with the veterinarian before breeding or declaring pregnancy.",
+        "ta": "மாட்டின் அடையாளம், சினை அறிகுறி நாள், கருவூட்டல் நாள், கர்ப்பப் பரிசோதனை, கன்று ஈன்ற நாள் ஆகியவற்றைப் பதிவு செய்யவும். கணிக்கப்பட்ட தேதி நினைவூட்டல் மட்டுமே; மருத்துவர் உறுதிப்படுத்த வேண்டும்.",
+        "tanglish": "Animal ID, heat date, AI/service, pregnancy check and calving date record. Next date estimate/reminder mattum; vet confirm."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "NORMAL",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_23",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_LH02",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_L08"
+      ],
+      "questions": {
+        "en": "Swollen udder with changed milk, what should I do?",
+        "ta": "மடி வீங்கி பால் மாறினால் என்ன செய்ய வேண்டும்?",
+        "tanglish": "Madi swell paal change enna panlam?"
+      },
+      "referenceAnswers": {
+        "en": "Mastitis is one possibility. Contact a veterinarian promptly, keep abnormal milk out of the pooled supply, and maintain clean milking equipment. Fever or marked weakness increases urgency. Do not prescribe antibiotics or infer withdrawal periods.",
+        "ta": "மடிநோய் ஒரு சாத்தியம். உடனடியாக மருத்துவரை அணுகி, பாதிக்கப்பட்ட பாலை மற்ற பாலுடன் கலக்காமல் வைத்திருக்கவும். கருவிகளைச் சுத்தமாக வைத்திருக்கவும். காய்ச்சல் அல்லது கடுமையான சோர்வு இருந்தால் அவசரம். மருந்து அளவைத் தானே தீர்மானிக்க வேண்டாம்.",
+        "tanglish": "Mastitis possibility. Vet seek quickly, abnormal milk pool-la mix pannadheenga, milking equipment clean. Fever/weakness-na urgent. Antibiotic dose self decide panna koodadhu."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "PROMPT_VET_SAME_DAY",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    },
+    {
+      "id": "AI3_4_FAQ_24",
+      "kind": "RETRIEVAL_ALIAS_NOT_NEW_KNOWLEDGE",
+      "targetRecordId": "AI3_3_LH05",
+      "sourcePack": "AI3_3",
+      "sourceIds": [
+        "AI3_3_L11"
+      ],
+      "questions": {
+        "en": "When does a calf with diarrhoea need urgent help?",
+        "ta": "வயிற்றுப்போக்கு உள்ள கன்றுக்கு எப்போது அவசர உதவி வேண்டும்?",
+        "tanglish": "Calf loose motion eppo urgent vet?"
+      },
+      "referenceAnswers": {
+        "en": "Diarrhoea can rapidly cause dehydration. Contact a veterinarian early and keep the calf in a clean, dry area. A calf that cannot stand or suckle, has very sunken eyes, or is very weak needs immediate veterinary care. Do not force-feed fluids.",
+        "ta": "வயிற்றுப்போக்கால் விரைவில் நீரிழப்பு ஏற்படலாம். மருத்துவரை விரைவில் அணுகி கன்றை சுத்தமான உலர் இடத்தில் வைத்திருக்கவும். எழ முடியாமை, குடிக்க இயலாமை, கண்கள் குழிவிழுதல் அல்லது கடும் சோர்வு இருந்தால் உடனடி உதவி தேவை. கட்டாயமாக திரவம் ஊட்ட வேண்டாம்.",
+        "tanglish": "Loose motion dehydration fast aagalam. Vet early contact, clean dry space. Can't stand/suckle, sunken eyes or very weak-na immediate vet. Force fluids panna koodadhu."
+      },
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "urgency": "URGENT_IF_SEVERE",
+      "productionApproved": false,
+      "indexAsIndependentEvidence": false
+    }
+  ],
+  "isFactualAddition": false
+}

@@ -1,0 +1,625 @@
+{
+  "quarantinedCount": 124,
+  "quarantined": [
+    {
+      "imageId": "potato_healthy_calibration_019",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "exact_duplicate_of:potato_healthy_calibration_002"
+    },
+    {
+      "imageId": "potato_late_blight_final_test_032",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "near_duplicate_of:potato_late_blight_final_test_009"
+    },
+    {
+      "imageId": "potato_late_blight_reference_003",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "exact_duplicate_of:potato_late_blight_calibration_018"
+    },
+    {
+      "imageId": "potato_late_blight_reference_019",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "exact_duplicate_of:potato_late_blight_final_test_052"
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_015",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "exact_duplicate_of:potato_pest_damage_final_test_016"
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_055",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "near_duplicate_of:potato_early_blight_fungi_final_test_042"
+    },
+    {
+      "imageId": "potato_early_blight_fungi_reference_017",
+      "source": "Project-AgML/potato_leaf_disease_classification",
+      "reason": "near_duplicate_of:potato_early_blight_fungi_final_test_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_002",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_001"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_006",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_005"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_003",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_005"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_009",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_004",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_005"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_013",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_014"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_015",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_014"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_018",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_011"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_019",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_011"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_022",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_021"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_024",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_025"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_027",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_025"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_023",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_021"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_029",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_020"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_031",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_020"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_035",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_036"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_037",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_036"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_034",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_033"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_038",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_032"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_040",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_032"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_041",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_032"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_046",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_044"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_045",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_044"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_043",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_044"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_047",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_044"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_048",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_049"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_055",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_056"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_057",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_056"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_054",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_056"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_053",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_056"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_final_test_052",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_060"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_009",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_002",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_060"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_007",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_003"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_011",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_016",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_014",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_013"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_017",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_001",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_final_test_060"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_018",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_005",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_006"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_002",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_020"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_001",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_020"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_003",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_020"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_005",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_004"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_006",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_019"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_012",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_calibration_015",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_013"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_008",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_calibration_019"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_011",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_010"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_014",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_009"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_013",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_012"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_018",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_016"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_017",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_016"
+    },
+    {
+      "imageId": "brinjal_bacterial_wilt_reference_019",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_bacterial_wilt_reference_016"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_003",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_005"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_002",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_005"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_006",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_007"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_009",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_010"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_004",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_005"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_013",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_008"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_011",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_012"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_020",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_019"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_018",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_019"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_014",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_008"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_021",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_015"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_022",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_015"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_025",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_024"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_026",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_027"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_029",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_027"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_030",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_023"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_038",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_031"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_035",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_032"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_036",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_037"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_034",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_032"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_033",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_032"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_039",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_031"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_042",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_041"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_043",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_041"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_044",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_045"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_047",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_045"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_046",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_045"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_048",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_040"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_049",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_040"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_053",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_052"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_055",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_050"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_056",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_050"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_054",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_052"
+    },
+    {
+      "imageId": "brinjal_healthy_final_test_060",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_059"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_001",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_059"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_002",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_059"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_004",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_057"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_003",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_final_test_057"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_014",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_013"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_009",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_013"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_010",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_011"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_003",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_015"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_017",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_016"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_004",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_015"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_007",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_006"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_019",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_020"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_001",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_020"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_011",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_005"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_010",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_009"
+    },
+    {
+      "imageId": "brinjal_healthy_calibration_018",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_016"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_002",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_calibration_015"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_015",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_013"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_014",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_013"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_008",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_006"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_012",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_020"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_017",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_018"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_016",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_018"
+    },
+    {
+      "imageId": "brinjal_healthy_reference_019",
+      "source": "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi",
+      "reason": "near_duplicate_of:brinjal_healthy_reference_020"
+    },
+    {
+      "imageId": "tomato_early_blight_reference_010",
+      "source": "PlantDoc-Dataset",
+      "reason": "near_duplicate_of:tomato_early_blight_reference_009"
+    },
+    {
+      "imageId": "tomato_bacterial_spot_calibration_010",
+      "source": "PlantDoc-Dataset",
+      "reason": "near_duplicate_of:tomato_bacterial_spot_reference_009"
+    },
+    {
+      "imageId": "tomato_late_blight_calibration_008",
+      "source": "PlantDoc-Dataset",
+      "reason": "near_duplicate_of:tomato_late_blight_reference_001"
+    },
+    {
+      "imageId": "tomato_late_blight_calibration_015",
+      "source": "PlantDoc-Dataset",
+      "reason": "near_duplicate_of:tomato_late_blight_calibration_004"
+    }
+  ]
+}

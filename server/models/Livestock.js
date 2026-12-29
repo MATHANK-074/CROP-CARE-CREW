@@ -6,6 +6,31 @@ const livestockSchema = new mongoose.Schema({
     ref: 'User',
     required: true
   },
+  farmId: {
+    type: String,
+    trim: true,
+    default: null,
+    index: true
+  },
+  cowId: {
+    type: String,
+    trim: true,
+    index: true
+  },
+  idempotencyKey: {
+    type: String,
+    trim: true,
+    default: undefined
+  },
+  name: {
+    type: String,
+    trim: true
+  },
+  earTag: {
+    type: String,
+    trim: true,
+    default: null
+  },
   tagId: {
     type: String,
     required: true,
@@ -44,11 +69,7 @@ const livestockSchema = new mongoose.Schema({
   },
   status: {
     type: String,
-<<<<<<< HEAD
     enum: ['Milking', 'Pregnant', 'Dry', 'Heifer', 'Growing', 'Sold', 'Deceased', 'Laying', 'Brooding', 'Molting', 'Lactating', 'Dry Cow'],
-=======
-    enum: ['Milking', 'Pregnant', 'Dry', 'Heifer', 'Growing', 'Sold', 'Deceased', 'Laying', 'Brooding', 'Molting'],
->>>>>>> 16b0f18 (feat: complete production-grade Soil & Fertilizer Advisory engine with STCR/IPNS, farm area normalization, dynamic compound product conversion, INR pricing, and 21-category automated test suite)
     default: 'Growing'
   },
   weight: {
@@ -94,6 +115,125 @@ const livestockSchema = new mongoose.Schema({
   notes: {
     type: String
   },
+  breedOption: {
+    type: String,
+    trim: true,
+    default: 'not_sure'
+  },
+  cattleStage: {
+    type: String,
+    enum: ['newborn_calf', 'growing_calf', 'adult_cow'],
+    default: 'adult_cow'
+  },
+  sex: {
+    type: String,
+    enum: ['female', 'male', 'unknown'],
+    default: 'female'
+  },
+  motherCowId: {
+    type: String,
+    trim: true,
+    default: null
+  },
+  ageInputType: {
+    type: String,
+    enum: ['dob', 'approx', 'unknown'],
+    default: 'unknown'
+  },
+  approxAgeYears: {
+    type: Number,
+    default: null
+  },
+  approxAgeMonths: {
+    type: Number,
+    default: null
+  },
+  lactationStatus: {
+    type: String,
+    enum: ['lactating', 'dry', 'heifer', 'not_sure'],
+    default: 'not_sure'
+  },
+  baselineMorningMilkLiters: {
+    type: Number,
+    default: null
+  },
+  baselineEveningMilkLiters: {
+    type: Number,
+    default: null
+  },
+  breedingSummary: {
+    pregnancyStatus: {
+      type: String,
+      enum: ['confirmed_pregnant', 'not_pregnant', 'not_sure', 'not_recorded'],
+      default: 'not_recorded'
+    },
+    lastCalvingDate: { type: String, default: null },
+    previousCalvingsCount: { type: Number, default: null },
+    lastInseminationDate: { type: String, default: null }
+  },
+  healthSummary: {
+    farmerReportedStatus: { type: String, default: 'not_recorded' },
+    knownConcerns: { type: String, default: null },
+    previousVaccination: { type: String, default: null },
+    ongoingTreatment: { type: String, default: null }
+  },
+  weaningStatus: {
+    type: String,
+    enum: ['milk_dependent', 'weaning', 'weaned', 'not_applicable', 'unknown'],
+    default: 'unknown'
+  },
+  malePurpose: {
+    type: String,
+    enum: ['growing', 'maintenance', 'breeding', 'agricultural_work', 'not_applicable', 'unknown'],
+    default: 'unknown'
+  },
+  dietaryRestriction: {
+    status: {
+      type: String,
+      enum: ['none_recorded', 'review_required', 'veterinary_restriction', 'unknown'],
+      default: 'unknown'
+    },
+    note: { type: String, default: null }
+  },
+  classificationSnapshot: {
+    classificationVersion: { type: String, default: null },
+    lifeStage: { type: String, default: null },
+    feedProfiles: [{ type: String }],
+    classificationStatus: { type: String, default: null },
+    requiresFeedPlanReview: { type: Boolean, default: false },
+    reasonCodes: [{ type: String }],
+    lastClassifiedAt: { type: Date, default: null }
+  },
+  isArchived: {
+    type: Boolean,
+    default: false,
+    index: true
+  },
+  archivedAt: {
+    type: Date,
+    default: null
+  },
+  careRoutineConfig: {
+    type: Map,
+    of: Boolean,
+    default: {}
+  },
+  veterinaryReminders: {
+    type: [
+      {
+        reminderId: { type: String, default: () => `vet_${Date.now()}_${Math.random().toString(36).slice(2, 6)}` },
+        templateId: { type: String, required: true },
+        confirmedBy: { type: String, default: '' },
+        scheduledDate: { type: String, required: true },
+        notes: { type: String, default: '' },
+        sourceClassification: { type: String, default: 'farmer_reported_veterinary_instruction' },
+        status: { type: String, enum: ['active', 'cancelled', 'superseded'], default: 'active' },
+        cancelledAt: { type: Date, default: null },
+        recordedAt: { type: Date, default: Date.now }
+      }
+    ],
+    default: []
+  },
   profile_img: {
     type: String,
     default: ''
@@ -102,6 +242,11 @@ const livestockSchema = new mongoose.Schema({
 
 // Ensure a user cannot have duplicate tag IDs
 livestockSchema.index({ user: 1, tagId: 1 }, { unique: true });
+livestockSchema.index(
+  { user: 1, idempotencyKey: 1 },
+  { unique: true, partialFilterExpression: { idempotencyKey: { $type: 'string' } } }
+);
+livestockSchema.index({ user: 1, farmId: 1, category: 1 });
 livestockSchema.index({ user: 1, status: 1 }); // Phase 4 index
 
 module.exports = mongoose.model('Livestock', livestockSchema);

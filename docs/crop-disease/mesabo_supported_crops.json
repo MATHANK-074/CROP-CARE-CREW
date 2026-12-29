@@ -1,0 +1,475 @@
+{
+  "modelId": "M05",
+  "repository": "mesabo/agri-plant-disease-resnet50",
+  "revision": "61aa6c309c8e023f1cef5761254039254fddebed",
+  "architecture": "ResNetForImageClassification",
+  "license": "apache-2.0",
+  "totalModelsUsed": 1,
+  "totalSupportedCrops": 14,
+  "totalClassificationClasses": 38,
+  "totalDiseaseClasses": 26,
+  "totalHealthyClasses": 12,
+  "crops": [
+    {
+      "cropId": "apple",
+      "rawModelCropPrefix": "Apple",
+      "englishName": "Apple",
+      "tamilName": "ஆப்பிள்",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 3,
+        "originalLabel": "Apple___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 0,
+          "originalLabel": "Apple___Apple_scab",
+          "condition": "Apple_scab"
+        },
+        {
+          "classId": 1,
+          "originalLabel": "Apple___Black_rot",
+          "condition": "Black_rot"
+        },
+        {
+          "classId": 2,
+          "originalLabel": "Apple___Cedar_apple_rust",
+          "condition": "Cedar_apple_rust"
+        }
+      ],
+      "totalClasses": 4,
+      "originalClassIds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "originalLabels": [
+        "Apple___Apple_scab",
+        "Apple___Black_rot",
+        "Apple___Cedar_apple_rust",
+        "Apple___healthy"
+      ]
+    },
+    {
+      "cropId": "blueberry",
+      "rawModelCropPrefix": "Blueberry",
+      "englishName": "Blueberry",
+      "tamilName": "புளூபெர்ரி",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 4,
+        "originalLabel": "Blueberry___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [],
+      "totalClasses": 1,
+      "originalClassIds": [
+        4
+      ],
+      "originalLabels": [
+        "Blueberry___healthy"
+      ]
+    },
+    {
+      "cropId": "cherry",
+      "rawModelCropPrefix": "Cherry_(including_sour)",
+      "englishName": "Cherry (including sour)",
+      "tamilName": "செர்ரி",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 6,
+        "originalLabel": "Cherry_(including_sour)___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 5,
+          "originalLabel": "Cherry_(including_sour)___Powdery_mildew",
+          "condition": "Powdery_mildew"
+        }
+      ],
+      "totalClasses": 2,
+      "originalClassIds": [
+        5,
+        6
+      ],
+      "originalLabels": [
+        "Cherry_(including_sour)___Powdery_mildew",
+        "Cherry_(including_sour)___healthy"
+      ]
+    },
+    {
+      "cropId": "corn",
+      "rawModelCropPrefix": "Corn_(maize)",
+      "englishName": "Corn (Maize)",
+      "tamilName": "மக்காச்சோளம்",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 10,
+        "originalLabel": "Corn_(maize)___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 7,
+          "originalLabel": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+          "condition": "Cercospora_leaf_spot Gray_leaf_spot"
+        },
+        {
+          "classId": 8,
+          "originalLabel": "Corn_(maize)___Common_rust_",
+          "condition": "Common_rust_"
+        },
+        {
+          "classId": 9,
+          "originalLabel": "Corn_(maize)___Northern_Leaf_Blight",
+          "condition": "Northern_Leaf_Blight"
+        }
+      ],
+      "totalClasses": 4,
+      "originalClassIds": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "originalLabels": [
+        "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+        "Corn_(maize)___Common_rust_",
+        "Corn_(maize)___Northern_Leaf_Blight",
+        "Corn_(maize)___healthy"
+      ]
+    },
+    {
+      "cropId": "grape",
+      "rawModelCropPrefix": "Grape",
+      "englishName": "Grape",
+      "tamilName": "திராட்சை",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 14,
+        "originalLabel": "Grape___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 11,
+          "originalLabel": "Grape___Black_rot",
+          "condition": "Black_rot"
+        },
+        {
+          "classId": 12,
+          "originalLabel": "Grape___Esca_(Black_Measles)",
+          "condition": "Esca_(Black_Measles)"
+        },
+        {
+          "classId": 13,
+          "originalLabel": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+          "condition": "Leaf_blight_(Isariopsis_Leaf_Spot)"
+        }
+      ],
+      "totalClasses": 4,
+      "originalClassIds": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "originalLabels": [
+        "Grape___Black_rot",
+        "Grape___Esca_(Black_Measles)",
+        "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "Grape___healthy"
+      ]
+    },
+    {
+      "cropId": "orange",
+      "rawModelCropPrefix": "Orange",
+      "englishName": "Orange",
+      "tamilName": "ஆரஞ்சு",
+      "hasHealthyClass": false,
+      "healthyClass": null,
+      "diseaseClasses": [
+        {
+          "classId": 15,
+          "originalLabel": "Orange___Haunglongbing_(Citrus_greening)",
+          "condition": "Haunglongbing_(Citrus_greening)"
+        }
+      ],
+      "totalClasses": 1,
+      "originalClassIds": [
+        15
+      ],
+      "originalLabels": [
+        "Orange___Haunglongbing_(Citrus_greening)"
+      ]
+    },
+    {
+      "cropId": "peach",
+      "rawModelCropPrefix": "Peach",
+      "englishName": "Peach",
+      "tamilName": "பீச்",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 17,
+        "originalLabel": "Peach___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 16,
+          "originalLabel": "Peach___Bacterial_spot",
+          "condition": "Bacterial_spot"
+        }
+      ],
+      "totalClasses": 2,
+      "originalClassIds": [
+        16,
+        17
+      ],
+      "originalLabels": [
+        "Peach___Bacterial_spot",
+        "Peach___healthy"
+      ]
+    },
+    {
+      "cropId": "pepper_bell",
+      "rawModelCropPrefix": "Pepper,_bell",
+      "englishName": "Bell Pepper",
+      "tamilName": "குடைமிளகாய்",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 19,
+        "originalLabel": "Pepper,_bell___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 18,
+          "originalLabel": "Pepper,_bell___Bacterial_spot",
+          "condition": "Bacterial_spot"
+        }
+      ],
+      "totalClasses": 2,
+      "originalClassIds": [
+        18,
+        19
+      ],
+      "originalLabels": [
+        "Pepper,_bell___Bacterial_spot",
+        "Pepper,_bell___healthy"
+      ]
+    },
+    {
+      "cropId": "potato",
+      "rawModelCropPrefix": "Potato",
+      "englishName": "Potato",
+      "tamilName": "உருளைக்கிழங்கு",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 22,
+        "originalLabel": "Potato___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 20,
+          "originalLabel": "Potato___Early_blight",
+          "condition": "Early_blight"
+        },
+        {
+          "classId": 21,
+          "originalLabel": "Potato___Late_blight",
+          "condition": "Late_blight"
+        }
+      ],
+      "totalClasses": 3,
+      "originalClassIds": [
+        20,
+        21,
+        22
+      ],
+      "originalLabels": [
+        "Potato___Early_blight",
+        "Potato___Late_blight",
+        "Potato___healthy"
+      ]
+    },
+    {
+      "cropId": "raspberry",
+      "rawModelCropPrefix": "Raspberry",
+      "englishName": "Raspberry",
+      "tamilName": "ராஸ்பெர்ரி",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 23,
+        "originalLabel": "Raspberry___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [],
+      "totalClasses": 1,
+      "originalClassIds": [
+        23
+      ],
+      "originalLabels": [
+        "Raspberry___healthy"
+      ]
+    },
+    {
+      "cropId": "soybean",
+      "rawModelCropPrefix": "Soybean",
+      "englishName": "Soybean",
+      "tamilName": "சோயாபீன்",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 24,
+        "originalLabel": "Soybean___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [],
+      "totalClasses": 1,
+      "originalClassIds": [
+        24
+      ],
+      "originalLabels": [
+        "Soybean___healthy"
+      ]
+    },
+    {
+      "cropId": "squash",
+      "rawModelCropPrefix": "Squash",
+      "englishName": "Squash",
+      "tamilName": "பூசணி",
+      "hasHealthyClass": false,
+      "healthyClass": null,
+      "diseaseClasses": [
+        {
+          "classId": 25,
+          "originalLabel": "Squash___Powdery_mildew",
+          "condition": "Powdery_mildew"
+        }
+      ],
+      "totalClasses": 1,
+      "originalClassIds": [
+        25
+      ],
+      "originalLabels": [
+        "Squash___Powdery_mildew"
+      ]
+    },
+    {
+      "cropId": "strawberry",
+      "rawModelCropPrefix": "Strawberry",
+      "englishName": "Strawberry",
+      "tamilName": "ஸ்ட்ராபெரி",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 27,
+        "originalLabel": "Strawberry___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 26,
+          "originalLabel": "Strawberry___Leaf_scorch",
+          "condition": "Leaf_scorch"
+        }
+      ],
+      "totalClasses": 2,
+      "originalClassIds": [
+        26,
+        27
+      ],
+      "originalLabels": [
+        "Strawberry___Leaf_scorch",
+        "Strawberry___healthy"
+      ]
+    },
+    {
+      "cropId": "tomato",
+      "rawModelCropPrefix": "Tomato",
+      "englishName": "Tomato",
+      "tamilName": "தக்காளி",
+      "hasHealthyClass": true,
+      "healthyClass": {
+        "classId": 37,
+        "originalLabel": "Tomato___healthy",
+        "condition": "healthy"
+      },
+      "diseaseClasses": [
+        {
+          "classId": 28,
+          "originalLabel": "Tomato___Bacterial_spot",
+          "condition": "Bacterial_spot"
+        },
+        {
+          "classId": 29,
+          "originalLabel": "Tomato___Early_blight",
+          "condition": "Early_blight"
+        },
+        {
+          "classId": 30,
+          "originalLabel": "Tomato___Late_blight",
+          "condition": "Late_blight"
+        },
+        {
+          "classId": 31,
+          "originalLabel": "Tomato___Leaf_Mold",
+          "condition": "Leaf_Mold"
+        },
+        {
+          "classId": 32,
+          "originalLabel": "Tomato___Septoria_leaf_spot",
+          "condition": "Septoria_leaf_spot"
+        },
+        {
+          "classId": 33,
+          "originalLabel": "Tomato___Spider_mites Two-spotted_spider_mite",
+          "condition": "Spider_mites Two-spotted_spider_mite"
+        },
+        {
+          "classId": 34,
+          "originalLabel": "Tomato___Target_Spot",
+          "condition": "Target_Spot"
+        },
+        {
+          "classId": 35,
+          "originalLabel": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+          "condition": "Tomato_Yellow_Leaf_Curl_Virus"
+        },
+        {
+          "classId": 36,
+          "originalLabel": "Tomato___Tomato_mosaic_virus",
+          "condition": "Tomato_mosaic_virus"
+        }
+      ],
+      "totalClasses": 10,
+      "originalClassIds": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "originalLabels": [
+        "Tomato___Bacterial_spot",
+        "Tomato___Early_blight",
+        "Tomato___Late_blight",
+        "Tomato___Leaf_Mold",
+        "Tomato___Septoria_leaf_spot",
+        "Tomato___Spider_mites Two-spotted_spider_mite",
+        "Tomato___Target_Spot",
+        "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato___Tomato_mosaic_virus",
+        "Tomato___healthy"
+      ]
+    }
+  ]
+}

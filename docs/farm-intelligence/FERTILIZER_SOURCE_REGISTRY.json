@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"id": "TNAU_SOIL", "url": "https://agritech.tnau.ac.in/agriculture/agri_soil_soiltesting.html"},
+    {"id": "TNAU_ORG", "url": "https://agritech.tnau.ac.in/org_farm/orgfarm_index.html"},
+    {"id": "SHC_GOV", "url": "https://soilhealth.dac.gov.in/"}
+  ]
+}

@@ -33,3 +33,31 @@ image-based-ident-api/__pycache__
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+
+# Local assistant ONNX models
+server/models/assistant-e5-small/
+
+# Environment secrets (preserve .env.example)
+*.env.*
+!*.env.example
+!**/*.env.example
+
+# Expo local cache
+.expo/
+
+# Large AI model weights, datasets, and user uploads
+*.safetensors
+*.onnx
+*.tflite
+models/disease_v3_datasets/
+models/agromind_nfnet_f1/
+models/v3_candidates/
+models/cucumber_convnext/
+models/potato_convnext/
+models/groundnut_resnet50/
+models/agriculture_vit/
+models/rice_efficientnet_b0/
+models/mesabo_resnet50/
+models/legacy_tflite/
+server/uploads/
+KRISHIGUARD_CHATBOT_KNOWLEDGE_EXPORT.zip

@@ -107,14 +107,11 @@ Access information about:
 
 ## Tech Stack
 
-### Frontend
-- **Framework:** React 18.3 with Vite
-- **Styling:** TailwindCSS, Custom CSS
-- **State Management:** Context API
-- **Routing:** React Router v6
-- **Internationalization:** i18next
-- **HTTP Client:** Axios
-- **UI Components:** Custom components, Lucide icons
+### Mobile & Expo Web Application (`mobile app/`)
+- **Framework:** React Native + Expo Router + TypeScript
+- **Platforms:** Android / iOS (Expo Go & EAS builds) + Expo Web (`http://localhost:8081`)
+- **State Management:** React Context API + SQLite / AsyncStorage offline-first cache
+- **Internationalization:** English & Tamil (`locales/translations.ts`)
 
 ### Backend (Node.js)
 - **Framework:** Express.js
@@ -145,29 +142,14 @@ Access information about:
 
 ```
 AgriTech/
-├── app/                          # Frontend (React + Vite)
-│   ├── src/
-│   │   ├── components/          # React components
-│   │   │   ├── auth/           # Login, Signup
-│   │   │   ├── crops/          # Crop management
-│   │   │   ├── header/         # Navigation
-│   │   │   ├── home/           # Home page components
-│   │   │   ├── schemes/        # Government schemes
-│   │   │   ├── tasks/          # Task management
-│   │   │   ├── ui/             # Reusable UI components
-│   │   │   └── weather/        # Weather components
-│   │   ├── contexts/           # React Context providers
-│   │   ├── hooks/              # Custom React hooks
-│   │   ├── locales/            # Translations (en, hi, ta)
-│   │   ├── styles/             # CSS files
-│   │   ├── utils/              # Utility functions
-│   │   ├── App.jsx             # Main app component
-│   │   └── main.jsx            # App entry point
-│   ├── public/                 # Static assets
-│   ├── index.html              # HTML template
-│   ├── package.json            # Dependencies
-│   ├── vite.config.js          # Vite configuration
-│   └── tailwind.config.js      # TailwindCSS config
+├── mobile app/                   # Primary App (React Native + Expo Router + Expo Web)
+│   ├── app/                      # Expo Router screens (Home, My Farm, Tasks, Market, Livestock, Tools, Auth)
+│   ├── components/               # Reusable UI components
+│   ├── context/                  # Auth, Farm, Language, Sync, Offline providers
+│   ├── locales/                  # English & Tamil translations
+│   ├── services/                 # API client, offline SQLite/AsyncStorage sync, suitability & security services
+│   ├── app.json                  # Expo & Expo Web configuration
+│   └── package.json              # Mobile & Expo Web dependencies
 │
 ├── server/                      # Backend (Node.js + Express)
 │   ├── models/                 # MongoDB models
@@ -222,17 +204,15 @@ git clone https://github.com/mathankumar/agri-tech.git
 cd agri-tech
 ```
 
-#### 2. Setup Frontend
+#### 2. Setup Mobile & Expo Web App
 
 ```bash
-cd app
+cd "mobile app"
 npm install
-cp .env.example .env
-# Edit .env with your configuration
-npm run dev
+npx expo start --lan
 ```
 
-The frontend will run on `http://localhost:5173`
+Expo Web runs on `http://localhost:8081` (and Metro serves Expo Go over LAN).
 
 #### 3. Setup Backend (Node.js)
 
@@ -305,12 +285,10 @@ The AI service will run on `http://localhost:8000`
 
 ## Environment Variables
 
-### Frontend (`app/.env`)
+### Mobile App (`mobile app/.env`)
 
 ```env
-VITE_API_BASE_URL=http://localhost:5001
-VITE_ML_API_BASE_URL=http://localhost:8000
-VITE_TOMORROW_API_KEY=your_tomorrow_io_api_key
+EXPO_PUBLIC_API_BASE_URL=http://localhost:5001
 ```
 
 ### Backend (`server/.env`)

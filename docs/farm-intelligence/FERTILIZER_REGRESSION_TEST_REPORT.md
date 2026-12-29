@@ -1,0 +1,6 @@
+# S1 regression checks
+
+- node --test server/test-fertilizer-s1.js passed 12/12. Tests cover the five blocked contexts, both pathways, exact matching, missing and malformed numbers, method, region, unit and range rejection, unsupported and unverified results, missing source, negative output, TN baseline removal, guidance, frontend trace gating, anonymous authorization and owner mismatch. Mocked route handlers verify both recommendation aliases without connecting to MongoDB.
+- node server/test-production-fertilizer-engine.js passed 21/21 after updating obsolete expectations of automatic doses. Standalone product conversion and area fixtures remain isolated. Original suite initially expected unapproved quantities and dereferenced an empty product list.
+- The synthetic catalog runs only in the test process and is restored in finally. For its artificial target 50 q/ha = 5 t/ha, hand arithmetic gives 50−10−2 = 38, 25−10−6 = 9 and 40−20−3 = 17 kg/ha. These numbers test software only. No field equation received approval.
+- JSX parsed with the installed Babel parser. Scoped git diff --check passed. No live browser, production DB, model or deployment tests. server/test-fertilizer-advisory.js was inspected and skipped because it posts manual soil and recommendation records to a running API. The unit and mocked handler tests are independent of that service.

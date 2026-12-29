@@ -1,0 +1,123 @@
+{
+  "cropId": "garlic",
+  "scientificName": "Allium sativum",
+  "commonName": "Garlic",
+  "tamilName": "பூண்டு",
+  "supportedVarieties": [
+    "Ooty 1",
+    "Ooty 2",
+    "Agrifound White",
+    "Yamuna Safed"
+  ],
+  "cultivationMethods": [
+    "clove_planting"
+  ],
+  "diseaseModelCoverage": "UNSUPPORTED",
+  "sourceIds": [
+    "TNAU-GAR-01"
+  ],
+  "subTypes": [],
+  "varietyStatus": "PARTIAL",
+  "lifecycle": [
+    {
+      "id": "planting",
+      "indicator": "Cloves planted",
+      "method": "clove_planting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ]
+    },
+    {
+      "id": "maturity",
+      "indicator": "Tops yellow or brown and start drying",
+      "method": "clove_planting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ]
+    }
+  ],
+  "conditions": [],
+  "environment": [
+    {
+      "field": "field.moisture",
+      "unit": "%",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "weather.rainfall",
+      "unit": "mm",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "field.waterlogging",
+      "unit": "qualitative",
+      "status": "UNKNOWN",
+      "value": null
+    }
+  ],
+  "observationChannels": [
+    "MANUAL",
+    "EXPERT_CONFIRMED"
+  ],
+  "predictionIsDiagnosis": false,
+  "contexts": [],
+  "topics": {
+    "routine": {
+      "summary": "Confirm clove planting method.",
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "irrigationAssessment": {
+      "summary": "Review establishment and moisture history.",
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "nutrientAssessment": {
+      "summary": "Review basal and subsequent nutrient context separately.",
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "environmentalStress": {
+      "summary": "Record excess moisture and premature sprouting near maturity.",
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "adaptivePlanning": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "recoveryMonitoring": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "harvest": {
+      "summary": "Observe top colour and drying.",
+      "sourceIds": [
+        "TNAU-GAR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "postHarvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    }
+  },
+  "ruleIds": [
+    "review-REC-GEN-001"
+  ]
+}

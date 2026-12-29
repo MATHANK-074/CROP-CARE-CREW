@@ -1,0 +1,45 @@
+{"id":"RET_EN01","lang":"en","q":"Which red loamy soil conditions suit turmeric rhizome planting?","domains":["cultivation","crop_suitability"],"crop":"turmeric"}
+{"id":"RET_EN02","lang":"en","q":"When should small onion bulbs be planted in Tamil Nadu?","domains":["cultivation","crop_suitability"],"crop":"small_onion"}
+{"id":"RET_EN03","lang":"en","q":"What are the symptoms of purple blotch on onion leaves?","domains":["disease","disease_recovery","plant_diseases"],"crop":"onion"}
+{"id":"RET_EN04","lang":"en","q":"How to manage early blight concentric rings on tomato foliage?","domains":["disease","disease_recovery","plant_diseases"],"crop":"tomato"}
+{"id":"RET_EN05","lang":"en","q":"How do green lacewings help reduce sucking pests naturally?","domains":["crop_protection","pest","pest_identification"]}
+{"id":"RET_EN06","lang":"en","q":"How to spot flea beetle damage on carrot leaves?","domains":["pest","pest_identification"],"crop":"carrot"}
+{"id":"RET_EN07","lang":"en","q":"What does electrical conductivity EC tell us about soil salinity?","domains":["soil_nutrients","soil_intelligence"]}
+{"id":"RET_EN08","lang":"en","q":"Why do plants show interveinal yellowing on young leaves in iron deficiency?","domains":["nutrient_deficiency","soil_nutrients"]}
+{"id":"RET_EN09","lang":"en","q":"How does single super phosphate SSP supply phosphorus and sulphur?","domains":["chemical_stcr","soil_intelligence"]}
+{"id":"RET_EN10","lang":"en","q":"What is the NPK grade meaning on a fertilizer bag?","domains":["chemical_stcr","soil_intelligence"]}
+{"id":"RET_EN11","lang":"en","q":"How to compost crop residues safely on the farm?","domains":["organic_natural"]}
+{"id":"RET_EN12","lang":"en","q":"How does neem cake help soil organic matter and root protection?","domains":["organic_natural","crop_protection"]}
+{"id":"RET_EN13","lang":"en","q":"Why is crop coefficient Kc used to calculate irrigation water need?","domains":["irrigation"]}
+{"id":"RET_EN14","lang":"en","q":"What are the early warning signs of mastitis in dairy cows?","domains":["livestock_health","livestock_management"]}
+{"id":"RET_EN15","lang":"en","q":"How to balance green fodder, dry fodder, and concentrates for milking cattle?","domains":["livestock_management","livestock_care"]}
+{"id":"RET_TA01","lang":"ta","q":"உருளைக்கிழங்கு சாகுபடிக்கு ஏற்ற குளிர் காலநிலை எது?","domains":["cultivation","crop_suitability"],"crop":"potato"}
+{"id":"RET_TA02","lang":"ta","q":"தக்காளி நாற்று நடுவதற்கு ஏற்ற மண் மற்றும் வடிகால் வசதி என்ன?","domains":["cultivation","crop_suitability"],"crop":"tomato"}
+{"id":"RET_TA03","lang":"ta","q":"பயிர்களில் பாக்டீரியல் வாடல் நோய் அறிகுறிகள் என்ன?","domains":["disease","disease_recovery","plant_diseases"]}
+{"id":"RET_TA04","lang":"ta","q":"உருளைக்கிழங்கில் பின்பருவ இலைக் கருகல் நோய் மீட்பு வழிமுறைகள் என்ன?","domains":["disease_recovery","disease"],"crop":"potato"}
+{"id":"RET_TA05","lang":"ta","q":"தக்காளி பழத் துளைப்பான் புழுவை எவ்வாறு கண்டறிவது?","domains":["pest","pest_identification"],"crop":"tomato"}
+{"id":"RET_TA06","lang":"ta","q":"நன்மை செய்யும் பொறிவண்டு பூச்சிகளைப் பாதுகாப்பது ஏன் முக்கியம்?","domains":["crop_protection","pest"]}
+{"id":"RET_TA07","lang":"ta","q":"மண் பரிசோதனை அட்டையில் உள்ள முக்கிய அளவுருக்கள் எவை?","domains":["soil_nutrients","soil_intelligence"]}
+{"id":"RET_TA08","lang":"ta","q":"கார அமிலத்தன்மை pH சமநிலையில் இல்லாவிட்டால் சத்துக்கள் எவ்வாறு பாதிக்கப்படும்?","domains":["soil_nutrients","soil_intelligence"]}
+{"id":"RET_TA09","lang":"ta","q":"யூரியா மற்றும் டிஏபி உரங்களுக்கு இடையேயான வேறுபாடு என்ன?","domains":["chemical_stcr","soil_nutrients"]}
+{"id":"RET_TA10","lang":"ta","q":"மண்புழு உரம் தயாரிப்பில் ஈரப்பதம் எவ்வளவு இருக்க வேண்டும்?","domains":["organic_natural"]}
+{"id":"RET_TA11","lang":"ta","q":"தொழு உரம் நன்கு மக்கிய பிறகு ஏன் இட வேண்டும்?","domains":["organic_natural"]}
+{"id":"RET_TA12","lang":"ta","q":"பயிர் நீராவிப்போக்கு ET அடிப்படையில் பாசன அட்டவணை எவ்வாறு அமைப்பது?","domains":["irrigation"]}
+{"id":"RET_TA13","lang":"ta","q":"மழை அளவைக் கணக்கிட்டு நீர்ப்பாசனத்தை எவ்வாறு குறைக்கலாம்?","domains":["irrigation"]}
+{"id":"RET_TA14","lang":"ta","q":"கால்நடைகளில் வயிறு உப்புசம் அவசர நிலையில் உடனே என்ன செய்ய வேண்டும்?","domains":["livestock_health"]}
+{"id":"RET_TA15","lang":"ta","q":"கறவை மாடுகளுக்குத் தீவன மாற்றத்தை மெதுவாகச் செய்வது ஏன்?","domains":["livestock_management","livestock_care"]}
+{"id":"RET_TG01","lang":"tanglish","q":"Manjal crop ku nalla drainage ulla red soil venuma?","domains":["cultivation","crop_suitability"],"crop":"turmeric"}
+{"id":"RET_TG02","lang":"tanglish","q":"Thakkali nadavu seiya endha season best?","domains":["cultivation","crop_suitability"],"crop":"tomato"}
+{"id":"RET_TG03","lang":"tanglish","q":"Vengayam la purple blotch vandha recovery steps enna?","domains":["disease_recovery","disease"],"crop":"onion"}
+{"id":"RET_TG04","lang":"tanglish","q":"Potato leaves la late blight water soaked patches iruku","domains":["disease","disease_recovery"],"crop":"potato"}
+{"id":"RET_TG05","lang":"tanglish","q":"Thakkali fruit borer poochi control eppadi?","domains":["pest","pest_identification"],"crop":"tomato"}
+{"id":"RET_TG06","lang":"tanglish","q":"Lady beetle beneficial insect aphids ah control pannuma?","domains":["crop_protection","pest_identification"]}
+{"id":"RET_TG07","lang":"tanglish","q":"Mannula salinity EC adhigama irundha enna aagum?","domains":["soil_nutrients","soil_intelligence"]}
+{"id":"RET_TG08","lang":"tanglish","q":"Young leaves yellow aagi green veins irundha iron deficiency ah?","domains":["nutrient_deficiency","soil_nutrients"]}
+{"id":"RET_TG09","lang":"tanglish","q":"Fertilizer grade 19 19 19 na enna artham?","domains":["chemical_stcr","soil_intelligence"]}
+{"id":"RET_TG10","lang":"tanglish","q":"Crop residue composting eppadi pannanum?","domains":["organic_natural"]}
+{"id":"RET_TG11","lang":"tanglish","q":"Vermicompost podumbodhu shade matrum moisture eppadi irukanum?","domains":["organic_natural"]}
+{"id":"RET_TG12","lang":"tanglish","q":"Drip irrigation water scheduling eppadi calculate panradhu?","domains":["irrigation"]}
+{"id":"RET_TG13","lang":"tanglish","q":"Maadukku heat stress vandha cool water matrum shade podhuma?","domains":["livestock_health","livestock_management"]}
+{"id":"RET_TG14","lang":"tanglish","q":"Milking cow ku dry fodder green fodder ratio eppadi kudukanum?","domains":["livestock_management","livestock_care"]}
+{"id":"RET_TG15","lang":"tanglish","q":"Maadu sudden ah feed mathuna digestive problem varuma?","domains":["livestock_management","livestock_care"]}

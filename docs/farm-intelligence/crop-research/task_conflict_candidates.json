@@ -1,0 +1,20 @@
+[
+  {
+    "candidateRuleId": "CONF-IRR-001",
+    "categoryA": "irrigation",
+    "categoryB": "pre_harvest",
+    "resolution": "POSTPONE_OR_CANCEL_IRRIGATION",
+    "productionApproved": false,
+    "enabled": false,
+    "cropId": "onion",
+    "subtype": "small_aggregatum_onion",
+    "methodRestriction": "Exclude fertigation and unknown methods pending review",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "TNAU-ONI-01"
+    ],
+    "applicability": "Ten days before harvest only. No evidence authorizing cancellation.",
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING"
+  }
+]

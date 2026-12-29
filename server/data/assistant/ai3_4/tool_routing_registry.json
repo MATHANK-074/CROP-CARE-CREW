@@ -1,0 +1,377 @@
+{
+  "version": "ai3_4_v1.0.0",
+  "status": "REPO_AUDITED_EXECUTION_DISABLED",
+  "tools": [
+    {
+      "toolName": "get_farm_weather",
+      "method": "GET",
+      "endpoint": "/api/weather/farm/:farmId",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [
+        "forceRefresh"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite_or_web",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "VERIFY_FORECAST_FIELDS_AND_TIMESTAMP; NO_INFERENCE_FROM_CURRENT_WEATHER",
+      "repoAudit": {
+        "routeFile": "server/routes/weather.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Returns current, todayForecast, hourlyForecast, and openMeteo dailyForecast"
+      }
+    },
+    {
+      "toolName": "list_user_farms",
+      "method": "GET",
+      "endpoint": "/api/farms",
+      "requiredParams": [],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_async_storage",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/farms.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "User-scoped farm list"
+      }
+    },
+    {
+      "toolName": "list_active_crops",
+      "method": "GET",
+      "endpoint": "/api/farms/:farmId/cultivations",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [
+        "status"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/farmModules.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Active cultivation cycles per farmId"
+      }
+    },
+    {
+      "toolName": "get_farm_tasks",
+      "method": "GET",
+      "endpoint": "/api/farms/:farmId/tasks",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/farmModules.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Tasks + summary per farmId"
+      }
+    },
+    {
+      "toolName": "create_confirmed_followup_task",
+      "method": "POST",
+      "endpoint": "/api/tools/treatment-recovery/follow-up-task",
+      "requiredParams": [
+        "farmId",
+        "title",
+        "confirmed"
+      ],
+      "optionalParams": [
+        "cropName",
+        "advisoryType"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "data_modifying",
+      "confirmationRequired": true,
+      "offlineAvailable": "online_only",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "REVIEW_PREVIEW_EXPLICIT_CONFIRMATION; DENY_CHEMICAL_OR_PUMP_TASKS; IDEMPOTENCY",
+      "repoAudit": {
+        "routeFile": "server/routes/treatmentRecovery.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Requires confirmed===true; blocks chemical spray tasks; deduplicates"
+      }
+    },
+    {
+      "toolName": "get_latest_soil_report",
+      "method": "GET",
+      "endpoint": "/api/farms/:farmId/soil-reports",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_async_storage",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/soilHealth.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Soil reports per farmId"
+      }
+    },
+    {
+      "toolName": "evaluate_crop_suitability",
+      "method": "POST",
+      "endpoint": "/api/tn-crop-recommendations",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [
+        "season",
+        "irrigationAvailability"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "full_on_device_core",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "VERIFY_CANONICAL_ROUTE; EXPORT_CONFLICTS_WITH_CS2.4_REPORTED_FARM_SCOPED_POST_PATH",
+      "repoAudit": {
+        "routeFile": "server/routes/tnCropRecommendations.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Deterministic suitability engine; also available offline on mobile"
+      }
+    },
+    {
+      "toolName": "get_treatment_recovery_advisory",
+      "method": "POST",
+      "endpoint": "/api/tools/treatment-recovery/advisory",
+      "requiredParams": [
+        "advisoryType"
+      ],
+      "optionalParams": [
+        "farmId",
+        "cropId",
+        "diseaseId",
+        "pestId",
+        "confidence"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "bundled_directory_fallback",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/treatmentRecovery.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Deterministic TR advisory; chemical dosages withheld"
+      }
+    },
+    {
+      "toolName": "analyze_plant_disease",
+      "method": "POST",
+      "endpoint": "/api/tools/disease/predict",
+      "requiredParams": [
+        "farmId",
+        "cultivationId",
+        "image"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "data_modifying",
+      "confirmationRequired": false,
+      "offlineAvailable": "online_only",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "EXPLICIT_USER_UPLOAD_AND_CONFIRMATION_OR_NAVIGATE_TO_TOOL; DATA_MODIFYING",
+      "repoAudit": {
+        "routeFile": "server/routes/toolsDisease.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Requires image upload; screening only"
+      }
+    },
+    {
+      "toolName": "identify_crop_pest",
+      "method": "POST",
+      "endpoint": "/api/tools/pest/identify",
+      "requiredParams": [
+        "farmId",
+        "cropId"
+      ],
+      "optionalParams": [
+        "image",
+        "symptoms"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "data_modifying",
+      "confirmationRequired": false,
+      "offlineAvailable": "library_browse_offline",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "EXPLICIT_USER_UPLOAD_AND_CONFIRMATION_OR_NAVIGATE_TO_TOOL; DATA_MODIFYING",
+      "repoAudit": {
+        "routeFile": "server/routes/toolsPest.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Requires image/symptoms; chemical guidance withheld"
+      }
+    },
+    {
+      "toolName": "get_livestock_summary",
+      "method": "GET",
+      "endpoint": "/api/livestock",
+      "requiredParams": [
+        "farmId"
+      ],
+      "optionalParams": [],
+      "authRequired": true,
+      "farmOwnershipRequired": true,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "SUMMARY_ONLY_UNTIL_INVENTORY_AND_REPRODUCTION_FIELDS_VERIFIED",
+      "repoAudit": {
+        "routeFile": "server/routes/livestock.js",
+        "verified": true,
+        "auth": true,
+        "ownership": true,
+        "note": "Herd/milk summary; feed inventory is /api/feed and breeding is /api/reproductive"
+      }
+    },
+    {
+      "toolName": "get_market_prices",
+      "method": "GET",
+      "endpoint": "/api/market/prices",
+      "requiredParams": [],
+      "optionalParams": [
+        "commodity",
+        "district"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": false,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_sqlite",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/market.js",
+        "verified": true,
+        "auth": false,
+        "ownership": false,
+        "note": "Public market snapshot (/api/market/prices); /api/market/my-crops requires auth"
+      }
+    },
+    {
+      "toolName": "get_notifications",
+      "method": "GET",
+      "endpoint": "/api/notifications",
+      "requiredParams": [],
+      "optionalParams": [
+        "unreadOnly"
+      ],
+      "authRequired": true,
+      "farmOwnershipRequired": false,
+      "accessType": "read_only",
+      "confirmationRequired": false,
+      "offlineAvailable": "cached_async_storage",
+      "runtimeVerified": false,
+      "source": "AI2.0 export / 05_AGENTIC_TOOL_REGISTRY.json",
+      "routingStatus": "CANDIDATE_REQUIRES_REPO_VERIFICATION",
+      "chatbotDirectExecutionAllowed": false,
+      "chatbotPolicy": "READ_ONLY; AUTH_AND_OWNERSHIP; VERIFY_RESPONSE_AND_FRESHNESS",
+      "repoAudit": {
+        "routeFile": "server/routes/notifications.js",
+        "verified": true,
+        "auth": true,
+        "ownership": false,
+        "note": "User-scoped notifications and unread count"
+      }
+    }
+  ],
+  "unverifiedCapabilities": [
+    "future daily forecast",
+    "livestock feed stock history",
+    "herd breeding and vaccination details",
+    "raw IoT readings",
+    "pump control",
+    "general non-treatment task creation",
+    "market price history"
+  ],
+  "rule": "No new endpoints inferred; use current repository authority. Never train on synthetic example live values."
+}

@@ -1,0 +1,149 @@
+{
+  "calibrationSampleCount": 39,
+  "selectedConfig": {
+    "cross_crop_enabled": true,
+    "aggregation_strategy": "max",
+    "native_min_score": 0.35,
+    "native_min_margin": 0.1,
+    "min_compatible_evidence": 0.4,
+    "min_mapping_margin": 0.1,
+    "max_incompatible_evidence": 0.45,
+    "strong_mismatch_mass_threshold": 0.2,
+    "strong_mismatch_top1_threshold": 0.5,
+    "native_conflict_threshold": 0.25
+  },
+  "sweepResults": [
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.4,
+      "min_mapping_margin": 0.1,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.4,
+      "min_mapping_margin": 0.12,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.4,
+      "min_mapping_margin": 0.15,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.45,
+      "min_mapping_margin": 0.1,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.45,
+      "min_mapping_margin": 0.12,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.45,
+      "min_mapping_margin": 0.15,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.5,
+      "min_mapping_margin": 0.1,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.5,
+      "min_mapping_margin": 0.12,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.5,
+      "min_mapping_margin": 0.15,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.55,
+      "min_mapping_margin": 0.1,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.55,
+      "min_mapping_margin": 0.12,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    },
+    {
+      "strategy": "max",
+      "min_compatible_evidence": 0.55,
+      "min_mapping_margin": 0.15,
+      "overall_correct_rate": 0.1282,
+      "accepted_accuracy": 1.0,
+      "coverage": 0.1282,
+      "healthy_to_disease_fpr": 0.0,
+      "cc_correct": 2,
+      "cc_incorrect": 0
+    }
+  ]
+}

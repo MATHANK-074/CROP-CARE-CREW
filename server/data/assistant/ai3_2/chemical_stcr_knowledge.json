@@ -1,0 +1,281 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "domain": "chemical_stcr",
+  "recordCount": 8,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_2_FE01",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Understanding fertilizer grades",
+        "ta": "உரத்தின் NPK தரம்"
+      },
+      "sourceIds": [
+        "AI3_2_F01"
+      ],
+      "questions": {
+        "en": "What does NPK 19-19-19 mean?",
+        "ta": "19-19-19 NPK என்றால் என்ன?",
+        "tanglish": "19-19-19 NPK-na enna?"
+      },
+      "answers": {
+        "en": "The grade indicates nominal mass percentages of N, P2O5 and K2O. A 19-19-19 grade has 19% of each declared nutrient form. This is composition, not a field application rate.",
+        "ta": "உரத்தின் தர எண்கள் N, P2O5, K2O ஆகியவற்றின் எடை சதவீதத்தைக் குறிக்கும். 19-19-19ல் ஒவ்வொன்றும் 19% ஆகும். இது உரத்தின் கலவை; வயலுக்கான அளவு அல்ல.",
+        "tanglish": "19-19-19-na N, P2O5, K2O each 19% by weight. Composition dhaan; application dose illa."
+      },
+      "clarificationFields": [
+        "product label",
+        "actual grade"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE02",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Urea and DAP comparison",
+        "ta": "யூரியா மற்றும் DAP வேறுபாடு"
+      },
+      "sourceIds": [
+        "AI3_2_F01"
+      ],
+      "questions": {
+        "en": "What is the difference between urea and DAP?",
+        "ta": "யூரியாவுக்கும் DAPக்கும் என்ன வேறுபாடு?",
+        "tanglish": "Urea kum DAP kum enna difference?"
+      },
+      "answers": {
+        "en": "The guide lists urea at 46% N, while DAP 18-46-0 supplies both N and phosphate. They are not kilogram-for-kilogram substitutes; base selection on the lab nutrient plan and label.",
+        "ta": "யூரியாவில் 46% N உள்ளது; DAP 18-46-0 நைட்ரஜன் மற்றும் பாஸ்பேட்டை வழங்குகிறது. சம எடையில் ஒன்றுக்கு ஒன்று மாற்றாகப் பயன்படுத்தக்கூடாது. மண் ஆய்வுப் பரிந்துரையைப் பின்பற்றவும்.",
+        "tanglish": "Urea 46% N; DAP 18-46-0 N plus phosphate. Same kg substitute panna koodadhu. Soil lab plan check pannunga."
+      },
+      "clarificationFields": [
+        "soil plan",
+        "crop",
+        "product grade"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE03",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "SSP and phosphate",
+        "ta": "SSP பாஸ்பேட் உரம்"
+      },
+      "sourceIds": [
+        "AI3_2_F01"
+      ],
+      "questions": {
+        "en": "What is SSP fertilizer?",
+        "ta": "SSP உரம் என்றால் என்ன?",
+        "tanglish": "SSP uram-na enna?"
+      },
+      "answers": {
+        "en": "Single superphosphate is a phosphate fertilizer. The TNAU table includes 14% and 16% P2O5 grades. Confirm the sold product label; do not infer a dose from the grade.",
+        "ta": "SSP என்பது பாஸ்பேட் உரம். வழிகாட்டியில் 14% மற்றும் 16% P2O5 தரங்கள் உள்ளன. வாங்கும் உரத்தின் லேபிளைப் பார்க்கவும்; தரத்திலிருந்து வயல் அளவை நிர்ணயிக்க வேண்டாம்.",
+        "tanglish": "SSP phosphate fertiliser. Reference-la 14 and 16% P2O5 grades. Actual label check; grade is not dose."
+      },
+      "clarificationFields": [
+        "product grade",
+        "soil P"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE04",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "MOP and SOP comparison",
+        "ta": "MOP மற்றும் SOP வேறுபாடு"
+      },
+      "sourceIds": [
+        "AI3_2_F01"
+      ],
+      "questions": {
+        "en": "What is the difference between MOP and SOP?",
+        "ta": "MOP மற்றும் SOP வேறுபாடு என்ன?",
+        "tanglish": "MOP SOP difference enna?"
+      },
+      "answers": {
+        "en": "Potassium chloride (MOP) and potassium sulphate (SOP) are potash sources; the reference lists 60% and 50% K2O respectively. Consider chloride sensitivity, lab plan and product specifications; neither is a universal choice.",
+        "ta": "MOP பொட்டாசியம் குளோரைடு, SOP பொட்டாசியம் சல்பேட். வழிகாட்டியில் முறையே 60%, 50% K2O. பயிரின் குளோரைடு தாங்குதிறன், மண் பரிந்துரை, லேபிளைப் பார்த்துத் தேர்வு செய்யவும்.",
+        "tanglish": "MOP potassium chloride 60% K2O; SOP potassium sulphate 50%. Crop chloride sensitivity, soil plan and label check pannunga."
+      },
+      "clarificationFields": [
+        "crop",
+        "chloride sensitivity",
+        "lab plan"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE05",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "NPK nutrient forms and units",
+        "ta": "NPK ஊட்டச்சத்து வடிவங்கள்"
+      },
+      "sourceIds": [
+        "AI3_2_F01",
+        "AI3_2_S03"
+      ],
+      "questions": {
+        "en": "Is soil P the same as fertilizer P2O5?",
+        "ta": "மண்ணின் P மற்றும் உரத்தின் P2O5 ஒன்றா?",
+        "tanglish": "Soil P and fertiliser P2O5 same-ah?"
+      },
+      "answers": {
+        "en": "No. Soil P and fertilizer phosphate-equivalent P2O5 may be reported in different forms and units. Preserve each reported basis and method. Only a validated conversion or prescription can link them.",
+        "ta": "இல்லை. மண்ணின் P மற்றும் உரத்தின் P2O5 வெவ்வேறு வடிவங்களிலும் அலகுகளிலும் குறிப்பிடப்படலாம். அசல் அளவீட்டு முறையைப் பாதுகாத்து, சரிபார்க்கப்பட்ட மாற்றத்தையே பயன்படுத்தவும்.",
+        "tanglish": "Illa. Soil P and P2O5 reporting form, unit different irukkalam. Raw units preserve pannunga; verified conversion mattum."
+      },
+      "clarificationFields": [
+        "soil test form",
+        "unit",
+        "method",
+        "fertilizer grade"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE06",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "STCR and targeted yield",
+        "ta": "STCR மற்றும் இலக்கு மகசூல்"
+      },
+      "sourceIds": [
+        "AI3_2_F02",
+        "AI3_2_S03"
+      ],
+      "questions": {
+        "en": "What is STCR fertilizer guidance?",
+        "ta": "STCR உரப் பரிந்துரை என்றால் என்ன?",
+        "tanglish": "STCR fertiliser guidance-na enna?"
+      },
+      "answers": {
+        "en": "STCR uses crop-response research, soil nutrient results and a realistic yield target to derive nutrient requirements for a calibrated setting. It is not a universal formula for every crop or field.",
+        "ta": "STCR பயிரின் உர எதிர்வினை ஆய்வு, மண் ஊட்டச்சத்து முடிவு, இலக்கு மகசூல் ஆகியவற்றைப் பயன்படுத்தும். எல்லாப் பயிர்களுக்கும் வயல்களுக்கும் ஒரே சமன்பாடு பொருந்தாது.",
+        "tanglish": "STCR soil test, crop response, target yield base panni fertiliser requirement estimate pannum. Universal formula illa."
+      },
+      "clarificationFields": [
+        "crop",
+        "system",
+        "soil series",
+        "target yield",
+        "tests"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE07",
+      "domain": "chemical_stcr",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Missing or unapproved STCR calculation",
+        "ta": "STCR கணக்கீட்டு பாதுகாப்பு"
+      },
+      "sourceIds": [
+        "AI3_2_F02",
+        "AI3_2_S01"
+      ],
+      "questions": {
+        "en": "Can the chatbot tell me how many bags to apply?",
+        "ta": "எத்தனை மூட்டை உரம் இட வேண்டும் என்று chatbot சொல்லுமா?",
+        "tanglish": "Ethana bag uram podanum chatbot solluma?"
+      },
+      "answers": {
+        "en": "Read any applicable lab-issued prescription as supplied. A new calculated plan needs an approved equation, compatible inputs, validated limits and the actual product grade. When these are missing, no numerical plan is available.",
+        "ta": "பொருந்தும் ஆய்வகப் பரிந்துரையை அப்படியே பயன்படுத்தவும். புதிய கணக்கீட்டுக்கு அங்கீகரிக்கப்பட்ட சமன்பாடு, பொருந்தும் அளவீடுகள், வரம்புகள், உரத்தின் தரம் தேவை. இவை இல்லையெனில் அளவு கணக்கிட முடியாது.",
+        "tanglish": "Applicable lab prescription as-is kaatunga. New calculation-ku approved formula, compatible inputs, bounds, product grade venum. Illana numeric plan illa."
+      },
+      "clarificationFields": [
+        "farm",
+        "crop",
+        "area",
+        "lab prescription",
+        "rule approval"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_FE08",
+      "domain": "chemical_stcr",
+      "cropId": "rice",
+      "scope": "CROP_SPECIFIC_REFERENCE",
+      "title": {
+        "en": "Rice SRI equation reference scope",
+        "ta": "நெல் SRI சமன்பாட்டின் வரம்பு"
+      },
+      "sourceIds": [
+        "AI3_2_S03"
+      ],
+      "questions": {
+        "en": "Is the rice SRI equation universal?",
+        "ta": "நெல் SRI சமன்பாடு எல்லா வயல்களுக்கும் பொருந்துமா?",
+        "tanglish": "Rice SRI equation ella field-kum same-ah?"
+      },
+      "answers": {
+        "en": "The referenced table specifies Noyyal soil series, Kharif, SRI rice and a target of 80 quintals per hectare. This is a research candidate only. Never activate it without method, calibration ranges, organic inputs and agronomist review.",
+        "ta": "குறிப்பிட்ட அட்டவணை நொய்யல் மண் தொடர், காரிப் பருவம், SRI நெல், ஹெக்டேருக்கு 80 குவிண்டால் இலக்கைக் குறிப்பிடுகிறது. இது ஆய்வு ஆதாரம் மட்டுமே. நிபுணர் அங்கீகாரம் தேவை.",
+        "tanglish": "Reference Noyyal series Kharif SRI rice, target 80 q/ha. Research candidate mattum. Method, range, organic inputs, expert approval illama activate panna koodadhu."
+      },
+      "clarificationFields": [
+        "soil series",
+        "season",
+        "system",
+        "target",
+        "organic nutrient inputs"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    }
+  ]
+}

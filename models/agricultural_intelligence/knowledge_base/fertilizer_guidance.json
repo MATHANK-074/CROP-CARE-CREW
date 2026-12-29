@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "dosagePolicy": "qualitative_guidance_only_no_invented_dosages",
+  "mappings": [
+    {
+      "condition": "n:low",
+      "organicCandidateIds": ["fym", "vermicompost", "green-manure", "azospirillum", "rhizobium"],
+      "chemicalCandidateIds": ["urea", "ammonium-sulphate", "can"],
+      "guidanceEn": "Combine basal organic manure/biofertilizers with split nitrogen applications.",
+      "guidanceTa": "அடியுரமாக அங்கக/உயிர் உரங்களுடன் தழைச்சத்தை பிரித்து இடவும்.",
+      "excludeWhen": []
+    },
+    {
+      "condition": "p:low",
+      "organicCandidateIds": ["phosphobacteria", "fym", "vermicompost"],
+      "chemicalCandidateIds": ["ssp", "dap"],
+      "guidanceEn": "Prefer root-zone basal placement with Phosphobacteria; choose SSP if sulphur is also low.",
+      "guidanceTa": "வேர்ப்பகுதியில் பாஸ்போபாக்டீரியாவுடன் அடியுரமாக இடவும்; கந்தகம் குறைவாக இருந்தால் SSP சிறந்தது.",
+      "excludeWhen": []
+    },
+    {
+      "condition": "k:low",
+      "organicCandidateIds": ["fym", "vermicompost"],
+      "chemicalCandidateIds": ["mop"],
+      "guidanceEn": "Apply potassic fertilizer as basal or split dose; avoid chloride-based MOP on high-EC saline soils.",
+      "guidanceTa": "பொட்டாஷ் உரத்தை அடியுரமாகவோ பிரித்தோ இடவும்; உப்பு மண்ணில் (EC அதிகம்) எச்சரிக்கை தேவை.",
+      "excludeWhen": ["ec:high_saline"]
+    },
+    {
+      "condition": "s:deficient",
+      "organicCandidateIds": ["fym", "vermicompost"],
+      "chemicalCandidateIds": ["ssp", "ammonium-sulphate"],
+      "guidanceEn": "Sulphur-bearing fertilizers such as SSP or Ammonium Sulphate (on neutral/alkaline soils) help correct S deficiency.",
+      "guidanceTa": "கந்தகச் சத்துள்ள SSP அல்லது அம்மோனியம் சல்பேட் (கார/நடுநிலை மண்ணில்) கந்தகக் குறைபாட்டைச் சரிசெய்ய உதவும்.",
+      "excludeWhen": []
+    },
+    {
+      "condition": "zn:deficient",
+      "organicCandidateIds": ["fym", "vermicompost"],
+      "chemicalCandidateIds": ["zinc-sulphate"],
+      "guidanceEn": "Use Zinc Sulphate enriched with FYM or foliar spray as advised by TNAU/SHC.",
+      "guidanceTa": "தொழுஉரத்துடன் செறிவூட்டப்பட்ட துத்தநாக சல்பேட் அல்லது பரிந்துரைப்படி இலைவழித் தெளிப்பு பயன்படுத்தவும்.",
+      "excludeWhen": []
+    },
+    {
+      "condition": "b:deficient",
+      "organicCandidateIds": ["vermicompost"],
+      "chemicalCandidateIds": ["borax"],
+      "guidanceEn": "Apply Borax strictly at soil-test-verified micro-rates under officer guidance.",
+      "guidanceTa": "வேளாண் அலுவலர் வழிகாட்டுதலின்படி போராக்ஸ் உரத்தைத் துல்லிய அளவில் மட்டும் இடவும்.",
+      "excludeWhen": []
+    }
+  ]
+}
+

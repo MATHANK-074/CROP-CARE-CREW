@@ -1,0 +1,37 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "baselineCounts": {
+    "nutrientRules": 36,
+    "stcrLegacyRules": 5,
+    "stcrRegisteredEquations": 0,
+    "chemicalCatalogue": 30,
+    "organicCatalogue": 15
+  },
+  "baselineAutomaticDosageEnabled": false,
+  "newCuratedRecords": {
+    "soil_nutrients": 12,
+    "chemical_stcr": 8,
+    "organic_natural": 9
+  },
+  "totalCuratedRecords": 29,
+  "multilingualQAPairs": 87,
+  "ragChunks": 29,
+  "sourceCount": 14,
+  "referenceGrades": 7,
+  "disabledStcrCandidates": 1,
+  "checks": {
+    "unique_ids": "PASS",
+    "source_ids": "PASS",
+    "three_language_fields": "PASS",
+    "dosage_gate": "PASS",
+    "candidate_excluded_from_rag": "PASS",
+    "chunk_count": "PASS",
+    "baseline_zip_integrity": "PASS"
+  },
+  "limitations": [
+    "General symptom education does not extend existing crop-specific diagnostic rules.",
+    "No empirical or agronomist validation; draft Tamil and Tanglish translations.",
+    "No approved new STCR rules; candidate needs complete scope, methods and range verification.",
+    "No live repository modifications, chatbot deployment, or regression tests."
+  ]
+}

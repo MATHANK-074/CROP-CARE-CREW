@@ -305,6 +305,7 @@ router.post('/fertilizer-recommendation', async (req, res) => {
 
     const userId = getUserIdFromHeader(req) || req.body.userId || null;
     const result = evaluateFertilizerRecommendation(req.body);
+    if (!result.success) return res.json(result);
 
     const record = new FertilizerRecommendation({
       userId,

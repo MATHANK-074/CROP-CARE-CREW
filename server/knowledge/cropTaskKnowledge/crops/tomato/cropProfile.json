@@ -1,0 +1,182 @@
+{
+  "cropId": "tomato",
+  "scientificName": "Solanum lycopersicum",
+  "commonName": "Tomato",
+  "tamilName": "தக்காளி",
+  "supportedVarieties": [
+    "CO 3",
+    "PKM 1",
+    "Paiyur 1",
+    "COTH 1",
+    "COTH 2",
+    "TNAU Hybrid CO 3",
+    "Hybrid CO 4"
+  ],
+  "cultivationMethods": [
+    "nursery_sowing",
+    "transplanting"
+  ],
+  "diseaseModelCoverage": "PARTIALLY_SUPPORTED",
+  "sourceIds": [
+    "TNAU-TOM-01",
+    "TNAU-TOM-02",
+    "TNAU-TOM-03",
+    "ICAR-TOM-01"
+  ],
+  "subTypes": [],
+  "varietyStatus": "PARTIAL",
+  "lifecycle": [
+    {
+      "id": "nursery",
+      "indicator": null,
+      "method": "nursery_sowing",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-TOM-02"
+      ]
+    },
+    {
+      "id": "establishment",
+      "indicator": "Transplanting recorded",
+      "method": "transplanting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-TOM-02"
+      ]
+    },
+    {
+      "id": "flowering",
+      "indicator": "Flowers observed",
+      "method": "transplanting",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-TOM-03"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "leaf_curl",
+      "kind": "DISEASE",
+      "name": "Leaf curl",
+      "indicator": null,
+      "sourceIds": [
+        "ICAR-TOM-01"
+      ]
+    },
+    {
+      "id": "whitefly",
+      "kind": "PEST",
+      "name": "Whitefly",
+      "indicator": null,
+      "sourceIds": [
+        "ICAR-TOM-01"
+      ]
+    },
+    {
+      "id": "fruit_borer",
+      "kind": "PEST",
+      "name": "Fruit borer",
+      "indicator": null,
+      "sourceIds": [
+        "ICAR-TOM-01"
+      ]
+    }
+  ],
+  "environment": [
+    {
+      "field": "field.moisture",
+      "unit": "%",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "weather.rainfall",
+      "unit": "mm",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "field.waterlogging",
+      "unit": "qualitative",
+      "status": "UNKNOWN",
+      "value": null
+    }
+  ],
+  "observationChannels": [
+    "MANUAL",
+    "EXPERT_CONFIRMED"
+  ],
+  "predictionIsDiagnosis": false,
+  "contexts": [
+    {
+      "subtype": null,
+      "method": "transplanting",
+      "sourceIds": [
+        "TNAU-TOM-02"
+      ],
+      "scope": "COTH 1 and COTH 2 furrow transplant context"
+    },
+    {
+      "subtype": null,
+      "method": "transplanting",
+      "sourceIds": [
+        "TNAU-TOM-03"
+      ],
+      "scope": "Hybrid drip fertigation schedule only"
+    }
+  ],
+  "topics": {
+    "routine": {
+      "summary": "Distinguish nursery and field establishment.",
+      "sourceIds": [
+        "TNAU-TOM-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "irrigationAssessment": {
+      "summary": "Confirm transplant date and method. Day counting unresolved.",
+      "sourceIds": [
+        "TNAU-TOM-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "nutrientAssessment": {
+      "summary": "Check method and observed crop stage before review.",
+      "sourceIds": [
+        "TNAU-TOM-03"
+      ],
+      "status": "PARTIAL"
+    },
+    "environmentalStress": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "adaptivePlanning": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "recoveryMonitoring": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "harvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "postHarvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    }
+  },
+  "ruleIds": [
+    "review-TOM-IRR-001",
+    "review-TOM-ADP-001",
+    "review-REC-GEN-001"
+  ]
+}

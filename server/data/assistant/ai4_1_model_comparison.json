@@ -1,0 +1,31 @@
+{
+  "selectedModel": "logreg",
+  "modelSizeBytes": 6498901,
+  "modelSizeMB": 6.198,
+  "vocabSize": 11615,
+  "classesCount": 34,
+  "devExampleCount": 1111,
+  "cvResults": {
+    "mnb": {
+      "accuracy": 0.6805,
+      "macroPrecision": 0.6788,
+      "macroRecall": 0.6798,
+      "macroF1": 0.6609,
+      "cvTimeMs": 304.8
+    },
+    "logreg": {
+      "accuracy": 0.7147,
+      "macroPrecision": 0.7129,
+      "macroRecall": 0.7146,
+      "macroF1": 0.7101,
+      "cvTimeMs": 6629.5
+    },
+    "svm": {
+      "accuracy": 0.7147,
+      "macroPrecision": 0.7068,
+      "macroRecall": 0.7148,
+      "macroF1": 0.7027,
+      "cvTimeMs": 9455
+    }
+  }
+}

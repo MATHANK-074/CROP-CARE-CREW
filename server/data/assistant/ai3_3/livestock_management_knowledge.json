@@ -1,0 +1,403 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "domain": "livestock_management",
+  "recordCount": 9,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_3_LM01",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Balanced feeding",
+        "ta": "சமச்சீர் தீவனம்"
+      },
+      "sourceIds": [
+        "AI3_3_L01"
+      ],
+      "questions": {
+        "en": "What is a balanced ration for my cow?",
+        "ta": "என் மாட்டுக்குச் சமச்சீர் தீவனம் என்றால் என்ன?",
+        "tanglish": "En maadukku balanced ration enna?"
+      },
+      "answers": {
+        "en": "A balanced ration matches energy, protein and mineral needs to species, age, production and feeding conditions. NDDB uses individual animal data. An exact ration requires current animal profile and feed composition plus validated nutrition guidance.",
+        "ta": "சமச்சீர் தீவனம் விலங்கு இனம், வயது, உற்பத்தி மற்றும் உணவுச் சூழலுக்கு ஏற்ற ஆற்றல், புரதம், தாது தேவைகளை நிறைவேற்ற வேண்டும். துல்லிய அளவுக்கு விலங்கு விவரமும் தீவனக் கலவையும் நிபுணர் வழிகாட்டுதலும் தேவை.",
+        "tanglish": "Balanced ration species, age, milk production, energy/protein/minerals base pannum. Exact kg-ku animal profile, feed composition, nutrition approval venum."
+      },
+      "clarificationFields": [
+        "animalId",
+        "species",
+        "age",
+        "weight",
+        "milk yield",
+        "feed analysis"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM02",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Green, dry and concentrate feed",
+        "ta": "பசுந்தீவனம் உலர் தீவனம் மற்றும் அடர்தீவனம்"
+      },
+      "sourceIds": [
+        "AI3_3_L02"
+      ],
+      "questions": {
+        "en": "Do cows need more than one feed type?",
+        "ta": "மாட்டுக்கு ஒன்றுக்கு மேற்பட்ட தீவன வகை தேவையா?",
+        "tanglish": "Maadukku oru feed mattum podhuma?"
+      },
+      "answers": {
+        "en": "Dairy diets can combine suitable green fodder, dry roughage and concentrate with minerals. The proportions depend on the animal and feed analysis. A catalogue item alone does not establish a daily amount.",
+        "ta": "பசுந்தீவனம், உலர் நார்த்தீவனம், அடர்தீவனம், தாது கலவை ஆகியவற்றைத் தேவைக்கேற்ப இணைக்கலாம். விலங்கு மற்றும் தீவன ஆய்வைப் பொறுத்து விகிதம் மாறும். பட்டியல் மட்டும் தினசரி அளவை நிர்ணயிக்காது.",
+        "tanglish": "Green, dry roughage, concentrate, minerals combine pannalam. Ratio animal/feed analysis base. Catalogue mattum daily kg set panna koodadhu."
+      },
+      "clarificationFields": [
+        "species",
+        "body condition",
+        "lactation",
+        "feed analysis"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM03",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Gradual feed transitions",
+        "ta": "தீவன மாற்றம்"
+      },
+      "sourceIds": [
+        "AI3_3_L02"
+      ],
+      "questions": {
+        "en": "Can I suddenly switch cattle feed?",
+        "ta": "தீவனத்தை திடீரென்று மாற்றலாமா?",
+        "tanglish": "Feed sudden-ah change pannalama?"
+      },
+      "answers": {
+        "en": "Avoid abrupt ration changes. Introduce an approved change progressively and monitor intake and dung. Seek veterinary help if appetite or rumination changes markedly.",
+        "ta": "தீவனத்தைத் திடீரென மாற்ற வேண்டாம். அங்கீகரிக்கப்பட்ட மாற்றத்தை படிப்படியாக அறிமுகப்படுத்தி உணவு உட்கொள்ளல், சாணம் ஆகியவற்றைக் கண்காணிக்கவும். மாற்றம் அதிகமிருந்தால் கால்நடை மருத்துவரை அணுகவும்.",
+        "tanglish": "Feed sudden change avoid. Approved change gradual-ah introduce panni appetite/dung monitor. Rumination or appetite major change-na vet call."
+      },
+      "clarificationFields": [
+        "current feed",
+        "planned feed",
+        "animal status"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM04",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Drinking water access",
+        "ta": "குடிநீர் வசதி"
+      },
+      "sourceIds": [
+        "AI3_3_L03"
+      ],
+      "questions": {
+        "en": "How much water should a dairy animal drink?",
+        "ta": "கறவை மாட்டுக்கு எவ்வளவு குடிநீர் வேண்டும்?",
+        "tanglish": "Maadukku evlo drinking water venum?"
+      },
+      "answers": {
+        "en": "Provide continuous access to clean water. Intake changes with heat, body size, milk output and feed moisture. Do not restrict water according to a fixed litre allowance.",
+        "ta": "சுத்தமான குடிநீர் தொடர்ந்து கிடைக்கச் செய்யவும். வெப்பம், உடல் அளவு, பால் உற்பத்தி மற்றும் தீவன ஈரத்தன்மையால் நீர் தேவை மாறும். நிர்ணயித்த லிட்டரை வைத்து நீரைத் தடுக்க வேண்டாம்.",
+        "tanglish": "Clean drinking water always access venum. Heat, size, milk, feed moisture base panni intake vary. Fixed litres limit panna koodadhu."
+      },
+      "clarificationFields": [
+        "species",
+        "water access",
+        "heat",
+        "production"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM05",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Hay and silage",
+        "ta": "வைக்கோல் மற்றும் பதப்படுத்திய தீவனம்"
+      },
+      "sourceIds": [
+        "AI3_3_L02",
+        "AI3_3_L07"
+      ],
+      "questions": {
+        "en": "How can I manage fodder shortage in summer?",
+        "ta": "கோடையில் தீவனப் பற்றாக்குறையை எப்படி சமாளிப்பது?",
+        "tanglish": "Summer fodder shortage epdi manage?"
+      },
+      "answers": {
+        "en": "Plan conserved fodder such as safely prepared hay or silage when surplus is available. Inspect quality and storage, and record usable stock. Spoiled feed must not be counted as available to animals.",
+        "ta": "அதிகமாகக் கிடைக்கும் போது பாதுகாப்பாகத் தயாரித்த உலர் புல் அல்லது பதப்படுத்திய பசுந்தீவனத்தைச் சேமிக்கலாம். தரம் மற்றும் சேமிப்பைச் சரிபார்த்து பயன்படுத்தக்கூடிய இருப்பைப் பதிவு செய்யவும். கெட்ட தீவனத்தைப் பயன்படுத்த வேண்டாம்.",
+        "tanglish": "Surplus time safe hay/silage plan. Quality and storage inspect, usable stock record. Spoiled feed available stock-nu count panna koodadhu."
+      },
+      "clarificationFields": [
+        "feed type",
+        "usable stock",
+        "storage",
+        "herd"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM06",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Moldy feed safety",
+        "ta": "பூஞ்சை பிடித்த தீவனப் பாதுகாப்பு"
+      },
+      "sourceIds": [
+        "AI3_3_L07",
+        "AI3_3_L13"
+      ],
+      "questions": {
+        "en": "Can I feed moldy groundnut cake or straw?",
+        "ta": "பூஞ்சை பிடித்த கடலைப் புண்ணாக்கு அல்லது வைக்கோல் தரலாமா?",
+        "tanglish": "Moldy kadalai cake straw feed pannalama?"
+      },
+      "answers": {
+        "en": "Do not feed visibly moldy or damp-spoiled feed. Fungal toxins can affect animal health and contaminate milk. Segregate suspect lots and contact a veterinarian and dairy quality adviser if exposure has occurred.",
+        "ta": "பூஞ்சை பிடித்த அல்லது ஈரத்தால் கெட்ட தீவனத்தை மாட்டுக்குக் கொடுக்க வேண்டாம். பூஞ்சை நச்சுகள் உடல்நலத்தையும் பாலின் பாதுகாப்பையும் பாதிக்கலாம். சந்தேகப் பொருளைப் பிரித்து, ஏற்கெனவே கொடுத்திருந்தால் மருத்துவரையும் பால் தர ஆலோசகரையும் அணுகவும்.",
+        "tanglish": "Moldy/damp spoiled feed kudukka koodadhu. Toxins animal and milk safety affect pannalam. Suspect lot separate; already fed-na vet/dairy quality adviser call."
+      },
+      "clarificationFields": [
+        "feed lot",
+        "exposure",
+        "animal symptoms",
+        "milk handling"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "PROMPT_VET_IF_EXPOSED",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM07",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Breeding records and reminders",
+        "ta": "இனப்பெருக்க பதிவுகள்"
+      },
+      "sourceIds": [
+        "AI3_3_L06"
+      ],
+      "questions": {
+        "en": "How do I track the next breeding date?",
+        "ta": "அடுத்த இனப்பெருக்க தேதியை எப்படிப் பதிவு செய்வது?",
+        "tanglish": "Next breeding date epdi track panradhu?"
+      },
+      "answers": {
+        "en": "Record animal ID, observed heat date, service or insemination date, pregnancy examination and calving. A calculated follow-up can only be an estimate or reminder; confirm with the veterinarian before breeding or declaring pregnancy.",
+        "ta": "மாட்டின் அடையாளம், சினை அறிகுறி நாள், கருவூட்டல் நாள், கர்ப்பப் பரிசோதனை, கன்று ஈன்ற நாள் ஆகியவற்றைப் பதிவு செய்யவும். கணிக்கப்பட்ட தேதி நினைவூட்டல் மட்டுமே; மருத்துவர் உறுதிப்படுத்த வேண்டும்.",
+        "tanglish": "Animal ID, heat date, AI/service, pregnancy check and calving date record. Next date estimate/reminder mattum; vet confirm."
+      },
+      "clarificationFields": [
+        "animalId",
+        "heatDate",
+        "serviceDate",
+        "exam",
+        "calvingDate"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM08",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Newborn calf colostrum",
+        "ta": "புதிதாகப் பிறந்த கன்றுக்குச் சீம்பால்"
+      },
+      "sourceIds": [
+        "AI3_3_L04"
+      ],
+      "questions": {
+        "en": "What should I feed a newborn calf first?",
+        "ta": "புதிதாகப் பிறந்த கன்றுக்கு முதலில் என்ன கொடுக்க வேண்டும்?",
+        "tanglish": "Newborn calf-ku first enna kudukanum?"
+      },
+      "answers": {
+        "en": "Promptly provide clean maternal colostrum, ideally within the first two hours. It supplies protective antibodies. Amount and method depend on calf size and condition; contact a veterinarian urgently if the calf is weak, cannot suckle or has breathing difficulty. Do not force-feed.",
+        "ta": "சுத்தமான தாயின் சீம்பாலை விரைவில், சிறந்த முறையில் முதல் இரண்டு மணி நேரத்திற்குள் வழங்கவும். இது நோய் எதிர்ப்புப் பொருட்களை வழங்குகிறது. அளவு கன்றின் நிலையின்படி மாறும். குடிக்க முடியாவிட்டால் அல்லது மூச்சுத் திணறல் இருந்தால் உடனே மருத்துவரை அணுகவும். கட்டாயமாக ஊட்ட வேண்டாம்.",
+        "tanglish": "Clean colostrum seekiram, ideally first 2 hours. Amount calf size/condition base. Weak, no suckle, breathing issue-na urgent vet; force feed pannadheenga."
+      },
+      "clarificationFields": [
+        "birth time",
+        "species",
+        "calf weight if known",
+        "suckling",
+        "breathing"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "TIME_SENSITIVE",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LM09",
+      "domain": "livestock_management",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Feed stock and consumption tracking",
+        "ta": "தீவன இருப்பு கண்காணிப்பு"
+      },
+      "sourceIds": [
+        "AI3_3_L02",
+        "AI3_3_L07"
+      ],
+      "questions": {
+        "en": "How many days will my cattle feed last?",
+        "ta": "என் தீவனம் எத்தனை நாட்களுக்கு போதும்?",
+        "tanglish": "En feed stock ethana days varum?"
+      },
+      "answers": {
+        "en": "Use the recorded usable quantity divided by verified recent daily consumption in the same units. Exclude spoiled or reserved feed. Missing stock or consumption means no estimate. This is an inventory estimate, not an animal ration.",
+        "ta": "பயன்படுத்தக்கூடிய இருப்பை சரிபார்க்கப்பட்ட தினசரி நுகர்வால் ஒரே அலகில் வகுக்கவும். கெட்ட அல்லது ஒதுக்கப்பட்ட தீவனத்தை நீக்கவும். தரவு இல்லையெனில் கணிப்பு இல்லை. இது இருப்புக் கணக்கு மட்டுமே.",
+        "tanglish": "Usable stock / verified daily consumption same unit = estimated days. Spoiled/reserved exclude. Data missing-na no estimate; idhu ration illa."
+      },
+      "clarificationFields": [
+        "feedId",
+        "usable stock",
+        "consumption",
+        "unit",
+        "timestamp"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    }
+  ]
+}

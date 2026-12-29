@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"id": "TNAU_AGRO_CLIMATIC", "name": "TNAU Agritech Portal — Agro-Climatic Zones of Tamil Nadu", "url": "https://agritech.tnau.ac.in/agriculture/agri_agroclimatic_zones.html"},
+    {"id": "TNAU_CROP_PROD", "name": "TNAU Crop Production Guide", "url": "https://agritech.tnau.ac.in/agriculture/agri_index.html"},
+    {"id": "TN_AGRI_DEPT", "name": "Tamil Nadu Department of Agriculture", "url": "https://www.tnagrisnet.tn.gov.in/"}
+  ]
+}

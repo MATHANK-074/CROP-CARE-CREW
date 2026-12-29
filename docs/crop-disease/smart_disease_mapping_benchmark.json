@@ -1,0 +1,381 @@
+{
+  "inference_latency_median_ms": 88.94,
+  "potato_verified_healthy_and_late_blight": {
+    "sample_count": 119,
+    "approach_a_original_mesabo": {
+      "strict_crop_and_disease_accuracy": 0.2773,
+      "disease_name_only_accuracy": 0.7227,
+      "wrong_crop_errors": 83,
+      "healthy_to_disease_errors": 47,
+      "healthy_to_disease_fpr": 0.7833
+    },
+    "approach_b_native_crop_filtering": {
+      "total_images": 119,
+      "correct_predictions": 27,
+      "accepted_predictions": 29,
+      "correct_accepted": 27,
+      "incorrect_accepted": 2,
+      "overall_correct_rate": 0.2269,
+      "accepted_accuracy": 0.931,
+      "coverage": 0.2437,
+      "abstention_rate": 0.7563,
+      "healthy_to_disease_fpr": 0.0167,
+      "disease_to_healthy_fnr": 0.0,
+      "wrong_disease_rate": 0.0168,
+      "per_class": {
+        "healthy": {
+          "precision": 1.0,
+          "recall": 0.15
+        },
+        "late_blight": {
+          "precision": 0.9474,
+          "recall": 0.3051
+        }
+      },
+      "confusion_matrix": {
+        "healthy": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 41,
+          "healthy": 9,
+          "CROP_MISMATCH": 9,
+          "late_blight": 1
+        },
+        "late_blight": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 32,
+          "CROP_MISMATCH": 8,
+          "late_blight": 18,
+          "early_blight": 1
+        }
+      },
+      "unknown_input_false_acceptance": "0/4",
+      "cross_crop_mapping": {
+        "attempted": 83,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "errors": []
+      },
+      "mapping_latency_median_ms": 0.1356
+    },
+    "approach_c_smart_cross_crop_mapping": {
+      "total_images": 119,
+      "correct_predictions": 35,
+      "accepted_predictions": 37,
+      "correct_accepted": 35,
+      "incorrect_accepted": 2,
+      "overall_correct_rate": 0.2941,
+      "accepted_accuracy": 0.9459,
+      "coverage": 0.3109,
+      "abstention_rate": 0.6891,
+      "healthy_to_disease_fpr": 0.0167,
+      "disease_to_healthy_fnr": 0.0,
+      "wrong_disease_rate": 0.0168,
+      "per_class": {
+        "healthy": {
+          "precision": 1.0,
+          "recall": 0.15
+        },
+        "late_blight": {
+          "precision": 0.963,
+          "recall": 0.4407
+        }
+      },
+      "confusion_matrix": {
+        "healthy": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 41,
+          "healthy": 9,
+          "CROP_MISMATCH": 9,
+          "late_blight": 1
+        },
+        "late_blight": {
+          "late_blight": 26,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 28,
+          "CROP_MISMATCH": 4,
+          "early_blight": 1
+        }
+      },
+      "unknown_input_false_acceptance": "0/4",
+      "cross_crop_mapping": {
+        "attempted": 83,
+        "accepted": 8,
+        "correct": 8,
+        "incorrect": 0,
+        "errors": []
+      },
+      "mapping_latency_median_ms": 0.1342
+    }
+  },
+  "potato_ambiguous_fungi_separate": {
+    "sample_count": 58,
+    "approach_b_native_crop_filtering": {
+      "total_images": 58,
+      "correct_predictions": 9,
+      "accepted_predictions": 11,
+      "correct_accepted": 9,
+      "incorrect_accepted": 2,
+      "overall_correct_rate": 0.1552,
+      "accepted_accuracy": 0.8182,
+      "coverage": 0.1897,
+      "abstention_rate": 0.8103,
+      "healthy_to_disease_fpr": 0.0,
+      "disease_to_healthy_fnr": 0.0,
+      "wrong_disease_rate": 0.0345,
+      "per_class": {
+        "early_blight_fungi": {
+          "precision": 1.0,
+          "recall": 0.1552
+        }
+      },
+      "confusion_matrix": {
+        "early_blight_fungi": {
+          "early_blight_fungi": 9,
+          "AMBIGUOUS_OR_CONFLICTING_EVIDENCE": 4,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 31,
+          "CROP_MISMATCH": 12,
+          "late_blight": 2
+        }
+      },
+      "unknown_input_false_acceptance": "0/4",
+      "cross_crop_mapping": {
+        "attempted": 39,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "errors": []
+      },
+      "mapping_latency_median_ms": 0.1292
+    },
+    "approach_c_smart_cross_crop_mapping": {
+      "total_images": 58,
+      "correct_predictions": 10,
+      "accepted_predictions": 19,
+      "correct_accepted": 10,
+      "incorrect_accepted": 9,
+      "overall_correct_rate": 0.1724,
+      "accepted_accuracy": 0.5263,
+      "coverage": 0.3276,
+      "abstention_rate": 0.6724,
+      "healthy_to_disease_fpr": 0.0,
+      "disease_to_healthy_fnr": 0.0,
+      "wrong_disease_rate": 0.1552,
+      "per_class": {
+        "early_blight_fungi": {
+          "precision": 1.0,
+          "recall": 0.1724
+        }
+      },
+      "confusion_matrix": {
+        "early_blight_fungi": {
+          "early_blight_fungi": 10,
+          "AMBIGUOUS_OR_CONFLICTING_EVIDENCE": 4,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 25,
+          "CROP_MISMATCH": 10,
+          "late_blight": 9
+        }
+      },
+      "unknown_input_false_acceptance": "0/4",
+      "cross_crop_mapping": {
+        "attempted": 39,
+        "accepted": 8,
+        "correct": 1,
+        "incorrect": 7,
+        "errors": [
+          {
+            "imageId": "potato_early_blight_fungi_final_test_006",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.569355,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.569355
+          },
+          {
+            "imageId": "potato_early_blight_fungi_final_test_010",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.49271,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.49271
+          },
+          {
+            "imageId": "potato_early_blight_fungi_final_test_016",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.460992,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.460992
+          },
+          {
+            "imageId": "potato_early_blight_fungi_final_test_018",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.729387,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.729387
+          },
+          {
+            "imageId": "potato_early_blight_fungi_final_test_024",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.432547,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.432547
+          },
+          {
+            "imageId": "potato_early_blight_fungi_final_test_038",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.413993,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.413993
+          },
+          {
+            "imageId": "potato_early_blight_fungi_final_test_035",
+            "gt": "potato:early_blight_fungi",
+            "rawPred": "Tomato___Late_blight",
+            "rawScore": 0.487182,
+            "mappedTo": "Potato___Late_blight",
+            "ruleId": "RULE_LB_TOM_TO_POT",
+            "compatibleEvidence": 0.487182
+          }
+        ]
+      },
+      "mapping_latency_median_ms": 0.0828
+    }
+  },
+  "tomato_exploratory_plantdoc_separate": {
+    "sample_count": 36,
+    "approach_b_native_crop_filtering": {
+      "total_images": 36,
+      "correct_predictions": 8,
+      "accepted_predictions": 13,
+      "correct_accepted": 8,
+      "incorrect_accepted": 5,
+      "overall_correct_rate": 0.2222,
+      "accepted_accuracy": 0.6154,
+      "coverage": 0.3611,
+      "abstention_rate": 0.6389,
+      "healthy_to_disease_fpr": 0.125,
+      "disease_to_healthy_fnr": 0.0,
+      "wrong_disease_rate": 0.1389,
+      "per_class": {
+        "bacterial_spot": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "early_blight": {
+          "precision": 0.8333,
+          "recall": 0.5556
+        },
+        "healthy": {
+          "precision": 1.0,
+          "recall": 0.125
+        },
+        "late_blight": {
+          "precision": 0.6667,
+          "recall": 0.2
+        }
+      },
+      "confusion_matrix": {
+        "early_blight": {
+          "early_blight": 5,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 4
+        },
+        "bacterial_spot": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 6,
+          "septoria_leaf_spot": 3
+        },
+        "late_blight": {
+          "CROP_MISMATCH": 4,
+          "late_blight": 2,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 2,
+          "early_blight": 1,
+          "AMBIGUOUS_OR_CONFLICTING_EVIDENCE": 1
+        },
+        "healthy": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 5,
+          "late_blight": 1,
+          "CROP_MISMATCH": 1,
+          "healthy": 1
+        }
+      },
+      "unknown_input_false_acceptance": "0/4",
+      "cross_crop_mapping": {
+        "attempted": 17,
+        "accepted": 0,
+        "correct": 0,
+        "incorrect": 0,
+        "errors": []
+      },
+      "mapping_latency_median_ms": 0.094
+    },
+    "approach_c_smart_cross_crop_mapping": {
+      "total_images": 36,
+      "correct_predictions": 12,
+      "accepted_predictions": 17,
+      "correct_accepted": 12,
+      "incorrect_accepted": 5,
+      "overall_correct_rate": 0.3333,
+      "accepted_accuracy": 0.7059,
+      "coverage": 0.4722,
+      "abstention_rate": 0.5278,
+      "healthy_to_disease_fpr": 0.125,
+      "disease_to_healthy_fnr": 0.0,
+      "wrong_disease_rate": 0.1389,
+      "per_class": {
+        "bacterial_spot": {
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "early_blight": {
+          "precision": 0.8333,
+          "recall": 0.5556
+        },
+        "healthy": {
+          "precision": 1.0,
+          "recall": 0.125
+        },
+        "late_blight": {
+          "precision": 0.8571,
+          "recall": 0.6
+        }
+      },
+      "confusion_matrix": {
+        "early_blight": {
+          "early_blight": 5,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 4
+        },
+        "bacterial_spot": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 6,
+          "septoria_leaf_spot": 3
+        },
+        "late_blight": {
+          "late_blight": 6,
+          "CROP_MISMATCH": 1,
+          "early_blight": 1,
+          "INSUFFICIENT_DISEASE_EVIDENCE": 1,
+          "AMBIGUOUS_OR_CONFLICTING_EVIDENCE": 1
+        },
+        "healthy": {
+          "INSUFFICIENT_DISEASE_EVIDENCE": 5,
+          "late_blight": 1,
+          "CROP_MISMATCH": 1,
+          "healthy": 1
+        }
+      },
+      "unknown_input_false_acceptance": "0/4",
+      "cross_crop_mapping": {
+        "attempted": 17,
+        "accepted": 4,
+        "correct": 4,
+        "incorrect": 0,
+        "errors": []
+      },
+      "mapping_latency_median_ms": 0.0959
+    }
+  }
+}

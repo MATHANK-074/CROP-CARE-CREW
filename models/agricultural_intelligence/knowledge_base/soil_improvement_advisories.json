@@ -1,0 +1,236 @@
+{
+  "version": "1.0.0",
+  "advisories": [
+    {
+      "id": "adv_low_nitrogen",
+      "triggerCondition": "n:low",
+      "category": "nutrient_management",
+      "priority": "high",
+      "titleEn": "Low Available Nitrogen — Split & Organic Support",
+      "titleTa": "தழைச்சத்து (N) குறைவு — பிரித்து இடுதல் & அங்கக உர ஆதரவு",
+      "summaryEn": "Available nitrogen is below the standard 280 kg/ha threshold. Apply nitrogen in split doses synchronized with crop growth stages and pair with organic matter to reduce leaching.",
+      "summaryTa": "கிடைக்கும் தழைச்சத்து 280 kg/ha-க்குக் கீழே உள்ளது. பயிர் வளர்ச்சி நிலைகளுக்கு ஏற்ப பிரித்து இடவும் மற்றும் அங்கக உரங்களுடன் இணைத்துப் பயன்படுத்தவும்.",
+      "actionStepsEn": [
+        "Incorporate well-decomposed Farmyard Manure (FYM) or vermicompost before planting to improve N retention.",
+        "Apply nitrogenous fertilizer in 2–3 split doses rather than a single heavy basal dose.",
+        "Use neem-coated urea or biofertilizers (Azospirillum / Rhizobium as crop-appropriate) to reduce nitrogen loss."
+      ],
+      "actionStepsTa": [
+        "தழைச்சத்தைத் தக்கவைக்க நன்கு மக்கிய தொழுஉரம் அல்லது மண்புழு உரத்தை அடியுரமாக இடவும்.",
+        "தழைச்சத்து உரத்தை ஒரே நேரத்தில் இடாமல் பயிர் வளர்ச்சிக்கு ஏற்ப 2–3 முறை பிரித்து இடவும்.",
+        "வேப்பம் புண்ணாக்கு பூசப்பட்ட யூரியா அல்லது உயிர் உரங்களை (அசோஸ்பைரில்லம் / ரைசோபியம்) பயன்படுத்தவும்."
+      ],
+      "precautionsEn": "Do not broadcast urea on dry soil or standing floodwater during peak heat.",
+      "precautionsTa": "வறண்ட மண்ணில் அல்லது அதிக வெயிலில் தேங்கிய நீரில் யூரியாவைத் தூவ வேண்டாம்.",
+      "contraindications": [],
+      "sourceId": "tnau_agritech_soil"
+    },
+    {
+      "id": "adv_low_phosphorus",
+      "triggerCondition": "p:low",
+      "category": "nutrient_management",
+      "priority": "high",
+      "titleEn": "Low Available Phosphorus — Root-Zone Basal Placement",
+      "titleTa": "மணிச்சத்து (P) குறைவு — வேர்ப்பகுதியில் அடியுரமாக இடுதல்",
+      "summaryEn": "Available phosphorus is below 11 kg/ha. Phosphorus moves slowly in soil and should be placed near the root zone at planting along with organic matter or phosphobacteria.",
+      "summaryTa": "கிடைக்கும் மணிச்சத்து 11 kg/ha-க்குக் கீழே உள்ளது. மணிச்சத்து மண்ணில் மெதுவாக நகர்வதால் விதைப்பு/நடவு நேரத்தில் வேர்ப்பகுதி அருகே பாஸ்போபாக்டீரியாவுடன் இட வேண்டும்.",
+      "actionStepsEn": [
+        "Place basal phosphatic fertilizer (SSP or DAP) in bands near the root zone rather than surface broadcasting.",
+        "Apply Phosphobacteria / PSB biofertilizer mixed with compost to improve phosphorus solubilization.",
+        "Check soil pH on your lab card; extreme acidity or alkalinity reduces P availability."
+      ],
+      "actionStepsTa": [
+        "மணிச்சத்து உரத்தை (SSP அல்லது DAP) மேலே தூவாமல் வேர்ப்பகுதி அருகே வரிசையில் இடவும்.",
+        "மணிச்சத்துக் கரைக்கும் பாஸ்போபாக்டீரியா உயிர் உரத்தை மக்கிய உரத்துடன் கலந்து இடவும்.",
+        "ஆய்வக அறிக்கையில் pH மதிப்பை சரிபார்க்கவும்; அதிக அமில/காரத் தன்மை மணிச்சத்தைக் கட்டிவிடும்."
+      ],
+      "precautionsEn": "Avoid mixing phosphatic fertilizers directly with lime or wood ash.",
+      "precautionsTa": "மணிச்சத்து உரங்களை சுண்ணாம்பு அல்லது சாம்பலுடன் நேரடியாகக் கலக்க வேண்டாம்.",
+      "contraindications": [],
+      "sourceId": "tnau_agritech_soil"
+    },
+    {
+      "id": "adv_low_potassium",
+      "triggerCondition": "k:low",
+      "category": "nutrient_management",
+      "priority": "medium",
+      "titleEn": "Low Available Potassium — Improve Stress & Quality Support",
+      "titleTa": "சாம்பல் சத்து (K) குறைவு — வறட்சி மற்றும் தர மேம்பாடு",
+      "summaryEn": "Available potassium is below 118 kg/ha. Adequate potassium strengthens stems, improves tuber/bulb quality, and increases tolerance to drought and disease.",
+      "summaryTa": "கிடைக்கும் சாம்பல் சத்து 118 kg/ha-க்குக் கீழே உள்ளது. போதுமான சாம்பல் சத்து தண்டு வலிமை, கிழங்கு/பழத் தரம் மற்றும் நோய் எதிர்ப்புத் திறனை மேம்படுத்தும்.",
+      "actionStepsEn": [
+        "Include basal or split potassic fertilizer (MOP) as advised by your local horticulture/agriculture officer.",
+        "Recycle crop residues and apply compost or enriched FYM to build potassium buffering."
+      ],
+      "actionStepsTa": [
+        "வேளாண்/தோட்டக்கலை அலுவலர் ஆலோசனைப்படி பொட்டாஷ் (MOP) உரத்தை அடியுரமாகவோ பிரித்தோ இடவும்.",
+        "பயிர் கழிவுகள் மற்றும் செறிவூட்டப்பட்ட தொழுஉரத்தை மண்ணில் சேர்க்கவும்."
+      ],
+      "precautionsEn": "If soil EC is high (>2.0 dS/m), prefer Sulphate of Potash (SOP) over chloride-heavy MOP under officer guidance.",
+      "precautionsTa": "மண் உப்புத்தன்மை (EC > 2.0 dS/m) அதிகமாக இருந்தால், குளோரைடு உள்ள MOP-க்கு பதிலாக SOP பயன்படுத்துவது குறித்து ஆலோசிக்கவும்.",
+      "contraindications": ["high_salinity_avoid_high_salt_index"],
+      "sourceId": "tnau_agritech_soil"
+    },
+    {
+      "id": "adv_saline_ec",
+      "triggerCondition": "ec:high_saline",
+      "category": "salinity_management",
+      "priority": "high",
+      "titleEn": "Elevated Soil Salinity (EC > 2.0 dS/m) — Leaching & Drainage",
+      "titleTa": "அதிக மண் உப்புத் தன்மை (EC > 2.0 dS/m) — வடிகால் & உப்பு வெளியேற்றம்",
+      "summaryEn": "Electrical conductivity exceeds 2.0 dS/m, indicating soluble salt buildup that can stress germinating seeds and roots.",
+      "summaryTa": "மின்கடத்துத் திறன் 2.0 dS/m-க்கு மேல் உள்ளதால் வேர்ப்பகுதியில் உப்பு அழுத்தம் ஏற்பட வாய்ப்புள்ளது.",
+      "actionStepsEn": [
+        "Ensure good field drainage channels before leaching salts with good-quality irrigation water.",
+        "Incorporate bulky organic matter (FYM, green leaf manure, composted coir pith) to improve soil porosity.",
+        "Avoid heavy single doses of high-salt-index chemical fertilizers near young seedlings."
+      ],
+      "actionStepsTa": [
+        "நல்ல தரமான நீரால் உப்பைக் கழுவி வெளியேற்ற வயலில் முறையான வடிகால் வசதியை ஏற்படுத்தவும்.",
+        "மண் பொலபொலப்புத் தன்மையைக் கூட்ட தொழுஉரம், பசுந்தாள் உரம் அல்லது மக்கிய தென்னை நார் கழிவு இடவும்.",
+        "இளம் நாற்றுகள் அருகே அதிக உப்புத் திறன் கொண்ட ரசாயன உரங்களை ஒரே நேரத்தில் அதிகமாக இட வேண்டாம்."
+      ],
+      "precautionsEn": "Do not apply gypsum blindly without checking soil pH and sodium/ESP status on a verified lab report.",
+      "precautionsTa": "ஆய்வக அறிக்கையில் pH மற்றும் சோடியம் நிலை சரிபார்க்காமல் ஜிப்சத்தை தன்னிச்சையாக இட வேண்டாம்.",
+      "contraindications": ["high_salinity_avoid_high_salt_index"],
+      "sourceId": "shc_da_fw_india"
+    },
+    {
+      "id": "adv_ec_critical",
+      "triggerCondition": "ec:critical",
+      "category": "salinity_management",
+      "priority": "medium",
+      "titleEn": "Slightly Elevated EC (1.0–2.0 dS/m) — Monitor Irrigation Water",
+      "titleTa": "மிதமான உப்புத் தன்மை (EC 1.0–2.0 dS/m) — பாசன நீர் கண்காணிப்பு",
+      "summaryEn": "EC is in the critical range (1.0–2.0 dS/m). Sensitive crops may experience mild salt stress if irrigation water is also saline.",
+      "summaryTa": "EC அளவு 1.0–2.0 dS/m இடையே உள்ளது. பாசன நீரிலும் உப்பு இருந்தால் மென்மையான பயிர்கள் பாதிக்கப்படலாம்.",
+      "actionStepsEn": [
+        "Test irrigation borewell/open-well water EC before planting salt-sensitive crops.",
+        "Maintain uniform soil moisture with organic mulching to prevent salt crusting at the surface."
+      ],
+      "actionStepsTa": [
+        "கிணறு/ஆழ்துளைக் கிணற்றுப் பாசன நீரின் EC அளவையும் பரிசோதிக்கவும்.",
+        "மண் மேற்பரப்பில் உப்பு படிவதைத் தடுக்க அங்கக மூடாக்கு (Mulching) அமைக்கவும்."
+      ],
+      "precautionsEn": "Avoid letting the root zone dry out completely between irrigations.",
+      "precautionsTa": "பாசனங்களுக்கு இடையே வேர்ப்பகுதி முற்றிலும் காயாமல் ஈரப்பதத்தைத் தக்கவைக்கவும்.",
+      "contraindications": [],
+      "sourceId": "shc_da_fw_india"
+    },
+    {
+      "id": "adv_low_zinc",
+      "triggerCondition": "zn:deficient",
+      "category": "micronutrient_management",
+      "priority": "medium",
+      "titleEn": "Zinc Deficiency (< 1.2 ppm) — Basal or Foliar Correction",
+      "titleTa": "துத்தநாகக் குறைபாடு (< 1.2 ppm) — அடியுரம் அல்லது இலைவழித் தெளிப்பு",
+      "summaryEn": "DTPA Zinc is below the 1.2 ppm TNAU critical limit. Zinc deficiency is common in intensive cultivation and high-pH soils.",
+      "summaryTa": "DTPA துத்தநாகம் 1.2 ppm-க்குக் கீழே உள்ளது. இது பயிர் வளர்ச்சி மற்றும் விளைச்சலைப் பாதிக்கலாம்.",
+      "actionStepsEn": [
+        "Apply Zinc Sulphate mixed with well-decomposed FYM (enriched FYM) or use foliar spray as recommended by TNAU/SHC.",
+        "Avoid mixing zinc sulphate directly with DAP or high-phosphorus solutions in the same tank."
+      ],
+      "actionStepsTa": [
+        "துத்தநாக சல்பேட்டை நன்கு மக்கிய தொழுஉரத்துடன் செறிவூட்டி இடவும் அல்லது பரிந்துரைப்படி இலைவழித் தெளிப்பு செய்யவும்.",
+        "துத்தநாக சல்பேட்டை DAP அல்லது அதிக மணிச்சத்து கரைசலுடன் நேரடியாகக் கலக்க வேண்டாம்."
+      ],
+      "precautionsEn": "Follow exact officer/label dilution for foliar sprays to prevent leaf scorching.",
+      "precautionsTa": "இலை கருகுவதைத் தவிர்க்க பரிந்துரைக்கப்பட்ட அளவில் மட்டுமே இலைவழித் தெளிப்பு செய்யவும்.",
+      "contraindications": [],
+      "sourceId": "tnau_agritech_soil"
+    },
+    {
+      "id": "adv_low_boron",
+      "triggerCondition": "b:deficient",
+      "category": "micronutrient_management",
+      "priority": "medium",
+      "titleEn": "Boron Deficiency (< 0.5 ppm) — Careful Micro-Dose Correction",
+      "titleTa": "போரான் குறைபாடு (< 0.5 ppm) — கவனமான நுண்ணூட்ட மேலாண்மை",
+      "summaryEn": "Hot-water soluble Boron is below 0.5 ppm, which can impair flowering, fruit set, and root quality.",
+      "summaryTa": "போரான் அளவு 0.5 ppm-க்குக் கீழே உள்ளதால் பூப்பிடித்தல் மற்றும் காய்/கிழங்குத் தரம் பாதிக்கப்படலாம்.",
+      "actionStepsEn": [
+        "Use Borax or Solubor strictly within soil-test-recommended limits under officer guidance.",
+        "Ensure uniform mixing with sand or compost if soil-applied."
+      ],
+      "actionStepsTa": [
+        "வேளாண் அலுவலர் வழிகாட்டுதலின்படி போராக்ஸ் அல்லது சோலுபார் உரத்தைத் துல்லிய அளவில் மட்டும் இடவும்.",
+        "மண்ணில் இடும்போது மணல் அல்லது மக்கிய உரத்துடன் சீராகக் கலந்து இடவும்."
+      ],
+      "precautionsEn": "Boron has a narrow safety margin between deficiency and toxicity — never over-apply.",
+      "precautionsTa": "போரான் அதிகமானால் பயிருக்கு நச்சாக மாறும்; பரிந்துரைக்கப்பட்ட அளவை மீற வேண்டாம்.",
+      "contraindications": [],
+      "sourceId": "shc_da_fw_india"
+    },
+    {
+      "id": "adv_low_sulphur",
+      "triggerCondition": "s:deficient",
+      "category": "secondary_nutrient",
+      "priority": "medium",
+      "titleEn": "Sulphur Deficiency (< 10 ppm)",
+      "titleTa": "கந்தகக் குறைபாடு (< 10 ppm)",
+      "summaryEn": "Available Sulphur is below 10 ppm. Sulphur-containing fertilizers (such as SSP or Ammonium Sulphate, when soil pH permits) help restore levels.",
+      "summaryTa": "கிடைக்கும் கந்தகம் 10 ppm-க்குக் கீழே உள்ளது. மண் pH-க்கு ஏற்ப SSP அல்லது அம்மோனியம் சல்பேட் போன்ற கந்தக சத்துள்ள உரங்கள் உதவும்.",
+      "actionStepsEn": [
+        "Prefer Single Super Phosphate (SSP, ~11% S) when phosphorus is also needed.",
+        "Incorporate organic compost to support slow-release sulphur mineralization."
+      ],
+      "actionStepsTa": [
+        "மணிச்சத்தும் தேவைப்படும்போது சிங்கிள் சூப்பர் பாஸ்பேட் (SSP - 11% கந்தகம்) பயன்படுத்துவதைப் பரிசீலிக்கவும்.",
+        "அங்கக உரங்களை இட்டு மண்ணில் கந்தகக் கிடைப்பை மேம்படுத்தவும்."
+      ],
+      "precautionsEn": "Check soil pH before selecting acidifying sulphur sources.",
+      "precautionsTa": "அமிலத் தன்மையை அதிகரிக்கும் உரங்களைத் தேர்ந்தெடுக்கும் முன் மண் pH-ஐ சரிபார்க்கவும்.",
+      "contraindications": [],
+      "sourceId": "shc_da_fw_india"
+    },
+    {
+      "id": "adv_low_iron",
+      "triggerCondition": "fe:deficient",
+      "category": "micronutrient_management",
+      "priority": "medium",
+      "titleEn": "Iron Deficiency (< 3.7 ppm) — Foliar Chelate / Ferrous Sulphate",
+      "titleTa": "இரும்புச்சத்து குறைபாடு (< 3.7 ppm) — இலைவழித் தெளிப்பு",
+      "summaryEn": "Available Iron is below 3.7 ppm. Iron quickly becomes unavailable in high-pH or calcareous soils, so foliar application or compost enrichment is preferred.",
+      "summaryTa": "இரும்புச்சத்து 3.7 ppm-க்குக் கீழே உள்ளது. கார/சுண்ணாம்பு மண்ணில் இரும்பு மண்ணில் கட்டப்படுவதால் இலைவழித் தெளிப்பு சிறந்தது.",
+      "actionStepsEn": [
+        "Apply Ferrous Sulphate foliar spray or Fe-chelate as advised by your local agricultural extension office.",
+        "Improve soil organic matter to enhance natural iron chelation."
+      ],
+      "actionStepsTa": [
+        "வேளாண் அலுவலர் ஆலோசனைப்படி பெரஸ் சல்பேட் இலைவழித் தெளிப்பு அல்லது இரும்பு செலேட் பயன்படுத்தவும்.",
+        "மண்ணில் அங்ககப் பொருட்களை அதிகரித்து இரும்பு கிடைப்பதை மேம்படுத்தவும்."
+      ],
+      "precautionsEn": "Avoid spraying under harsh midday sun.",
+      "precautionsTa": "மதிய வெயிலில் தெளிப்பதைத் தவிர்க்கவும்.",
+      "contraindications": [],
+      "sourceId": "tnau_agritech_soil"
+    },
+    {
+      "id": "adv_no_soil_test_guide",
+      "triggerCondition": "mode:no_soil_test",
+      "category": "soil_sampling_guidance",
+      "priority": "high",
+      "titleEn": "How to Collect a Soil Sample & Get Your Soil Health Card",
+      "titleTa": "மண் மாதிரி சேகரிக்கும் முறை & மண் வள அட்டை பெறுவது எப்படி",
+      "summaryEn": "Accurate nutrient and fertilizer planning requires a laboratory soil test. Collect a representative composite sample and submit it to your nearest Tamil Nadu Soil Testing Laboratory.",
+      "summaryTa": "சரியான உரப் பரிந்துரைக்கு ஆய்வக மண் பரிசோதனை அவசியம். உங்கள் வயலில் சரியான முறையில் மண் மாதிரி எடுத்து அருகிலுள்ள மண் பரிசோதனை நிலையத்தில் கொடுங்கள்.",
+      "actionStepsEn": [
+        "Divide your field into uniform plots based on soil colour, slope, and previous crop.",
+        "Scrape away surface litter and dig a V-shaped cut to 15 cm depth (30 cm for deep-rooted trees) at 8–10 zig-zag spots per plot.",
+        "Mix all sub-samples cleanly on a plastic sheet, quarter it, and retain ~500 g in a clean cloth/polythene bag.",
+        "Label with farmer name, survey/plot number, date, and previous crop; submit at your nearest Krishi Vigyan Kendra (KVK) or State Soil Testing Lab."
+      ],
+      "actionStepsTa": [
+        "மண் நிறம், சரிவு மற்றும் முந்தைய பயிர் அடிப்படையில் வயலை ஒரே மாதிரியான பகுதிகளாகப் பிரிக்கவும்.",
+        "மேற்பரப்பு குப்பைகளை நீக்கி, ஒரு பகுதிக்கு 8–10 இடங்களில் 'V' வடிவக் குழி தோண்டி 15 செ.மீ ஆழத்தில் (மரப்பயிர்களுக்கு 30 செ.மீ) மண் எடுக்கவும்.",
+        "அனைத்து மண் மாதிரிகளையும் சுத்தமான பிளாஸ்டிக் தாளில் நன்கு கலந்து, நான்கு பங்காகப் பிரித்து சுமார் 500 கிராம் மண்ணை சுத்தமான பையில் சேகரிக்கவும்.",
+        "விவசாயி பெயர், சர்வே எண், தேதி மற்றும் முந்தைய பயிர் விவரங்களை எழுதி அருகிலுள்ள KVK அல்லது அரசு மண் பரிசோதனை நிலையத்தில் சமர்ப்பிக்கவும்."
+      ],
+      "precautionsEn": "Do not sample near bunds, manure heaps, fertilizer storage spots, marshy patches, or within 3 months of heavy fertilizer/lime application.",
+      "precautionsTa": "வரப்பு ஓரம், எருக்குழி, உரம் வைத்த இடம், நீர் தேங்கும் பகுதி அல்லது உரம்/சுண்ணாம்பு இட்ட 3 மாதங்களுக்குள் மண் மாதிரி எடுக்க வேண்டாம்.",
+      "contraindications": [],
+      "sourceId": "shc_da_fw_india"
+    }
+  ]
+}
+

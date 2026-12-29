@@ -1,0 +1,522 @@
+{
+  "potatoEligibleCount": 177,
+  "potatoConvNeXtPredictedLabelDistribution": {
+    "late_blight": 150,
+    "healthy": 13,
+    "early_blight": 14
+  },
+  "potatoConvNeXtMeanScoreCorrect": 0.8207,
+  "potatoConvNeXtMeanScoreWrong": 0.6755,
+  "potatoHybridOutcomeDistribution": {
+    "CONFLICTING_EVIDENCE": 107,
+    "ACCEPTED": 57,
+    "LOW_CONFIDENCE": 3,
+    "UNSUPPORTED_CONDITION": 6,
+    "CROP_MISMATCH": 4
+  },
+  "potatoHybridReconciliation": {
+    "totalEvaluated": 177,
+    "acceptedCount": 57,
+    "acceptedCorrect": 52,
+    "acceptedIncorrect": 5,
+    "abstainedCount": 120,
+    "acceptedPlusAbstained": 177
+  },
+  "potatoRetrievalCorrectedConfusionMatrix": {
+    "healthy": {
+      "healthy": 56,
+      "late_blight": 4
+    },
+    "late_blight": {
+      "late_blight": 36,
+      "early_blight_fungi": 14,
+      "healthy": 6,
+      "pest_damage": 2,
+      "WRONG_CROP:tomato": 1
+    },
+    "early_blight_fungi": {
+      "early_blight_fungi": 36,
+      "pest_damage": 4,
+      "WRONG_CROP:tomato": 4,
+      "healthy": 8,
+      "late_blight": 6
+    }
+  },
+  "potatoRetrievalWrongCropDetails": [
+    {
+      "imageId": "potato_late_blight_final_test_050",
+      "gt": "late_blight",
+      "pred_crop": "tomato",
+      "sim": 0.7554
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_003",
+      "gt": "early_blight_fungi",
+      "pred_crop": "tomato",
+      "sim": 0.7331
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_036",
+      "gt": "early_blight_fungi",
+      "pred_crop": "tomato",
+      "sim": 0.7494
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_035",
+      "gt": "early_blight_fungi",
+      "pred_crop": "tomato",
+      "sim": 0.708
+    },
+    {
+      "imageId": "potato_early_blight_fungi_final_test_052",
+      "gt": "early_blight_fungi",
+      "pred_crop": "tomato",
+      "sim": 0.5888
+    }
+  ],
+  "brinjalRetrievalCorrectedConfusionMatrix": {
+    "bacterial_wilt": {
+      "healthy": 11,
+      "bacterial_wilt": 9,
+      "UNKNOWN_INPUT": 5,
+      "WRONG_CROP:tomato": 4
+    },
+    "healthy": {
+      "healthy": 26
+    }
+  },
+  "brinjalBacterialWiltMeanSimCorrect": 0.6708,
+  "brinjalBacterialWiltMeanSimMissed": 0.6408,
+  "tomatoExploratoryRetrievalCorrectedConfusionMatrix": {
+    "early_blight": {
+      "early_blight": 3,
+      "UNKNOWN_INPUT": 1,
+      "late_blight": 3,
+      "bacterial_spot": 2
+    },
+    "bacterial_spot": {
+      "UNKNOWN_INPUT": 2,
+      "early_blight": 2,
+      "late_blight": 2,
+      "bacterial_spot": 2,
+      "WRONG_CROP:potato": 1
+    },
+    "late_blight": {
+      "late_blight": 6,
+      "early_blight": 2,
+      "healthy": 1,
+      "bacterial_spot": 1
+    },
+    "healthy": {
+      "healthy": 6,
+      "WRONG_CROP:potato": 1,
+      "late_blight": 1
+    }
+  },
+  "manifestAudit": {
+    "totalManifestRecords": 663,
+    "bySplit": {
+      "final_test": 292,
+      "calibration": 188,
+      "reference": 183
+    },
+    "byCrop": {
+      "potato": 333,
+      "brinjal": 87,
+      "tomato": 232,
+      "negative": 11
+    },
+    "bySourceDataset": {
+      "Project-AgML/potato_leaf_disease_classification": 333,
+      "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi": 87,
+      "pratikkayal/PlantDoc-Dataset": 232,
+      "Wikimedia Commons": 11
+    },
+    "byEligibility": {
+      "brinjal|calibration|False": 18,
+      "brinjal|final_test|True": 55,
+      "brinjal|reference|False": 14,
+      "negative|calibration|False": 4,
+      "negative|final_test|True": 4,
+      "negative|reference|False": 3,
+      "potato|calibration|False": 69,
+      "potato|final_test|True": 197,
+      "potato|reference|False": 67,
+      "tomato|calibration|False": 97,
+      "tomato|final_test|False": 36,
+      "tomato|reference|False": 99
+    },
+    "duplicateImageIds": [],
+    "crossSplitSha256Leaks": 0,
+    "withinSplitSha256Duplicates": 0,
+    "crossSplitPerceptualHashMatches": 0,
+    "crossSplitPerceptualHashDetails": {},
+    "classInventory": {
+      "brinjal:bacterial_wilt": {
+        "total": 45,
+        "splits": {
+          "final_test": 29,
+          "calibration": 8,
+          "reference": 8
+        },
+        "sourceDatasets": {
+          "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi": 45
+        },
+        "originalSourceLabels": {
+          "Bacterial_Wilt": 45
+        },
+        "labelVerificationStatuses": {
+          "source_expert_verified": 45
+        },
+        "trainingOverlapStatuses": {
+          "independent": 45
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 29,
+          "false": 16
+        },
+        "captureTypes": {
+          "field_uncontrolled": 45
+        },
+        "originalOrAugmented": {
+          "original": 45
+        }
+      },
+      "brinjal:healthy": {
+        "total": 42,
+        "splits": {
+          "final_test": 26,
+          "calibration": 10,
+          "reference": 6
+        },
+        "sourceDatasets": {
+          "InriaXagriscienceFM/eggplant_aubergine_slif_brinjal_in_field_leaf_for_d_classifi": 42
+        },
+        "originalSourceLabels": {
+          "Healthy": 42
+        },
+        "labelVerificationStatuses": {
+          "source_expert_verified": 42
+        },
+        "trainingOverlapStatuses": {
+          "independent": 42
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 26,
+          "false": 16
+        },
+        "captureTypes": {
+          "field_uncontrolled": 42
+        },
+        "originalOrAugmented": {
+          "original": 42
+        }
+      },
+      "negative:farming_equipment": {
+        "total": 5,
+        "splits": {
+          "final_test": 2,
+          "calibration": 2,
+          "reference": 1
+        },
+        "sourceDatasets": {
+          "Wikimedia Commons": 5
+        },
+        "originalSourceLabels": {
+          "File:04-09-12-Schaupfl\u00fcgen-Fahrenwalde-RalfR-IMG 1232.jpg": 1,
+          "File:Farm implement shed, Humberton. - geograph.org.uk - 545731.jpg": 1,
+          "File:Farm implements at Naunton Farm - geograph.org.uk - 1673435.jpg": 1,
+          "File:Memanfaatkan Tenaga Hewan Ternak.jpg": 1,
+          "File:Tractor and farm implements tilling the soil near West Mains - geograph.org.uk - 6745142.jpg": 1
+        },
+        "labelVerificationStatuses": {
+          "source_metadata_verified": 5
+        },
+        "trainingOverlapStatuses": {
+          "independent": 5
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 2,
+          "false": 3
+        },
+        "captureTypes": {
+          "field_natural": 5
+        },
+        "originalOrAugmented": {
+          "original": 5
+        }
+      },
+      "negative:weeds": {
+        "total": 6,
+        "splits": {
+          "final_test": 2,
+          "calibration": 2,
+          "reference": 2
+        },
+        "sourceDatasets": {
+          "Wikimedia Commons": 6
+        },
+        "originalSourceLabels": {
+          "File:Abutilon th333.jpg": 1,
+          "File:Abutilon theophrasti, Ma\u00e7anet de la Selva.jpg": 1,
+          "File:Abutilon theophrasti, Ma\u00e7anet de la Selva 02.jpg": 1,
+          "File:Abutilon theophrasti, Vilob\u00ed d'Onyar.jpg": 1,
+          "File:Abutilon theophrasti 2010-08-08 Beechview-01a.jpg": 1,
+          "File:Abutilon theophrasti 2015-08-29 5732.JPG": 1
+        },
+        "labelVerificationStatuses": {
+          "source_metadata_verified": 6
+        },
+        "trainingOverlapStatuses": {
+          "independent": 6
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 2,
+          "false": 4
+        },
+        "captureTypes": {
+          "field_natural": 6
+        },
+        "originalOrAugmented": {
+          "original": 6
+        }
+      },
+      "potato:early_blight_fungi": {
+        "total": 97,
+        "splits": {
+          "final_test": 58,
+          "calibration": 20,
+          "reference": 19
+        },
+        "sourceDatasets": {
+          "Project-AgML/potato_leaf_disease_classification": 97
+        },
+        "originalSourceLabels": {
+          "Fungi": 97
+        },
+        "labelVerificationStatuses": {
+          "source_expert_verified": 97
+        },
+        "trainingOverlapStatuses": {
+          "independent": 97
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 58,
+          "false": 39
+        },
+        "captureTypes": {
+          "field_uncontrolled": 97
+        },
+        "originalOrAugmented": {
+          "original": 97
+        }
+      },
+      "potato:healthy": {
+        "total": 99,
+        "splits": {
+          "final_test": 60,
+          "calibration": 19,
+          "reference": 20
+        },
+        "sourceDatasets": {
+          "Project-AgML/potato_leaf_disease_classification": 99
+        },
+        "originalSourceLabels": {
+          "Healthy": 99
+        },
+        "labelVerificationStatuses": {
+          "source_expert_verified": 99
+        },
+        "trainingOverlapStatuses": {
+          "independent": 99
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 60,
+          "false": 39
+        },
+        "captureTypes": {
+          "field_uncontrolled": 99
+        },
+        "originalOrAugmented": {
+          "original": 99
+        }
+      },
+      "potato:late_blight": {
+        "total": 97,
+        "splits": {
+          "final_test": 59,
+          "calibration": 20,
+          "reference": 18
+        },
+        "sourceDatasets": {
+          "Project-AgML/potato_leaf_disease_classification": 97
+        },
+        "originalSourceLabels": {
+          "Phytopthora": 97
+        },
+        "labelVerificationStatuses": {
+          "source_expert_verified": 97
+        },
+        "trainingOverlapStatuses": {
+          "independent": 97
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 59,
+          "false": 38
+        },
+        "captureTypes": {
+          "field_uncontrolled": 97
+        },
+        "originalOrAugmented": {
+          "original": 97
+        }
+      },
+      "potato:pest_damage": {
+        "total": 40,
+        "splits": {
+          "final_test": 20,
+          "calibration": 10,
+          "reference": 10
+        },
+        "sourceDatasets": {
+          "Project-AgML/potato_leaf_disease_classification": 40
+        },
+        "originalSourceLabels": {
+          "Pest": 40
+        },
+        "labelVerificationStatuses": {
+          "source_expert_verified": 40
+        },
+        "trainingOverlapStatuses": {
+          "independent": 40
+        },
+        "eligibleForFinalEvaluation": {
+          "true": 20,
+          "false": 20
+        },
+        "captureTypes": {
+          "field_uncontrolled": 40
+        },
+        "originalOrAugmented": {
+          "original": 40
+        }
+      },
+      "tomato:bacterial_spot": {
+        "total": 58,
+        "splits": {
+          "final_test": 9,
+          "calibration": 24,
+          "reference": 25
+        },
+        "sourceDatasets": {
+          "pratikkayal/PlantDoc-Dataset": 58
+        },
+        "originalSourceLabels": {
+          "Tomato leaf bacterial spot": 58
+        },
+        "labelVerificationStatuses": {
+          "source_curated_requires_spotcheck": 58
+        },
+        "trainingOverlapStatuses": {
+          "potential_overlap_with_leafnet": 58
+        },
+        "eligibleForFinalEvaluation": {
+          "false": 58
+        },
+        "captureTypes": {
+          "field_web_curated": 58
+        },
+        "originalOrAugmented": {
+          "original": 58
+        }
+      },
+      "tomato:early_blight": {
+        "total": 58,
+        "splits": {
+          "final_test": 9,
+          "calibration": 25,
+          "reference": 24
+        },
+        "sourceDatasets": {
+          "pratikkayal/PlantDoc-Dataset": 58
+        },
+        "originalSourceLabels": {
+          "Tomato Early blight leaf": 58
+        },
+        "labelVerificationStatuses": {
+          "source_curated_requires_spotcheck": 58
+        },
+        "trainingOverlapStatuses": {
+          "potential_overlap_with_leafnet": 58
+        },
+        "eligibleForFinalEvaluation": {
+          "false": 58
+        },
+        "captureTypes": {
+          "field_web_curated": 58
+        },
+        "originalOrAugmented": {
+          "original": 58
+        }
+      },
+      "tomato:healthy": {
+        "total": 58,
+        "splits": {
+          "final_test": 8,
+          "calibration": 25,
+          "reference": 25
+        },
+        "sourceDatasets": {
+          "pratikkayal/PlantDoc-Dataset": 58
+        },
+        "originalSourceLabels": {
+          "Tomato leaf": 58
+        },
+        "labelVerificationStatuses": {
+          "source_curated_requires_spotcheck": 58
+        },
+        "trainingOverlapStatuses": {
+          "potential_overlap_with_leafnet": 58
+        },
+        "eligibleForFinalEvaluation": {
+          "false": 58
+        },
+        "captureTypes": {
+          "field_web_curated": 58
+        },
+        "originalOrAugmented": {
+          "original": 58
+        }
+      },
+      "tomato:late_blight": {
+        "total": 58,
+        "splits": {
+          "final_test": 10,
+          "calibration": 23,
+          "reference": 25
+        },
+        "sourceDatasets": {
+          "pratikkayal/PlantDoc-Dataset": 58
+        },
+        "originalSourceLabels": {
+          "Tomato leaf late blight": 58
+        },
+        "labelVerificationStatuses": {
+          "source_curated_requires_spotcheck": 58
+        },
+        "trainingOverlapStatuses": {
+          "potential_overlap_with_leafnet": 58
+        },
+        "eligibleForFinalEvaluation": {
+          "false": 58
+        },
+        "captureTypes": {
+          "field_web_curated": 58
+        },
+        "originalOrAugmented": {
+          "original": 58
+        }
+      }
+    }
+  }
+}

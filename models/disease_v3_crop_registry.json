@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "3.0.0",
+  "updatedAt": "2026-12-27",
+  "scopeStatus": "CD1_1_SCOPE_MIGRATION",
+  "targetArchitecture": "INDEPENDENT_LOCAL_V3_NO_EXTERNAL_AI",
+  "currentMigrationProvider": "gemini",
+  "retiredCrops": [
+    "onion",
+    "garlic",
+    "carrot",
+    "turmeric"
+  ],
+  "approvedCrops": [
+    {
+      "cropId": "tomato",
+      "englishName": "Tomato",
+      "tamilName": "தக்காளி",
+      "scientificName": "Solanum lycopersicum",
+      "datasetReadiness": "PRELIMINARY_BENCHMARK_ONLY",
+      "modelReadiness": "BENCHMARK_ONLY",
+      "supportedDiseaseClasses": [
+        "Tomato Bacterial spot",
+        "Tomato Early blight",
+        "Tomato Late blight",
+        "Tomato Leaf Mold",
+        "Tomato Septoria leaf spot",
+        "Tomato Spider mites Two-spotted spider mite",
+        "Tomato Target Spot",
+        "Tomato Yellow Leaf Curl Virus",
+        "Tomato mosaic virus",
+        "Tomato healthy"
+      ],
+      "benchmarkModelIds": ["M04", "M05"],
+      "localInferenceAvailable": false,
+      "currentScreeningProvider": "gemini",
+      "validationStatus": "ACCURACY_UNVALIDATED"
+    },
+    {
+      "cropId": "potato",
+      "englishName": "Potato",
+      "tamilName": "உருளைக்கிழங்கு",
+      "scientificName": "Solanum tuberosum",
+      "datasetReadiness": "PRELIMINARY_BENCHMARK_ONLY",
+      "modelReadiness": "REQUIRES_PREPROCESSING_FIX",
+      "supportedDiseaseClasses": [
+        "Early Blight",
+        "Healthy",
+        "Late Blight"
+      ],
+      "benchmarkModelIds": ["M12", "M04", "M05"],
+      "localInferenceAvailable": false,
+      "currentScreeningProvider": "gemini",
+      "validationStatus": "ACCURACY_UNVALIDATED"
+    },
+    {
+      "cropId": "chilli",
+      "englishName": "Chilli",
+      "tamilName": "மிளகாய்",
+      "scientificName": "Capsicum annuum",
+      "datasetReadiness": "PENDING_CD2_COLLECTION",
+      "modelReadiness": "NOT_TRAINED",
+      "supportedDiseaseClasses": [],
+      "benchmarkModelIds": [],
+      "localInferenceAvailable": false,
+      "currentScreeningProvider": "gemini",
+      "validationStatus": "NOT_IMPLEMENTED"
+    },
+    {
+      "cropId": "brinjal",
+      "englishName": "Brinjal",
+      "tamilName": "கத்தரிக்காய்",
+      "scientificName": "Solanum melongena",
+      "datasetReadiness": "PENDING_CD2_COLLECTION",
+      "modelReadiness": "NOT_TRAINED",
+      "supportedDiseaseClasses": [],
+      "benchmarkModelIds": [],
+      "localInferenceAvailable": false,
+      "currentScreeningProvider": "gemini",
+      "validationStatus": "NOT_IMPLEMENTED"
+    },
+    {
+      "cropId": "okra",
+      "englishName": "Okra",
+      "tamilName": "வெண்டைக்காய்",
+      "scientificName": "Abelmoschus esculentus",
+      "datasetReadiness": "PENDING_CD2_COLLECTION",
+      "modelReadiness": "NOT_TRAINED",
+      "supportedDiseaseClasses": [],
+      "benchmarkModelIds": [],
+      "localInferenceAvailable": false,
+      "currentScreeningProvider": "gemini",
+      "validationStatus": "NOT_IMPLEMENTED"
+    },
+    {
+      "cropId": "cassava",
+      "englishName": "Cassava",
+      "tamilName": "மரவள்ளிக்கிழங்கு",
+      "scientificName": "Manihot esculenta",
+      "datasetReadiness": "PENDING_CD2_COLLECTION",
+      "modelReadiness": "NOT_TRAINED",
+      "supportedDiseaseClasses": [],
+      "benchmarkModelIds": [],
+      "localInferenceAvailable": false,
+      "currentScreeningProvider": "gemini",
+      "validationStatus": "NOT_IMPLEMENTED"
+    }
+  ]
+}

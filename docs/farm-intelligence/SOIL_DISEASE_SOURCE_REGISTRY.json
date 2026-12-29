@@ -1,0 +1,7 @@
+{
+  "sources": [
+    {"id": "TNAU_TURMERIC", "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_spices_turmeric.html"},
+    {"id": "TNAU_RICE", "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cereals_paddy.html"},
+    {"id": "TNAU_SUGARCANE", "url": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_cash_sugarcane.html"}
+  ]
+}

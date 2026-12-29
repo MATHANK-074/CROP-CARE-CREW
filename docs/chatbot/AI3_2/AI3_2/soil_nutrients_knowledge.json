@@ -1,0 +1,420 @@
+{
+  "version": "ai3_2_v1.0.0",
+  "domain": "soil_nutrients",
+  "recordCount": 12,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_2_SO01",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Soil Health Card parameters",
+        "ta": "மண் வள அட்டை அளவீடுகள்"
+      },
+      "sourceIds": [
+        "AI3_2_S01"
+      ],
+      "questions": {
+        "en": "What does my soil health card measure?",
+        "ta": "மண் வள அட்டையில் என்ன அளவிடப்படுகிறது?",
+        "tanglish": "Soil health card-la enna measure pannuvanga?"
+      },
+      "answers": {
+        "en": "The Indian Soil Health Card covers twelve indicators: N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC and organic carbon. Read the report for crop-specific lab guidance; do not substitute a different farm's report.",
+        "ta": "மண் வள அட்டையில் N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC, கரிமக் கார்பன் ஆகிய 12 அளவீடுகள் உள்ளன. உங்கள் வயலுக்கான ஆய்வகப் பரிந்துரையைப் பார்க்கவும்.",
+        "tanglish": "Soil card-la 12 indicators irukku: NPK, S, Zn, Fe, Cu, Mn, B, pH, EC, OC. Unga farm report mattum use pannunga."
+      },
+      "clarificationFields": [
+        "farmId",
+        "plotId",
+        "reportDate",
+        "crop"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_SO02",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Soil pH and alkalinity",
+        "ta": "மண் pH மற்றும் காரத்தன்மை"
+      },
+      "sourceIds": [
+        "AI3_2_S02"
+      ],
+      "questions": {
+        "en": "My soil pH is 8. What should I do?",
+        "ta": "என் மண்ணின் pH 8. என்ன செய்ய வேண்டும்?",
+        "tanglish": "En soil pH 8, enna panlam?"
+      },
+      "answers": {
+        "en": "pH 8 indicates alkaline conditions, not automatically sodicity. Check crop tolerance, lab EC and exchangeable sodium information before choosing an amendment. Do not prescribe gypsum from pH alone.",
+        "ta": "pH 8 காரத்தன்மையைக் குறிக்கிறது; சோடியம் பாதிப்பை மட்டும் உறுதிப்படுத்தாது. பயிரின் தாங்குதிறன், EC மற்றும் பரிமாற்றக்கூடிய சோடியம் அளவைச் சரிபார்க்கவும். pH மட்டும் வைத்து ஜிப்சம் அளிக்க வேண்டாம்.",
+        "tanglish": "pH 8 alkaline. Sodic-nu confirm panna mudiyadhu. Crop tolerance, EC, sodium result check pannunga. pH mattum vechu gypsum podadheenga."
+      },
+      "clarificationFields": [
+        "crop",
+        "laboratory pH",
+        "EC method",
+        "ESP"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_SO03",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Electrical conductivity and salinity",
+        "ta": "மின் கடத்துத்திறன் மற்றும் உப்புத்தன்மை"
+      },
+      "sourceIds": [
+        "AI3_2_S02"
+      ],
+      "questions": {
+        "en": "What does high soil EC mean?",
+        "ta": "மண்ணில் EC அதிகமாக இருந்தால் என்ன அர்த்தம்?",
+        "tanglish": "Soil EC high-na enna?"
+      },
+      "answers": {
+        "en": "Higher EC can indicate soluble salt accumulation. Interpret it using the laboratory extraction method and crop sensitivity. Assess drainage and irrigation water before planning salt management.",
+        "ta": "EC அதிகமாக இருந்தால் கரையக்கூடிய உப்புகள் அதிகமாக இருக்கலாம். ஆய்வக அளவீட்டு முறை, பயிரின் தாங்குதிறன், வடிகால், பாசன நீரைச் சரிபார்க்கவும்.",
+        "tanglish": "High EC-na dissolved salt adhigama irukkalam. Lab method, crop sensitivity, drainage, irrigation water check pannunga."
+      },
+      "clarificationFields": [
+        "EC value",
+        "unit",
+        "extraction method",
+        "water quality"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_SO04",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Organic carbon",
+        "ta": "மண் கரிமக் கார்பன்"
+      },
+      "sourceIds": [
+        "AI3_2_S03",
+        "AI3_2_O02"
+      ],
+      "questions": {
+        "en": "What is organic carbon in soil?",
+        "ta": "மண்ணின் கரிமக் கார்பன் என்றால் என்ன?",
+        "tanglish": "Soil organic carbon-na enna?"
+      },
+      "answers": {
+        "en": "Organic carbon is a component of soil organic matter. The TNAU-hosted reference classifies OC below 0.5% as low, 0.5-0.75% as medium, and above 0.75% as high. Treat these as reference bands, not universal treatment thresholds.",
+        "ta": "கரிமக் கார்பன் மண் கரிமப் பொருளின் ஒரு பகுதி. குறிப்பிடப்பட்ட வழிகாட்டியில் 0.5%க்கு கீழ் குறைவு, 0.5–0.75% நடுத்தரம், 0.75%க்கு மேல் அதிகம். இவை பொதுவான வழிகாட்டும் மதிப்புகள் மட்டுமே.",
+        "tanglish": "OC soil organic matter-oda part. Reference-la below 0.5% low, 0.5-0.75 medium, above 0.75 high. Idhu universal treatment rule illa."
+      },
+      "clarificationFields": [
+        "OC percent",
+        "lab method",
+        "report date"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_SO05",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Soil sampling and validity",
+        "ta": "மண் மாதிரி சேகரிப்பு"
+      },
+      "sourceIds": [
+        "AI3_2_S01"
+      ],
+      "questions": {
+        "en": "How should I collect a soil sample?",
+        "ta": "மண் மாதிரியை எப்படி சேகரிப்பது?",
+        "tanglish": "Soil sample epdi collect panradhu?"
+      },
+      "answers": {
+        "en": "Use a trained sampler or laboratory's protocol. The SHC FAQ describes combining subsamples from several field locations at 15-20 cm depth; avoid atypical shaded spots. Keep distinct plots separate and record depth and date.",
+        "ta": "பயிற்சி பெற்ற நபர் அல்லது ஆய்வக வழிமுறையைப் பின்பற்றவும். மண் வள அட்டை வழிகாட்டியில் பல இடங்களில் 15–20 செ.மீ. ஆழத்தில் மாதிரி எடுத்து கலக்க வேண்டும். தனித்தனி வயல்களை ஒன்றாகக் கலக்க வேண்டாம்.",
+        "tanglish": "Trained sampler/lab protocol follow pannunga. SHC reference-la 15-20 cm depth, multiple spots sample mix. Different plots separate, date/depth note pannunga."
+      },
+      "clarificationFields": [
+        "plot",
+        "crop",
+        "sample depth",
+        "sampling date"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_SO06",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Available nutrient units",
+        "ta": "கிடைக்கக்கூடிய ஊட்டச்சத்து அலகுகள்"
+      },
+      "sourceIds": [
+        "AI3_2_S03"
+      ],
+      "questions": {
+        "en": "Can I compare NPK sensor and lab results?",
+        "ta": "NPK சென்சார் மற்றும் ஆய்வக முடிவுகளை ஒப்பிடலாமா?",
+        "tanglish": "NPK sensor lab result compare pannalama?"
+      },
+      "answers": {
+        "en": "Not directly without validated calibration, units and extraction methods. Available soil P measured by Olsen and Bray methods has different reference bands. Keep raw sensor readings separate from lab values.",
+        "ta": "சரிபார்க்கப்பட்ட அளவுத்திருத்தம், அலகுகள், ஆய்வக முறை இல்லாமல் நேரடியாக ஒப்பிட வேண்டாம். Olsen மற்றும் Bray பாஸ்பரஸ் முறைகளின் வழிகாட்டும் அளவுகள் வேறுபடும். சென்சார் மதிப்புகளைத் தனியாக வைத்திருக்கவும்.",
+        "tanglish": "Direct compare pannadheenga. Calibration, units, extraction method match venum. Olsen/Bray P reference different; sensor raw separate-ah store pannunga."
+      },
+      "clarificationFields": [
+        "sensor calibration",
+        "nutrient",
+        "units",
+        "method"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "NOT_APPLICABLE",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_NU01",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Nitrogen deficiency screening",
+        "ta": "நைட்ரஜன் குறைபாடு ஆய்வு"
+      },
+      "sourceIds": [
+        "AI3_2_S04",
+        "AI3_2_S05"
+      ],
+      "questions": {
+        "en": "Why do older leaves become pale yellow?",
+        "ta": "பழைய இலைகள் வெளிர் மஞ்சளாவது ஏன்?",
+        "tanglish": "Pazhaya ilai yellow aagudhu yen?"
+      },
+      "answers": {
+        "en": "Nitrogen shortage is one possibility when older leaves yellow and growth slows. Waterlogging and salinity may mimic it. Confirm crop, soil condition and nutrient evidence before deciding fertilizer.",
+        "ta": "பழைய இலை மஞ்சளாகி வளர்ச்சி குறைந்தால் நைட்ரஜன் குறைபாடு ஒரு சாத்தியம். நீர் தேக்கம், உப்புத்தன்மையும் காரணமாக இருக்கலாம். உரமிடுவதற்கு முன் உறுதிப்படுத்தவும்.",
+        "tanglish": "Old leaf yellow, growth slow-na N deficiency possibility. Waterlogging/salt stress-um irukkalam. Confirm panni fertiliser choose pannunga."
+      },
+      "clarificationFields": [
+        "crop",
+        "stage",
+        "older leaves",
+        "soil and water"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "SCREENING_ONLY",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_NU02",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Phosphorus deficiency screening",
+        "ta": "பாஸ்பரஸ் குறைபாடு ஆய்வு"
+      },
+      "sourceIds": [
+        "AI3_2_S04"
+      ],
+      "questions": {
+        "en": "Why are older leaves purple and growth slow?",
+        "ta": "பழைய இலைகள் ஊதா நிறமாகி வளர்ச்சி குறைவது ஏன்?",
+        "tanglish": "Old leaf purple-ah growth slow yen?"
+      },
+      "answers": {
+        "en": "Phosphorus deficiency is possible when growth is restricted and older leaves show purplish colouring. Colour alone is not diagnostic; verify available soil P using the reported test method.",
+        "ta": "வளர்ச்சி குறைந்து பழைய இலை ஊதா நிறமாக இருந்தால் பாஸ்பரஸ் குறைபாடு ஒரு சாத்தியம். நிறம் மட்டும் போதாது. ஆய்வகத்தில் கிடைக்கக்கூடிய P அளவை உறுதிசெய்யவும்.",
+        "tanglish": "Slow growth, purple old leaves-na P deficiency possibility. Colour mattum proof illa; lab P method check pannunga."
+      },
+      "clarificationFields": [
+        "crop",
+        "variety",
+        "temperature",
+        "soil P method"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "SCREENING_ONLY",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_NU03",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Potassium deficiency screening",
+        "ta": "பொட்டாசியம் குறைபாடு ஆய்வு"
+      },
+      "sourceIds": [
+        "AI3_2_S04",
+        "AI3_2_S05"
+      ],
+      "questions": {
+        "en": "Why are the edges of older leaves burnt?",
+        "ta": "பழைய இலை ஓரங்கள் கருகுவது ஏன்?",
+        "tanglish": "Old leaf edges burn aagudhu yen?"
+      },
+      "answers": {
+        "en": "Potassium shortage is one candidate for older-leaf margin scorch. Salinity and fertilizer injury can look similar. Check soil K, EC and recent applications rather than automatically adding potash.",
+        "ta": "பழைய இலை ஓரக் கருகலுக்கு பொட்டாசியம் குறைபாடு ஒரு சாத்தியம். உப்புத்தன்மை அல்லது உரப் பாதிப்பும் காரணமாக இருக்கலாம். மண் K, EC, சமீபத்திய உரத்தைச் சரிபார்க்கவும்.",
+        "tanglish": "Old leaf edge scorch-na K deficiency possibility. Salt or fertiliser injury-um similar. Soil K, EC and recent inputs check."
+      },
+      "clarificationFields": [
+        "crop",
+        "soil K",
+        "EC",
+        "application history"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "SCREENING_ONLY",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_NU04",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Magnesium deficiency screening",
+        "ta": "மெக்னீசியம் குறைபாடு ஆய்வு"
+      },
+      "sourceIds": [
+        "AI3_2_S04",
+        "AI3_2_S05"
+      ],
+      "questions": {
+        "en": "Why are older leaves yellow between green veins?",
+        "ta": "பழைய இலை நரம்புகளுக்கு இடையே மஞ்சள் நிறம் ஏன்?",
+        "tanglish": "Old leaf veins green, gap yellow yen?"
+      },
+      "answers": {
+        "en": "Magnesium deficiency is a possible reason for between-vein yellowing of older foliage. Confirm soil or tissue evidence; do not apply magnesium just from a photograph.",
+        "ta": "பழைய இலை நரம்புகளுக்கு இடையே மஞ்சளாதல் மெக்னீசியம் குறைபாட்டின் அறிகுறியாக இருக்கலாம். மண் அல்லது இலைத் திசு ஆய்வு மூலம் உறுதிப்படுத்தவும்.",
+        "tanglish": "Old leaves-la vein gap yellow-na Mg deficiency possibility. Soil/tissue evidence confirm pannunga."
+      },
+      "clarificationFields": [
+        "crop",
+        "leaf age",
+        "tissue or soil result"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "SCREENING_ONLY",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_NU05",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Iron deficiency screening",
+        "ta": "இரும்புச்சத்து குறைபாடு ஆய்வு"
+      },
+      "sourceIds": [
+        "AI3_2_S04",
+        "AI3_2_S05"
+      ],
+      "questions": {
+        "en": "Why are new leaves yellow but veins green?",
+        "ta": "புதிய இலைகளில் நரம்புகள் பச்சையாகவும் மற்ற பகுதி மஞ்சளாகவும் இருப்பது ஏன்?",
+        "tanglish": "New leaf yellow veins green yen?"
+      },
+      "answers": {
+        "en": "Iron availability is one consideration when young foliage yellows between veins. Other disorders also cause this pattern. Check soil pH, crop symptoms and lab evidence before applying iron.",
+        "ta": "இளம் இலை நரம்புகளுக்கிடையில் மஞ்சளாதல் இரும்புச்சத்து கிடைப்பதில் குறைவைச் சுட்டலாம். பிற பிரச்சினைகளும் இதுபோல் இருக்கலாம். pH மற்றும் ஆய்வக முடிவுகளைச் சரிபார்க்கவும்.",
+        "tanglish": "New leaf between veins yellow-na iron availability issue irukkalam. pH and lab evidence check. Photo mattum proof illa."
+      },
+      "clarificationFields": [
+        "crop",
+        "pH",
+        "leaf age",
+        "tissue evidence"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "SCREENING_ONLY",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    },
+    {
+      "id": "AI3_2_NU06",
+      "domain": "soil_nutrients",
+      "cropId": null,
+      "scope": "GENERAL_EDUCATION",
+      "title": {
+        "en": "Zinc deficiency screening",
+        "ta": "துத்தநாகக் குறைபாடு ஆய்வு"
+      },
+      "sourceIds": [
+        "AI3_2_S04",
+        "AI3_2_S05"
+      ],
+      "questions": {
+        "en": "Could zinc deficiency cause pale young leaves?",
+        "ta": "துத்தநாகக் குறைபாட்டால் இளம் இலைகள் வெளிருமா?",
+        "tanglish": "Zinc deficiency-na young leaf pale aaguma?"
+      },
+      "answers": {
+        "en": "Zinc deficiency can contribute to chlorosis; the pattern varies by crop. Confirm crop-specific evidence and the laboratory method before choosing a zinc product.",
+        "ta": "துத்தநாகக் குறைபாட்டால் இலை வெளிரலாம்; பயிரைப் பொறுத்து அறிகுறி மாறும். பயிர் சார்ந்த ஆதாரம் மற்றும் ஆய்வக முறையை உறுதிப்படுத்தவும்.",
+        "tanglish": "Zinc deficiency chlorosis cause pannalam; crop-ku pattern different. Lab and crop evidence verify pannunga."
+      },
+      "clarificationFields": [
+        "crop",
+        "growth stage",
+        "Zn result and method"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "diagnosticStatus": "SCREENING_ONLY",
+      "dosageStatus": "NO_AUTOMATIC_DOSAGE",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false
+    }
+  ]
+}

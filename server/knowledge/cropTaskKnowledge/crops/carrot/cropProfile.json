@@ -1,0 +1,142 @@
+{
+  "cropId": "carrot",
+  "scientificName": "Daucus carota",
+  "commonName": "Carrot",
+  "tamilName": "கேரட்",
+  "supportedVarieties": [
+    "Ooty-1",
+    "Early Nantes",
+    "New Koroda",
+    "India Gold",
+    "Pusa Kesar",
+    "Half Long Danvers"
+  ],
+  "cultivationMethods": [
+    "direct_sowing"
+  ],
+  "diseaseModelCoverage": "UNSUPPORTED",
+  "sourceIds": [
+    "TNAU-CAR-01",
+    "TNAU-CAR-02"
+  ],
+  "subTypes": [],
+  "varietyStatus": "PARTIAL",
+  "lifecycle": [
+    {
+      "id": "sowing",
+      "indicator": "Direct sowing recorded",
+      "method": "direct_sowing",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-CAR-02"
+      ]
+    },
+    {
+      "id": "thinning",
+      "indicator": null,
+      "method": "direct_sowing",
+      "subtype": null,
+      "sourceIds": [
+        "TNAU-CAR-02"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "id": "leaf_spot",
+      "kind": "DISEASE",
+      "name": "Leaf spot",
+      "indicator": null,
+      "sourceIds": [
+        "TNAU-CAR-02"
+      ]
+    },
+    {
+      "id": "nematode",
+      "kind": "PEST",
+      "name": "Root knot nematode",
+      "indicator": null,
+      "sourceIds": [
+        "TNAU-CAR-02"
+      ]
+    }
+  ],
+  "environment": [
+    {
+      "field": "field.moisture",
+      "unit": "%",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "weather.rainfall",
+      "unit": "mm",
+      "status": "UNKNOWN",
+      "value": null
+    },
+    {
+      "field": "field.waterlogging",
+      "unit": "qualitative",
+      "status": "UNKNOWN",
+      "value": null
+    }
+  ],
+  "observationChannels": [
+    "MANUAL",
+    "EXPERT_CONFIRMED"
+  ],
+  "predictionIsDiagnosis": false,
+  "contexts": [],
+  "topics": {
+    "routine": {
+      "summary": "Review thinning and weed management in local terrain.",
+      "sourceIds": [
+        "TNAU-CAR-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "irrigationAssessment": {
+      "summary": "Confirm irrigation availability and field context.",
+      "sourceIds": [
+        "TNAU-CAR-02"
+      ],
+      "status": "PARTIAL"
+    },
+    "nutrientAssessment": {
+      "summary": "Review sowing date. Exact trigger and stage unresolved.",
+      "sourceIds": [
+        "TNAU-CAR-01"
+      ],
+      "status": "PARTIAL"
+    },
+    "environmentalStress": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "adaptivePlanning": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "recoveryMonitoring": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "harvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    },
+    "postHarvest": {
+      "summary": "No scoped evidence established. Expert review required.",
+      "sourceIds": [],
+      "status": "UNKNOWN"
+    }
+  },
+  "ruleIds": [
+    "review-CAR-NUT-001",
+    "review-REC-GEN-001"
+  ]
+}

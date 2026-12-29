@@ -1,0 +1,355 @@
+{
+  "referenceIndex": {
+    "count": 183,
+    "dim": 384
+  },
+  "independent_potato": {
+    "approach_a_classifier": {
+      "sample_count": 177,
+      "correct": 83,
+      "incorrect_or_abstained": 94,
+      "strict_accuracy": 0.4689,
+      "balanced_accuracy": 0.4691,
+      "macro_precision": 0.7699,
+      "macro_recall": 0.4691,
+      "macro_f1": 0.4167,
+      "per_class_recall": {
+        "early_blight_fungi": 0.2241,
+        "healthy": 0.2,
+        "late_blight": 0.9831
+      },
+      "wrong_crop_errors": 0,
+      "healthy_to_disease_fpr": 0.8,
+      "high_confidence_wrong_ge_0_70": 39,
+      "accepted_count": 177,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "accepted_accuracy": 0.4689,
+      "unknown_false_acceptance_rate": 1.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "healthy": {
+          "late_blight": 48,
+          "healthy": 12
+        },
+        "late_blight": {
+          "late_blight": 58,
+          "early_blight": 1
+        },
+        "early_blight_fungi": {
+          "early_blight_fungi": 13,
+          "late_blight": 44,
+          "healthy": 1
+        }
+      }
+    },
+    "approach_b_retrieval": {
+      "sample_count": 177,
+      "correct": 128,
+      "incorrect_or_abstained": 49,
+      "strict_accuracy": 0.7232,
+      "balanced_accuracy": 0.7214,
+      "macro_precision": 0.7457,
+      "macro_recall": 0.7214,
+      "macro_f1": 0.7281,
+      "per_class_recall": {
+        "early_blight_fungi": 0.6207,
+        "healthy": 0.9333,
+        "late_blight": 0.6102
+      },
+      "wrong_crop_errors": 5,
+      "healthy_to_disease_fpr": 0.0667,
+      "high_confidence_wrong_ge_0_70": 44,
+      "accepted_count": 177,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "accepted_accuracy": 0.7232,
+      "unknown_false_acceptance_rate": 0.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "healthy": {
+          "healthy": 56,
+          "late_blight": 4
+        },
+        "late_blight": {
+          "late_blight": 36,
+          "early_blight_fungi": 15,
+          "healthy": 6,
+          "pest_damage": 2
+        },
+        "early_blight_fungi": {
+          "early_blight_fungi": 40,
+          "pest_damage": 4,
+          "healthy": 8,
+          "late_blight": 6
+        }
+      }
+    },
+    "approach_c_hybrid": {
+      "sample_count": 177,
+      "correct": 52,
+      "incorrect_or_abstained": 125,
+      "strict_accuracy": 0.2938,
+      "balanced_accuracy": 0.294,
+      "macro_precision": 0.9333,
+      "macro_recall": 0.294,
+      "macro_f1": 0.4003,
+      "per_class_recall": {
+        "early_blight_fungi": 0.1552,
+        "healthy": 0.1167,
+        "late_blight": 0.6102
+      },
+      "wrong_crop_errors": 0,
+      "healthy_to_disease_fpr": 0.0167,
+      "high_confidence_wrong_ge_0_70": 1,
+      "accepted_count": 57,
+      "coverage": 0.322,
+      "abstention_rate": 0.678,
+      "accepted_accuracy": 0.9123,
+      "unknown_false_acceptance_rate": 0.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "healthy": {
+          "CONFLICTING_EVIDENCE": 49,
+          "healthy": 7,
+          "LOW_CONFIDENCE": 3,
+          "late_blight": 1
+        },
+        "late_blight": {
+          "late_blight": 36,
+          "CONFLICTING_EVIDENCE": 20,
+          "UNSUPPORTED_CONDITION": 2,
+          "early_blight_fungi": 1
+        },
+        "early_blight_fungi": {
+          "early_blight_fungi": 9,
+          "CONFLICTING_EVIDENCE": 38,
+          "UNSUPPORTED_CONDITION": 4,
+          "CROP_MISMATCH": 4,
+          "late_blight": 3
+        }
+      }
+    },
+    "pest_damage_unsupported_handling": {
+      "total": 20,
+      "approach_c_flagged_unsupported_or_abstained": 18
+    }
+  },
+  "independent_brinjal_retrieval_only": {
+    "approach_b_retrieval": {
+      "sample_count": 55,
+      "correct": 35,
+      "incorrect_or_abstained": 20,
+      "strict_accuracy": 0.6364,
+      "balanced_accuracy": 0.6552,
+      "macro_precision": 0.6975,
+      "macro_recall": 0.6552,
+      "macro_f1": 0.627,
+      "per_class_recall": {
+        "bacterial_wilt": 0.3103,
+        "healthy": 1.0
+      },
+      "wrong_crop_errors": 4,
+      "healthy_to_disease_fpr": 0.0,
+      "high_confidence_wrong_ge_0_70": 8,
+      "accepted_count": 50,
+      "coverage": 0.9091,
+      "abstention_rate": 0.0909,
+      "accepted_accuracy": 0.7,
+      "unknown_false_acceptance_rate": 0.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "bacterial_wilt": {
+          "healthy": 11,
+          "bacterial_wilt": 13,
+          "UNKNOWN_INPUT": 5
+        },
+        "healthy": {
+          "healthy": 26
+        }
+      }
+    },
+    "approach_c_hybrid_no_clf": {
+      "sample_count": 55,
+      "correct": 35,
+      "incorrect_or_abstained": 20,
+      "strict_accuracy": 0.6364,
+      "balanced_accuracy": 0.6552,
+      "macro_precision": 0.8514,
+      "macro_recall": 0.6552,
+      "macro_f1": 0.6495,
+      "per_class_recall": {
+        "bacterial_wilt": 0.3103,
+        "healthy": 1.0
+      },
+      "wrong_crop_errors": 0,
+      "healthy_to_disease_fpr": 0.0,
+      "high_confidence_wrong_ge_0_70": 0,
+      "accepted_count": 46,
+      "coverage": 0.8364,
+      "abstention_rate": 0.1636,
+      "accepted_accuracy": 0.7609,
+      "unknown_false_acceptance_rate": 0.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "bacterial_wilt": {
+          "healthy": 11,
+          "bacterial_wilt": 9,
+          "UNKNOWN_INPUT": 5,
+          "CROP_MISMATCH": 4
+        },
+        "healthy": {
+          "healthy": 26
+        }
+      }
+    }
+  },
+  "exploratory_tomato_plantdoc_NOT_INDEPENDENT": {
+    "warning": "PlantDoc has potential training overlap with LeafNet; exploratory only.",
+    "approach_a_classifier": {
+      "sample_count": 36,
+      "correct": 24,
+      "incorrect_or_abstained": 12,
+      "strict_accuracy": 0.6667,
+      "balanced_accuracy": 0.6556,
+      "macro_precision": 0.899,
+      "macro_recall": 0.6556,
+      "macro_f1": 0.7292,
+      "per_class_recall": {
+        "bacterial_spot": 0.4444,
+        "early_blight": 0.7778,
+        "healthy": 0.5,
+        "late_blight": 0.9
+      },
+      "wrong_crop_errors": 0,
+      "healthy_to_disease_fpr": 0.5,
+      "high_confidence_wrong_ge_0_70": 5,
+      "accepted_count": 36,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "accepted_accuracy": 0.6667,
+      "unknown_false_acceptance_rate": 1.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "early_blight": {
+          "early_blight": 7,
+          "leaf_mold": 2
+        },
+        "bacterial_spot": {
+          "leaf_mold": 1,
+          "late_blight": 2,
+          "mosaic_virus": 1,
+          "bacterial_spot": 4,
+          "early_blight": 1
+        },
+        "late_blight": {
+          "late_blight": 9,
+          "early_blight": 1
+        },
+        "healthy": {
+          "healthy": 4,
+          "mosaic_virus": 4
+        }
+      }
+    },
+    "approach_b_retrieval": {
+      "sample_count": 36,
+      "correct": 17,
+      "incorrect_or_abstained": 19,
+      "strict_accuracy": 0.4722,
+      "balanced_accuracy": 0.4764,
+      "macro_precision": 0.5179,
+      "macro_recall": 0.4764,
+      "macro_f1": 0.4926,
+      "per_class_recall": {
+        "bacterial_spot": 0.2222,
+        "early_blight": 0.3333,
+        "healthy": 0.75,
+        "late_blight": 0.6
+      },
+      "wrong_crop_errors": 2,
+      "healthy_to_disease_fpr": 0.25,
+      "high_confidence_wrong_ge_0_70": 13,
+      "accepted_count": 33,
+      "coverage": 0.9167,
+      "abstention_rate": 0.0833,
+      "accepted_accuracy": 0.5152,
+      "unknown_false_acceptance_rate": 0.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "early_blight": {
+          "early_blight": 3,
+          "UNKNOWN_INPUT": 1,
+          "late_blight": 3,
+          "bacterial_spot": 2
+        },
+        "bacterial_spot": {
+          "UNKNOWN_INPUT": 2,
+          "early_blight": 2,
+          "late_blight": 2,
+          "bacterial_spot": 3
+        },
+        "late_blight": {
+          "late_blight": 6,
+          "early_blight": 2,
+          "healthy": 1,
+          "bacterial_spot": 1
+        },
+        "healthy": {
+          "healthy": 6,
+          "bacterial_spot": 1,
+          "late_blight": 1
+        }
+      }
+    },
+    "approach_c_hybrid": {
+      "sample_count": 36,
+      "correct": 13,
+      "incorrect_or_abstained": 23,
+      "strict_accuracy": 0.3611,
+      "balanced_accuracy": 0.3576,
+      "macro_precision": 1.0,
+      "macro_recall": 0.3576,
+      "macro_f1": 0.5189,
+      "per_class_recall": {
+        "bacterial_spot": 0.2222,
+        "early_blight": 0.3333,
+        "healthy": 0.375,
+        "late_blight": 0.5
+      },
+      "wrong_crop_errors": 0,
+      "healthy_to_disease_fpr": 0.0,
+      "high_confidence_wrong_ge_0_70": 0,
+      "accepted_count": 13,
+      "coverage": 0.3611,
+      "abstention_rate": 0.6389,
+      "accepted_accuracy": 1.0,
+      "unknown_false_acceptance_rate": 0.0,
+      "unknown_sample_count": 4,
+      "confusion_matrix": {
+        "early_blight": {
+          "early_blight": 3,
+          "UNKNOWN_INPUT": 1,
+          "CONFLICTING_EVIDENCE": 4,
+          "LOW_CONFIDENCE": 1
+        },
+        "bacterial_spot": {
+          "UNKNOWN_INPUT": 2,
+          "CONFLICTING_EVIDENCE": 5,
+          "bacterial_spot": 2
+        },
+        "late_blight": {
+          "late_blight": 5,
+          "LOW_CONFIDENCE": 1,
+          "CONFLICTING_EVIDENCE": 4
+        },
+        "healthy": {
+          "healthy": 3,
+          "CONFLICTING_EVIDENCE": 2,
+          "LOW_CONFIDENCE": 2,
+          "CROP_MISMATCH": 1
+        }
+      }
+    }
+  }
+}

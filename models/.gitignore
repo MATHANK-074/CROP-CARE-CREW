@@ -1,0 +1,15 @@
+# Exclude large model weight files from Git
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.h5
+*.pb
+
+# Exclude V3 dataset image binaries (keep manifests/)
+disease_v3_datasets/**/*.jpg
+disease_v3_datasets/**/*.jpeg
+disease_v3_datasets/**/*.png
+disease_v3_datasets/**/*.webp

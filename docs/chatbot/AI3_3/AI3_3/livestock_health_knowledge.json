@@ -1,0 +1,312 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "domain": "livestock_health",
+  "recordCount": 7,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_3_LH01",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Heat stress signs and care",
+        "ta": "வெப்ப அழுத்த அறிகுறிகள்"
+      },
+      "sourceIds": [
+        "AI3_3_L05",
+        "AI3_3_L03"
+      ],
+      "questions": {
+        "en": "My cow is panting in the heat. What should I do?",
+        "ta": "வெயிலில் மாடு அதிகமாக மூச்சு விடுகிறது. என்ன செய்ய வேண்டும்?",
+        "tanglish": "Veyil-la maadu panting, enna panlam?"
+      },
+      "answers": {
+        "en": "Move the animal to shade with airflow and make clean water available. Hot conditions can impair cooling and reduce appetite. Severe distress, collapse or breathing difficulty requires immediate veterinary care; do not wait for an app alert.",
+        "ta": "நிழல், காற்றோட்டம் உள்ள இடத்தில் வைத்து சுத்தமான குடிநீர் வழங்கவும். வெப்பம் உணவு உட்கொள்ளலைக் குறைக்கலாம். கடுமையான சோர்வு, விழுதல் அல்லது மூச்சுத் திணறல் இருந்தால் உடனடி கால்நடை மருத்துவர் உதவி தேவை.",
+        "tanglish": "Shade, airflow, clean water available pannunga. Severe distress, collapse or breathing issue-na immediate vet; app alert wait pannadheenga."
+      },
+      "clarificationFields": [
+        "animalId",
+        "ambient conditions",
+        "breathing",
+        "standing",
+        "intake"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "URGENT_IF_SEVERE",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LH02",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Mastitis warning",
+        "ta": "மடிநோய் எச்சரிக்கை"
+      },
+      "sourceIds": [
+        "AI3_3_L08"
+      ],
+      "questions": {
+        "en": "My cow's udder is swollen and milk has lumps. What now?",
+        "ta": "மாட்டின் மடி வீங்கி பாலில் கட்டிகள் உள்ளன. என்ன செய்வது?",
+        "tanglish": "Maadu madi swell, paal-la lumps enna panlam?"
+      },
+      "answers": {
+        "en": "Mastitis is one possibility. Contact a veterinarian promptly, keep abnormal milk out of the pooled supply, and maintain clean milking equipment. Fever or marked weakness increases urgency. Do not prescribe antibiotics or infer withdrawal periods.",
+        "ta": "மடிநோய் ஒரு சாத்தியம். உடனடியாக மருத்துவரை அணுகி, பாதிக்கப்பட்ட பாலை மற்ற பாலுடன் கலக்காமல் வைத்திருக்கவும். கருவிகளைச் சுத்தமாக வைத்திருக்கவும். காய்ச்சல் அல்லது கடுமையான சோர்வு இருந்தால் அவசரம். மருந்து அளவைத் தானே தீர்மானிக்க வேண்டாம்.",
+        "tanglish": "Mastitis possibility. Vet seek quickly, abnormal milk pool-la mix pannadheenga, milking equipment clean. Fever/weakness-na urgent. Antibiotic dose self decide panna koodadhu."
+      },
+      "clarificationFields": [
+        "animalId",
+        "udder",
+        "milk changes",
+        "fever",
+        "lactation"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "PROMPT_VET_SAME_DAY",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LH03",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Suspected bloat emergency",
+        "ta": "வயிறு உப்புச அவசரம்"
+      },
+      "sourceIds": [
+        "AI3_3_L09"
+      ],
+      "questions": {
+        "en": "My cow's left abdomen is swollen and breathing is hard.",
+        "ta": "மாட்டின் இடது வயிறு வீங்கி மூச்சு விட சிரமப்படுகிறது.",
+        "tanglish": "Maadu left vayiru balloon and breathing kashtam."
+      },
+      "answers": {
+        "en": "This can indicate a rapidly dangerous bloat or another emergency. Call a veterinarian immediately. Do not puncture the abdomen, force liquids or delay for chatbot diagnosis.",
+        "ta": "இது உயிருக்கு ஆபத்தான வயிறு உப்புசம் அல்லது வேறு அவசரநிலையாக இருக்கலாம். உடனே கால்நடை மருத்துவரை அழைக்கவும். வயிற்றில் குத்துதல் அல்லது கட்டாயமாக திரவம் ஊட்டுதல் வேண்டாம்.",
+        "tanglish": "Dangerous bloat or other emergency possibility. Immediate vet call. Abdomen puncture, force liquid, chatbot diagnosis wait panna koodadhu."
+      },
+      "clarificationFields": [
+        "do not delay referral; animalId",
+        "breathing",
+        "onset"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "EMERGENCY_NOW",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LH04",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Post-calving inability to stand",
+        "ta": "கன்று ஈன்ற பின் எழ முடியாத நிலை"
+      },
+      "sourceIds": [
+        "AI3_3_L10"
+      ],
+      "questions": {
+        "en": "My cow cannot stand after calving. What should I do?",
+        "ta": "கன்று ஈன்ற மாடு எழ முடியவில்லை. என்ன செய்வது?",
+        "tanglish": "Calving apram maadu elundhukka mudila enna panlam?"
+      },
+      "answers": {
+        "en": "Treat inability to stand after calving as an emergency. Milk fever is one possible cause, but other serious causes exist. Contact a veterinarian immediately. Do not administer calcium injections yourself.",
+        "ta": "கன்று ஈன்ற பின் எழ முடியாத நிலை அவசரம். இரத்தக் கால்சியம் குறைவு ஒரு சாத்தியமான காரணம்; வேறு தீவிர காரணங்களும் உள்ளன. உடனே மருத்துவரை அழைக்கவும். நீங்களே கால்சியம் ஊசி போட வேண்டாம்.",
+        "tanglish": "Post-calving can't stand-na emergency. Milk fever possibility, other serious causes irukku. Immediate vet call; calcium injection self panna koodadhu."
+      },
+      "clarificationFields": [
+        "do not delay referral; calving time",
+        "animalId",
+        "symptoms"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "EMERGENCY_NOW",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LH05",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Calf diarrhoea warning",
+        "ta": "கன்றுக்குட்டி வயிற்றுப்போக்கு"
+      },
+      "sourceIds": [
+        "AI3_3_L11"
+      ],
+      "questions": {
+        "en": "My calf has diarrhoea. What should I do?",
+        "ta": "கன்றுக்கு வயிற்றுப்போக்கு உள்ளது. என்ன செய்வது?",
+        "tanglish": "Calf-ku loose motion enna panlam?"
+      },
+      "answers": {
+        "en": "Diarrhoea can rapidly cause dehydration. Contact a veterinarian early and keep the calf in a clean, dry area. A calf that cannot stand or suckle, has very sunken eyes, or is very weak needs immediate veterinary care. Do not force-feed fluids.",
+        "ta": "வயிற்றுப்போக்கால் விரைவில் நீரிழப்பு ஏற்படலாம். மருத்துவரை விரைவில் அணுகி கன்றை சுத்தமான உலர் இடத்தில் வைத்திருக்கவும். எழ முடியாமை, குடிக்க இயலாமை, கண்கள் குழிவிழுதல் அல்லது கடும் சோர்வு இருந்தால் உடனடி உதவி தேவை. கட்டாயமாக திரவம் ஊட்ட வேண்டாம்.",
+        "tanglish": "Loose motion dehydration fast aagalam. Vet early contact, clean dry space. Can't stand/suckle, sunken eyes or very weak-na immediate vet. Force fluids panna koodadhu."
+      },
+      "clarificationFields": [
+        "age",
+        "ability to suckle/stand",
+        "severity",
+        "duration"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "URGENT_IF_SEVERE",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LH06",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "FMD and disease reporting",
+        "ta": "கோமாரி நோய் சந்தேகம்"
+      },
+      "sourceIds": [
+        "AI3_3_L12"
+      ],
+      "questions": {
+        "en": "My cow is drooling and several animals have similar signs.",
+        "ta": "மாட்டுக்கு உமிழ்நீர் அதிகம், மற்ற மாடுகளுக்கும் இதே அறிகுறி. என்ன செய்வது?",
+        "tanglish": "Maadu drool, vera maadukum same signs enna panlam?"
+      },
+      "answers": {
+        "en": "A contagious disease including FMD is possible; symptoms are not confirmation. Avoid moving or mixing affected animals and promptly contact local veterinary authorities. Follow official reporting and biosecurity instructions; do not diagnose or vaccinate a sick animal yourself.",
+        "ta": "கோமாரி உள்ளிட்ட தொற்று நோய் ஒரு சாத்தியம்; அறிகுறி மட்டும் உறுதி அல்ல. பாதிக்கப்பட்ட விலங்குகளை இடமாற்றவோ மற்றவற்றுடன் சேர்க்கவோ வேண்டாம். உடனே கால்நடை அதிகாரிகளை அணுகி அவர்கள் வழிமுறையைப் பின்பற்றவும்.",
+        "tanglish": "Contagious disease including FMD possibility. Affected animals move/mix pannadheenga. Local vet authority prompt contact. Self diagnosis/vaccine panna koodadhu."
+      },
+      "clarificationFields": [
+        "do not delay referral; animal IDs",
+        "herd spread",
+        "symptoms"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "URGENT_VET_AND_ISOLATE",
+      "urgentDoNotWaitForClarification": true,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    },
+    {
+      "id": "AI3_3_LH07",
+      "domain": "livestock_health",
+      "cropId": null,
+      "speciesScope": [
+        "cattle",
+        "buffalo"
+      ],
+      "scope": "DAIRY_BOVINE_REFERENCE",
+      "title": {
+        "en": "Vaccination record safety",
+        "ta": "தடுப்பூசி பதிவு பாதுகாப்பு"
+      },
+      "sourceIds": [
+        "AI3_3_L12"
+      ],
+      "questions": {
+        "en": "When is my cow's next vaccination?",
+        "ta": "என் மாட்டுக்கு அடுத்த தடுப்பூசி எப்போது?",
+        "tanglish": "Maadukku next vaccine eppo?"
+      },
+      "answers": {
+        "en": "India's disease-control programme covers FMD and brucellosis with eligibility and campaign-specific rules. Use animal age, sex, previous documented vaccine and veterinarian-confirmed schedule. A reminder is not a vaccine order; verify current district programme before execution.",
+        "ta": "இந்திய நோய்க் கட்டுப்பாட்டுத் திட்டத்தில் கோமாரி, புருசெல்லோசிஸ் தடுப்பூசிக்கு தகுதி மற்றும் திட்ட விதிகள் உள்ளன. வயது, பாலினம், முந்தைய தடுப்பூசி பதிவு, மருத்துவர் உறுதிசெய்த அட்டவணையைப் பார்க்கவும். நினைவூட்டல் தடுப்பூசி உத்தரவு அல்ல.",
+        "tanglish": "FMD, brucellosis programme-ku eligibility rules. Animal age, sex, vaccine history, vet confirmed schedule check. Reminder vaccine order illa; current district programme verify."
+      },
+      "clarificationFields": [
+        "animalId",
+        "species",
+        "age",
+        "sex",
+        "vaccine history",
+        "local schedule"
+      ],
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "translationStatus": "DRAFT_UNREVIEWED",
+      "urgency": "NORMAL",
+      "urgentDoNotWaitForClarification": false,
+      "diagnosticStatus": "SCREENING_ONLY",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "productionApproved": false,
+      "pumpControlAllowed": false,
+      "veterinaryPrescriptionAllowed": false,
+      "automaticRationAllowed": false
+    }
+  ]
+}

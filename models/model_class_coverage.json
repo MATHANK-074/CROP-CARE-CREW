@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-20T08:22:22+05:30",
+  "models": {
+    "M01": {
+      "name": "Groundnut ResNet50",
+      "num_classes": 5,
+      "mapping_status": "VERIFIED",
+      "source": "models/groundnut_resnet50/config.json (classes)",
+      "supported_crops": ["Groundnut / Peanut"],
+      "classes": ["Alternaria leaf spot", "Healthy", "Leaf spot (early and late)", "Rosette", "Rust"]
+    },
+    "M02": {
+      "name": "Rice EfficientNet-B0",
+      "num_classes": 17,
+      "mapping_status": "VERIFIED",
+      "source": "models/rice_efficientnet_b0/config.json (label_names)",
+      "supported_crops": ["Rice"],
+      "classes": ["Bacterial Blight", "Bacterial Streak", "Bakanae", "Brown Spot", "False Smut", "Grassy Stunt Virus", "Healthy", "Hispa", "Leaf Blast", "Leaf Scald", "Narrow Brown Spot", "Neck Blast", "Ragged Stunt Virus", "Sheath Blight", "Sheath Rot", "Stem Rot", "Tungro"]
+    },
+    "M03": {
+      "name": "Agriculture ViT-Tiny",
+      "num_classes": 20,
+      "mapping_status": "VERIFIED",
+      "source": "models/agriculture_vit/config.json (id2label)",
+      "supported_crops": ["Corn (Maize)", "Potato", "Rice", "Sugarcane", "Wheat"]
+    },
+    "M04": {
+      "name": "AgroMind NFNet-F1",
+      "num_classes": 88,
+      "mapping_status": "VERIFIED",
+      "source": "models/agromind_nfnet_f1/config.json (class_names); labels.txt (38 lines) is incomplete and ignored",
+      "supported_crops": ["Apple", "Cassava", "Cherry", "Chili", "Coffee", "Corn (Maize)", "Cucumber", "Guava", "Grape", "Jamun", "Lemon", "Mango", "Peach", "Pepper (Bell)", "Pomegranate", "Potato", "Rice", "Soybean", "Strawberry", "Sugarcane", "Tea", "Tomato", "Wheat"]
+    },
+    "M05": {
+      "name": "Mesabo ResNet50",
+      "num_classes": 38,
+      "mapping_status": "VERIFIED",
+      "source": "models/mesabo_resnet50/config.json (id2label)",
+      "supported_crops": ["Apple", "Blueberry", "Cherry", "Corn (Maize)", "Grape", "Orange", "Peach", "Pepper (Bell)", "Potato", "Raspberry", "Soybean", "Squash", "Strawberry", "Tomato"]
+    },
+    "M12": {
+      "name": "Potato ConvNeXt-Small",
+      "num_classes": 3,
+      "mapping_status": "VERIFIED",
+      "source": "models/potato_convnext/config.json (label_names)",
+      "supported_crops": ["Potato"],
+      "classes": ["Early Blight", "Healthy", "Late Blight"]
+    }
+  }
+}

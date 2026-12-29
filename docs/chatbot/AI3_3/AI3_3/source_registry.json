@@ -1,0 +1,173 @@
+{
+  "version": "ai3_3_v1.0.0",
+  "sources": [
+    {
+      "sourceId": "AI3_3_W01",
+      "title": "FAO 56: Single crop coefficient",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/x0490e/x0490e0b.htm",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W02",
+      "title": "Irrigation water needs",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/s2022e/s2022e08.htm",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W03",
+      "title": "Irrigation system and drainage",
+      "publisher": "FAO",
+      "url": "https://www.fao.org/4/R4082E/r4082e06.htm",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W04",
+      "title": "Soil moisture sensors for irrigation scheduling",
+      "publisher": "University of Minnesota Extension",
+      "url": "https://extension.umn.edu/natural-resources/conservation/agricultural-soil-and-water/irrigation/soil-moisture-sensors-for-irrigation-scheduling",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W05",
+      "title": "Irrigated maize water management",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/agriculture/millets_maize_irrigated_maize_water.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W06",
+      "title": "Paddy water management",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/expert_system/paddy/cultivationpractices3.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W07",
+      "title": "Sugarcane water management",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_irrigationmgt_sugarcane.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_W08",
+      "title": "Groundnut water management",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/CropProduction/Oilseeds/oilseeds_groundnut01.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L01",
+      "title": "Ration Balancing Programme",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/services/animalnutrition/programmes/ration-balancing-programme",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L02",
+      "title": "Feeding dairy animals",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/node/1279",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L03",
+      "title": "Drinking water for dairy animals",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/node/1282",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L04",
+      "title": "Good dairy husbandry handbook: newborn calf",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/sites/default/files/handbook_of_good_dairy_husbandry_practices_low.pdf#page=16",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L05",
+      "title": "Managing summer stress",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/farmer/animal-breeding/general/summer-stress",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L06",
+      "title": "Cattle reproduction and breeding records",
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/animal_husbandry/animhus_cattle_reproduction.html",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L07",
+      "title": "Mycotoxicosis: damp and moldy feed",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=29",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L08",
+      "title": "Clinical mastitis",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/farmer/animal-health/disease/mastitis/clinical",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L09",
+      "title": "Bloat",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/farmer/animal-health/disease/others/bloat",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L10",
+      "title": "Milk fever",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/farmer/animal-health/disease/post-calving-diseases/milk-fever",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L11",
+      "title": "Good dairy husbandry handbook: calf diarrhoea",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/sites/default/files/pdfs/Handbook-of-Good-Dairy-Husbandry-Practices.pdf#page=17",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L12",
+      "title": "NADCP operational guidelines for FMD and brucellosis",
+      "publisher": "Government of India, DAHD",
+      "url": "https://www.dahd.gov.in/static/uploads/2025/07/77201bdb65a663d76bbd12d410892e2e.pdf#page=1",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    },
+    {
+      "sourceId": "AI3_3_L13",
+      "title": "Aflatoxins management in dairy animals",
+      "publisher": "NDDB",
+      "url": "https://www.nddb.coop/services/animalnutrition/research-and-development-activities/aflatoxins-management-in-dairy-animals",
+      "accessedDate": "2026-12-28",
+      "verificationStatus": "SOURCE_OPENED_NOT_EXPERT_VALIDATED"
+    }
+  ]
+}

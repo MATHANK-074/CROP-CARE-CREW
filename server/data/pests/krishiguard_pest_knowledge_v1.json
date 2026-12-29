@@ -1,0 +1,767 @@
+{
+  "version": "1.0.0-pilot",
+  "status": "SOURCE_BACKED_DRAFT_NOT_FIELD_VALIDATED",
+  "crops": [
+    "carrot",
+    "garlic",
+    "onion",
+    "potato",
+    "tomato",
+    "turmeric"
+  ],
+  "records": [
+    {
+      "id": "tomato_fruit_borer",
+      "cropId": "tomato",
+      "name": {
+        "en": "Fruit borer",
+        "ta": "காய்ப்புழு"
+      },
+      "scientificName": "Helicoverpa armigera",
+      "affectedParts": [
+        "fruit",
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Round entry holes in fruit; caterpillar may feed inside.",
+          "ta": "காயில் வட்டத் துளைகள்; உள்ளே புழு இருக்கலாம்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect damaged fruit for larvae.",
+        "ta": "பாதித்த காயில் புழு உள்ளதா பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Collect affected fruit and visible larvae.",
+            "ta": "பாதித்த காய்களையும் தெரியும் புழுக்களையும் சேகரித்து அகற்றவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S1"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "tomato_leafminer",
+      "cropId": "tomato",
+      "name": {
+        "en": "Serpentine leaf miner",
+        "ta": "இலைச் சுரங்கப்புழு"
+      },
+      "scientificName": "Liriomyza trifolii",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Winding tunnels inside leaves; affected leaves may dry.",
+          "ta": "இலையில் வளைந்த சுரங்கத் தடங்கள்; இலை காயலாம்."
+        }
+      ],
+      "inspection": {
+        "en": "Look for larvae inside fresh mines.",
+        "ta": "புதிய சுரங்கத் தடங்களில் புழு உள்ளதா பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Remove mined leaves selectively.",
+            "ta": "சுரங்கத் தடமுள்ள இலைகளைத் தேர்ந்தெடுத்து அகற்றவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S2"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "tomato_whitefly",
+      "cropId": "tomato",
+      "name": {
+        "en": "Whitefly",
+        "ta": "வெள்ளை ஈ"
+      },
+      "scientificName": "Bemisia tabaci",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Tiny white adults and pale scale-like immature stages; yellowing or curling.",
+          "ta": "சிறிய வெள்ளை ஈக்கள், தட்டையான இளம் பூச்சிகள்; இலை மஞ்சளாதல் அல்லது சுருளுதல்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect leaf undersides; curling alone does not identify whitefly.",
+        "ta": "இலையின் அடிப்புறத்தைப் பார்க்கவும்; சுருளுதல் மட்டும் போதாது."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Monitor with yellow sticky traps and manage alternate weed hosts.",
+            "ta": "மஞ்சள் ஒட்டுப்பொறி மூலம் கண்காணித்து மாற்று களைத் தாவரங்களைக் கட்டுப்படுத்தவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S3"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "tomato_aphid",
+      "cropId": "tomato",
+      "name": {
+        "en": "Potato aphid",
+        "ta": "அசுவினி"
+      },
+      "scientificName": "Macrosiphum euphorbiae",
+      "affectedParts": [
+        "leaf",
+        "shoot"
+      ],
+      "symptoms": [
+        {
+          "en": "Distorted shoots and sticky honeydew.",
+          "ta": "தளிர் உருமாற்றம் மற்றும் ஒட்டும் தேன்பசை."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect shoot tips for pink or green aphid colonies.",
+        "ta": "தளிர் நுனியில் பச்சை அல்லது இளஞ்சிவப்பு அசுவினிக் கூட்டங்களைப் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Monitor colonies and natural enemies.",
+            "ta": "பூச்சிக் கூட்டங்களையும் இயற்கை எதிரிகளையும் கண்காணிக்கவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S4"
+      ],
+      "status": "REFERENCE_ONLY_LOCAL_REVIEW",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "potato_tuber_moth",
+      "cropId": "potato",
+      "name": {
+        "en": "Potato tuber moth",
+        "ta": "உருளைக்கிழங்கு கிழங்குப்புழு"
+      },
+      "scientificName": "Phthorimaea operculella",
+      "affectedParts": [
+        "leaf",
+        "stem",
+        "tuber"
+      ],
+      "symptoms": [
+        {
+          "en": "Tunnels in leaves or tubers, including near tuber eyes.",
+          "ta": "இலை அல்லது கிழங்கில் சுரங்கங்கள்; கிழங்கு முளைக்கண் அருகிலும் காணலாம்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect exposed tubers and stored potatoes.",
+        "ta": "வெளிப்பட்ட மற்றும் சேமித்த கிழங்குகளைப் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Use clean seed tubers, cover exposed tubers with soil, remove infested tubers and avoid leaving harvest outdoors overnight.",
+            "ta": "ஆரோக்கிய விதைக்கிழங்குகளைப் பயன்படுத்தவும்; வெளிப்பட்ட கிழங்குகளை மண்ணால் மூடவும்; பாதித்த கிழங்குகளை அகற்றவும்; அறுவடையை இரவில் வயலில் விட வேண்டாம்."
+          }
+        ],
+        "biological": [
+          {
+            "en": "Ask extension staff about suitable Chelonus blackburnii parasitoid releases.",
+            "ta": "Chelonus blackburnii ஒட்டுண்ணி வெளியீடு குறித்து வேளாண் அலுவலரிடம் ஆலோசிக்கவும்."
+          }
+        ],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S5"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "potato_aphid",
+      "cropId": "potato",
+      "name": {
+        "en": "Green peach aphid",
+        "ta": "பச்சை அசுவினி"
+      },
+      "scientificName": "Myzus persicae",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Sap feeding may cause pale, drying leaves.",
+          "ta": "சாறு உறிஞ்சுவதால் இலை வெளிறிக் காயலாம்."
+        }
+      ],
+      "inspection": {
+        "en": "Look for live aphids; virus symptoms require separate assessment.",
+        "ta": "உயிருள்ள அசுவினிகளைப் பார்க்கவும்; வைரஸ் அறிகுறிகளைத் தனியாக ஆய்வு செய்யவும்."
+      },
+      "management": {
+        "culturalMechanical": [],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S6"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "potato_cutworm",
+      "cropId": "potato",
+      "name": {
+        "en": "Black cutworm",
+        "ta": "வெட்டுப்புழு"
+      },
+      "scientificName": "Agrotis ipsilon",
+      "affectedParts": [
+        "stem",
+        "tuber"
+      ],
+      "symptoms": [
+        {
+          "en": "Seedlings cut near soil level; tubers may be chewed.",
+          "ta": "மண் மட்டத்தில் நாற்று வெட்டப்பட்டிருக்கும்; கிழங்கிலும் கடித்த சேதம் இருக்கலாம்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect soil cracks near damaged plants at dusk.",
+        "ta": "மாலை நேரத்தில் பாதித்த செடிக்கு அருகிலுள்ள மண் வெடிப்புகளைப் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Hand collect confirmed larvae.",
+            "ta": "உறுதியாகக் கண்ட புழுக்களை கையால் சேகரித்து அகற்றவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S7"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "onion_thrips",
+      "cropId": "onion",
+      "name": {
+        "en": "Onion thrips",
+        "ta": "இலைப்பேன்"
+      },
+      "scientificName": "Thrips tabaci",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Silvery leaf scars and drying from tips.",
+          "ta": "இலையில் வெள்ளி நிறத் தடங்கள்; நுனியிலிருந்து காய்தல்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect inner leaves for slender live thrips.",
+        "ta": "உள் இலைகளில் மெலிந்த இலைப்பேன்களைப் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Maintain field sanitation and regular weeding.",
+            "ta": "வயலைச் சுத்தமாக வைத்துக் களைகளை அகற்றவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S8"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "onion_leafminer",
+      "cropId": "onion",
+      "name": {
+        "en": "Leaf miner",
+        "ta": "இலைச் சுரங்கப்புழு"
+      },
+      "scientificName": "Liriomyza spp.",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "White puncture scars and internal leaf tunnels.",
+          "ta": "வெள்ளை புள்ளித் தடங்கள் மற்றும் இலைக்குள் சுரங்கங்கள்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect fresh mines for larvae.",
+        "ta": "புதிய சுரங்கங்களில் புழு உள்ளதா பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S9"
+      ],
+      "status": "REFERENCE_ONLY_LOCAL_REVIEW",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "garlic_thrips",
+      "cropId": "garlic",
+      "name": {
+        "en": "Thrips",
+        "ta": "இலைப்பேன்"
+      },
+      "scientificName": "Thrips spp.",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Feeding streaks on leaves.",
+          "ta": "இலையில் சாறு உறிஞ்சிய நீளத் தடங்கள்."
+        }
+      ],
+      "inspection": {
+        "en": "Open leaf sheaths gently and inspect with a hand lens.",
+        "ta": "இலை உறையை மெதுவாகப் பிரித்து உருப்பெருக்கிக் கண்ணாடியால் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S10"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "garlic_bulb_mite",
+      "cropId": "garlic",
+      "name": {
+        "en": "Bulb mites",
+        "ta": "கிழங்கு சிற்றுண்ணிகள்"
+      },
+      "scientificName": "Rhizoglyphus spp.; Tyrophagus spp.; Aceria tulipae",
+      "affectedParts": [
+        "bulb",
+        "root",
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Poor growth, bulb damage or brown sunken clove marks; symptoms vary by mite group.",
+          "ta": "வளர்ச்சி குறைவு, கிழங்கு சேதம் அல்லது பல்லில் பழுப்பு பள்ளங்கள்; வகையைப் பொறுத்து மாறும்."
+        }
+      ],
+      "inspection": {
+        "en": "Use magnification to inspect cloves and root plate; distinguish rot.",
+        "ta": "பூண்டுப் பற்களையும் வேர் அடிப்பகுதியையும் உருப்பெருக்கியில் பார்த்து அழுகலிலிருந்து வேறுபடுத்தவும்."
+      },
+      "management": {
+        "culturalMechanical": [],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S11"
+      ],
+      "status": "REFERENCE_ONLY_LOCAL_REVIEW",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "carrot_aphid",
+      "cropId": "carrot",
+      "name": {
+        "en": "Foliar aphids",
+        "ta": "இலை அசுவினிகள்"
+      },
+      "scientificName": "Aphididae (multiple species)",
+      "affectedParts": [
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Live colonies on foliage; distorted leaves may also indicate virus.",
+          "ta": "இலையில் அசுவினிக் கூட்டங்கள்; இலை உருமாற்றம் வைரஸாலும் ஏற்படலாம்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect both leaf surfaces and natural enemies.",
+        "ta": "இலையின் இருபுறமும் இயற்கை எதிரிகளையும் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Maintain field sanitation; do not treat solely because aphids are present.",
+            "ta": "வயலைச் சுத்தமாக வைத்திருக்கவும்; அசுவினி இருப்பதை மட்டும் வைத்து மருந்து தெளிக்க வேண்டாம்."
+          }
+        ],
+        "biological": [
+          {
+            "en": "Conserve lady beetles, lacewings and hoverfly larvae.",
+            "ta": "பொறிவண்டுகள், கண்ணாடி இறக்கைப் பூச்சிகள் மற்றும் மிதவை ஈ புழுக்களைப் பாதுகாக்கவும்."
+          }
+        ],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S12"
+      ],
+      "status": "REFERENCE_ONLY_LOCAL_REVIEW",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "carrot_root_knot",
+      "cropId": "carrot",
+      "name": {
+        "en": "Root-knot nematodes",
+        "ta": "வேர்முடிச்சு நூற்புழு"
+      },
+      "scientificName": "Meloidogyne spp.",
+      "affectedParts": [
+        "root"
+      ],
+      "symptoms": [
+        {
+          "en": "Root galls may occur; root distortion alone is not diagnostic.",
+          "ta": "வேரில் முடிச்சுகள் இருக்கலாம்; வேர் வடிவ மாற்றம் மட்டும் உறுதியான அறிகுறி அல்ல."
+        }
+      ],
+      "inspection": {
+        "en": "Seek root and soil examination; ordinary leaf photos cannot identify nematodes.",
+        "ta": "வேர் மற்றும் மண் பரிசோதனை செய்யவும்; இலைப் படம் மட்டும் போதாது."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Avoid moving infested soil on equipment.",
+            "ta": "பாதித்த மண் கருவிகள் மூலம் பிற வயல்களுக்குச் செல்லாமல் தடுக்கவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S13",
+        "S16"
+      ],
+      "status": "REFERENCE_ONLY_LOCAL_REVIEW",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "turmeric_shoot_borer",
+      "cropId": "turmeric",
+      "name": {
+        "en": "Shoot borer",
+        "ta": "தண்டுத்துளைப்பான்"
+      },
+      "scientificName": "Conogethes punctiferalis",
+      "affectedParts": [
+        "pseudostem",
+        "leaf"
+      ],
+      "symptoms": [
+        {
+          "en": "Bore hole with expelled frass and drying central shoot.",
+          "ta": "போலித்தண்டில் துளை, வெளியேறும் புழுக் கழிவு மற்றும் நடுத்தளிர் காய்தல்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect the pseudostem for a hole and frass.",
+        "ta": "போலித்தண்டில் துளையும் புழுக் கழிவும் உள்ளதா பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S14"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    },
+    {
+      "id": "turmeric_rhizome_scale",
+      "cropId": "turmeric",
+      "name": {
+        "en": "Rhizome scale",
+        "ta": "கிழங்கு செதில் பூச்சி"
+      },
+      "scientificName": "Aspidiella hartii",
+      "affectedParts": [
+        "rhizome"
+      ],
+      "symptoms": [
+        {
+          "en": "Small scale coverings near buds; severe damage causes shrivelling.",
+          "ta": "முளைக்கண் அருகே சிறிய செதில் பூச்சிகள்; கடுமையான பாதிப்பில் கிழங்கு சுருங்கும்."
+        }
+      ],
+      "inspection": {
+        "en": "Inspect harvested and stored rhizomes.",
+        "ta": "அறுவடை செய்த மற்றும் சேமித்த கிழங்குகளைப் பார்க்கவும்."
+      },
+      "management": {
+        "culturalMechanical": [
+          {
+            "en": "Choose clean planting rhizomes and separate heavily infested stock.",
+            "ta": "பூச்சியற்ற விதைக்கிழங்குகளைத் தேர்ந்தெடுத்து கடுமையாகப் பாதித்தவற்றைத் தனியே அகற்றவும்."
+          }
+        ],
+        "biological": [],
+        "chemical": null,
+        "chemicalStatus": "CURRENT_INDIA_LABEL_NOT_VERIFIED",
+        "ipm": {
+          "en": "Inspect for live pests and natural enemies before deciding on control. Seek local extension advice if damage spreads.",
+          "ta": "கட்டுப்பாட்டு நடவடிக்கைக்கு முன் உயிருள்ள பூச்சிகளையும் இயற்கை எதிரிகளையும் கவனிக்கவும். பாதிப்பு பரவினால் வேளாண் அலுவலரை அணுகவும்."
+        }
+      },
+      "sourceIds": [
+        "S15"
+      ],
+      "status": "SOURCE_BACKED_SCREENING",
+      "speciesConfirmationRequired": true
+    }
+  ],
+  "sources": {
+    "S1": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_1.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S2": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_2.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S3": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/tomato/tomato_4.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S4": {
+      "publisher": "UC IPM",
+      "url": "https://ipm.ucanr.edu/agriculture/tomato/potato-aphid/",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "International biology reference; local prevalence and treatment not established"
+    },
+    "S5": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_2.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S6": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_6.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S7": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/potato/potato_1.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S8": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/onion/onion_1.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S9": {
+      "publisher": "UC IPM",
+      "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/leafminers/",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "International biology reference; local prevalence and treatment not established"
+    },
+    "S10": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/crop_pdf/garlic.pdf#page=7",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S11": {
+      "publisher": "UC IPM",
+      "url": "https://ipm.ucanr.edu/agriculture/onion-and-garlic/bulb-mites/",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "International biology reference; local prevalence and treatment not established"
+    },
+    "S12": {
+      "publisher": "UC IPM",
+      "url": "https://ipm.ucanr.edu/agriculture/carrot/aphids/",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "International biology reference; local prevalence and treatment not established"
+    },
+    "S13": {
+      "publisher": "UC IPM",
+      "url": "https://ipm.ucanr.edu/agriculture/carrot/nematodes/",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "International biology reference; local prevalence and treatment not established"
+    },
+    "S14": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/turmeric_ginger/turmeric_ginger_1.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S15": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/crop_protection/turmeric_ginger/turmeric_ginger_2.html",
+      "scope": "crop-specific reference",
+      "reviewedDate": "2026-12-27",
+      "localApplicability": "Tamil Nadu extension reference"
+    },
+    "S16": {
+      "publisher": "TNAU",
+      "url": "https://agritech.tnau.ac.in/horticulture/horti_vegetables_carrot.html",
+      "reviewedDate": "2026-12-27",
+      "scope": "Local carrot root-knot host evidence"
+    }
+  },
+  "policy": {
+    "gemini": "Candidate recognition only; validate exact crop and canonical ID; never use generated treatment.",
+    "referenceOnly": "No automated pest-specific treatment; local review required.",
+    "symptoms": "Possible condition only; missing or conflicting evidence is inconclusive.",
+    "beneficialOrUnknown": "No pesticide recommendation; preserve natural enemies; request closer photo or expert review.",
+    "chemical": "Withhold until current Indian crop-pest-product label verified.",
+    "organic": "Nonchemical actions are not organic certification; no automatic biological product doses.",
+    "recovery": "User-confirmed monitoring only; no automatic treatment tasks."
+  },
+  "excluded": [
+    {
+      "crop": "carrot",
+      "pest": "cutworm",
+      "reason": "Crop-specific evidence not retrieved"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    {
+      "id": "shc_da_fw_india",
+      "nameEn": "Soil Health Card Scheme — Dept. of Agriculture & Farmers Welfare, Govt. of India",
+      "nameTa": "மண் வள அட்டைத் திட்டம் — வேளாண்மை மற்றும் விவசாயிகள் நலத்துறை, இந்திய அரசு",
+      "shortName": "Govt. of India SHC",
+      "url": "https://soilhealth.dac.gov.in/",
+      "scope": "12-parameter standard soil testing, sampling protocol, EC/NPK/micronutrient critical limits",
+      "verified": true
+    },
+    {
+      "id": "tnau_agritech_soil",
+      "nameEn": "TNAU Agritech Portal — Soil Health & Nutrient Management",
+      "nameTa": "தமிழ்நாடு வேளாண்மைப் பல்கலைக்கழகம் (TNAU) — மண் வளம் மற்றும் ஊட்டச்சத்து மேலாண்மை",
+      "shortName": "TNAU Agritech",
+      "url": "https://agritech.tnau.ac.in/agriculture/agri_soil_index.html",
+      "scope": "Tamil Nadu soil classification, reclamation principles, organic/biofertilizer & split nutrient guidance",
+      "verified": true
+    },
+    {
+      "id": "tn_mannvalam",
+      "nameEn": "Tamil Mannvalam — Dept. of Agriculture, Govt. of Tamil Nadu",
+      "nameTa": "தமிழ் மண்வளம் — வேளாண்மைத் துறை, தமிழ்நாடு அரசு",
+      "shortName": "Tamil Mannvalam",
+      "url": "https://tnagriculture.in/",
+      "scope": "Tamil Nadu village-level soil fertility reference and soil testing lab network",
+      "verified": true
+    },
+    {
+      "id": "icar_iiss_stcr",
+      "nameEn": "ICAR-IISS AICRP on Soil Test Crop Response (STCR-IPNS)",
+      "nameTa": "ICAR-IISS மண் பரிசோதனை பயிர் விளைச்சல் (STCR-IPNS)",
+      "shortName": "ICAR-IISS STCR",
+      "url": "https://iiss.icar.gov.in/",
+      "scope": "Future STCR-IPNS equation interface (automatic dosage calculation currently disabled pending verified coefficients)",
+      "verified": true
+    }
+  ]
+}
+

@@ -1,0 +1,205 @@
+{
+  "version": "ai3_1_v1.0.0",
+  "domain": "pest",
+  "recordCount": 7,
+  "sourceRegistry": "source_registry.json",
+  "integrationStatus": "REVIEW_REQUIRED_BEFORE_PRODUCTION",
+  "records": [
+    {
+      "id": "AI3_1_PST01",
+      "domain": "pest",
+      "cropId": "tomato",
+      "title": {
+        "en": "Fruit borer screening",
+        "ta": "தக்காளி காய்ப்புழு ஆய்வு"
+      },
+      "sourceIds": [
+        "P01"
+      ],
+      "questions": {
+        "en": "Why are there holes in tomato fruits?",
+        "ta": "தக்காளி பழங்களில் துளைகள் ஏன்?",
+        "tanglish": "Thakkali pazhathula hole yen?"
+      },
+      "answers": {
+        "en": "Fruit borer is a possible cause. Examine damaged fruit for caterpillars and feeding holes, then remove affected fruit and larvae safely. Get identification before choosing a control.",
+        "ta": "காய்ப்புழு ஒரு சாத்தியம். பாதிக்கப்பட்ட பழங்களில் புழு மற்றும் துளைகளைப் பாருங்கள். பாதிக்கப்பட்ட பழங்களையும் புழுக்களையும் பாதுகாப்பாக அகற்றவும். கட்டுப்பாட்டு முறைக்கு முன் பூச்சியை உறுதிப்படுத்தவும்.",
+        "tanglish": "Fruit borer possibility. Damaged fruit-la caterpillar and feeding hole check pannunga. Affected fruit/larvae safe-ah remove pannunga; identify first."
+      },
+      "clarificationFields": "Fruit photos, larvae, hole and damage extent.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_PST02",
+      "domain": "pest",
+      "cropId": "tomato",
+      "title": {
+        "en": "Whitefly screening",
+        "ta": "தக்காளி வெள்ளை ஈ ஆய்வு"
+      },
+      "sourceIds": [
+        "P02"
+      ],
+      "questions": {
+        "en": "Tiny white insects fly from tomato leaves. What are they?",
+        "ta": "தக்காளி இலைகளிலிருந்து சிறிய வெள்ளைப் பூச்சிகள் பறப்பது என்ன?",
+        "tanglish": "Thakkali ilaila chinna white poochi parakkudhu enna?"
+      },
+      "answers": {
+        "en": "Whiteflies are a candidate; inspect the leaf undersides for immature stages. Yellow adhesive traps support monitoring, and weed-host management is useful. Leaf curl can have multiple causes; confirm before treatment.",
+        "ta": "வெள்ளை ஈ ஒரு சாத்தியம்; இலையின் அடிப்பகுதியில் இளம் நிலைகளைப் பாருங்கள். மஞ்சள் ஒட்டுப்பொறி கண்காணிப்புக்கு உதவும். மாற்றுத் தாவரக் களைகளை நிர்வகிக்கவும். இலை சுருட்டலுக்கு பல காரணங்கள் இருக்கலாம்.",
+        "tanglish": "Whitefly possibility. Leaf underside-la immature insects check; yellow sticky trap monitoring, weed management. Curl mattum diagnosis illa."
+      },
+      "clarificationFields": "Insect photo, underside, curling, extent.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_PST03",
+      "domain": "pest",
+      "cropId": "onion",
+      "title": {
+        "en": "Thrips screening",
+        "ta": "வெங்காய இலைப்பேன் ஆய்வு"
+      },
+      "sourceIds": [
+        "P03"
+      ],
+      "questions": {
+        "en": "What causes silver streaks on onion leaves?",
+        "ta": "வெங்காய இலைகளில் வெள்ளி நிறக் கோடுகள் ஏன்?",
+        "tanglish": "Vengaya ilaila silver streak yen?"
+      },
+      "answers": {
+        "en": "Thrips feeding may produce pale silvery marks and drying tips. Examine tender leaves for small insects and maintain a clean, weed-managed field. Do not infer infestation from tip drying alone.",
+        "ta": "இலைப்பேன் தாக்குதலால் வெள்ளி நிறத் திட்டுகளும் நுனி உலர்தலும் ஏற்படலாம். இளம் இலைகளில் சிறிய பூச்சிகளைத் தேடி, வயலில் களைகளை நிர்வகிக்கவும். நுனி உலர்தல் மட்டும் தாக்குதலை உறுதிப்படுத்தாது.",
+        "tanglish": "Silver marks and tip dry-na thrips possibility. Tender leaf-la tiny insect check, weeds manage pannunga. Tip dry mattum proof illa."
+      },
+      "clarificationFields": "Insect photo, leaf damage and crop stage.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_PST04",
+      "domain": "pest",
+      "cropId": "turmeric",
+      "title": {
+        "en": "Shoot borer screening",
+        "ta": "மஞ்சள் தண்டுத் துளைப்பான் ஆய்வு"
+      },
+      "sourceIds": [
+        "P04"
+      ],
+      "questions": {
+        "en": "Turmeric central shoot is drying with a hole. Why?",
+        "ta": "மஞ்சள் நடுத்தண்டு துளையுடன் உலர்வது ஏன்?",
+        "tanglish": "Manjal centre shoot hole oda dry aagudhu yen?"
+      },
+      "answers": {
+        "en": "Shoot borer is a candidate when the pseudostem has an entry hole with expelled feeding waste and the central shoot wilts. Inspect other plants and seek pest confirmation before applying any treatment.",
+        "ta": "போலித்தண்டில் துளை, புழுவின் கழிவுகள் மற்றும் நடுத்தண்டு வாடல் இருந்தால் தண்டுத் துளைப்பான் ஒரு சாத்தியம். மற்ற செடிகளையும் பார்த்து, சிகிச்சைக்கு முன் பூச்சியை உறுதிப்படுத்தவும்.",
+        "tanglish": "Pseudo stem-la hole, waste and centre shoot wilt-na shoot borer possibility. Other plants inspect panni pest confirm pannunga."
+      },
+      "clarificationFields": "Pseudostem photo, feeding waste and spread.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_PST05",
+      "domain": "pest",
+      "cropId": "turmeric",
+      "title": {
+        "en": "Rhizome scale screening",
+        "ta": "மஞ்சள் கிழங்கு செதில் பூச்சி ஆய்வு"
+      },
+      "sourceIds": [
+        "P04"
+      ],
+      "questions": {
+        "en": "Why do stored turmeric rhizomes have crusty scales?",
+        "ta": "சேமித்த மஞ்சள் கிழங்குகளில் செதில் படிவம் ஏன்?",
+        "tanglish": "Stored manjal kilangula scale maari irukku yen?"
+      },
+      "answers": {
+        "en": "Rhizome scale is a possibility when small crust-like insects cover the surface and rhizomes shrivel. Sort out severely affected rhizomes before storage and avoid using them as planting stock until assessed.",
+        "ta": "கிழங்கு மேற்பரப்பில் சிறிய செதில் போன்ற பூச்சிகளும் சுருக்கமும் இருந்தால் செதில் பூச்சி ஒரு சாத்தியம். கடுமையாகப் பாதிக்கப்பட்ட கிழங்குகளைச் சேமிப்புக்கு முன் பிரித்து, ஆய்வு செய்யாமல் நடவுக்குப் பயன்படுத்த வேண்டாம்.",
+        "tanglish": "Surface-la crust-like scale, shrivel irundha rhizome scale possibility. Severely affected rhizomes separate panni planting-ku use pannadheenga until assessed."
+      },
+      "clarificationFields": "Storage or field, close-up, texture, germination.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_PST06",
+      "domain": "pest",
+      "cropId": "carrot",
+      "title": {
+        "en": "Root-knot nematode screening",
+        "ta": "கேரட் வேர் முடிச்சு நூற்புழு ஆய்வு"
+      },
+      "sourceIds": [
+        "C04"
+      ],
+      "questions": {
+        "en": "Could nematodes damage carrot roots?",
+        "ta": "கேரட் வேரை நூற்புழுக்கள் பாதிக்குமா?",
+        "tanglish": "Carrot root-a nematode affect pannuma?"
+      },
+      "answers": {
+        "en": "Root-knot nematodes are listed as a carrot pest. Irregular roots are not enough to diagnose them: soil compaction and moisture fluctuation can also cause root defects. Request root and soil examination before selecting a control.",
+        "ta": "வேர் முடிச்சு நூற்புழு கேரட்டில் குறிப்பிடப்பட்ட பூச்சியாகும். ஒழுங்கற்ற வேர் மட்டும் நோயறிதலுக்குப் போதாது; இறுகிய மண், ஈரப்பத மாற்றமும் வேரைப் பாதிக்கலாம். வேர் மற்றும் மண் ஆய்வு பெறவும்.",
+        "tanglish": "Root-knot nematode possibility irukku. Irregular root mattum proof illa; hard soil and moisture changes-um reason. Root/soil test edunga."
+      },
+      "clarificationFields": "Root photos, soil texture, moisture history and sampling.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    },
+    {
+      "id": "AI3_1_PST07",
+      "domain": "pest",
+      "cropId": "potato",
+      "title": {
+        "en": "Nematode risk and rotation",
+        "ta": "உருளைக்கிழங்கு நூற்புழு அபாயம்"
+      },
+      "sourceIds": [
+        "C03"
+      ],
+      "questions": {
+        "en": "Can I grow potato in the same field every year?",
+        "ta": "ஒவ்வொரு ஆண்டும் அதே வயலில் உருளைக்கிழங்கு பயிரிடலாமா?",
+        "tanglish": "Same field-la yearly potato podalama?"
+      },
+      "answers": {
+        "en": "Repeated potato cropping can increase nematode concerns. TNAU recommends rotation rather than continuous potato cultivation. Choose the rotation with local advice because host range and nematode species matter.",
+        "ta": "தொடர்ந்து உருளைக்கிழங்கு பயிரிட்டால் நூற்புழு அபாயம் அதிகரிக்கலாம். தொடர்ச்சியான சாகுபடிக்குப் பதிலாக பயிர்ச் சுழற்சி பரிந்துரைக்கப்படுகிறது. நூற்புழு இனமும் மாற்றுப் பயிரும் பொருத்தமாக உள்ளதா என உள்ளூர் ஆலோசனை பெறவும்.",
+        "tanglish": "Same field-la yearly potato poduradhu nematode risk increase pannalam. Crop rotation plan pannunga; species and host range expert kitta check pannunga."
+      },
+      "clarificationFields": "Previous crops, prior nematode findings and soil test.",
+      "evidenceStatus": "SOURCE_BACKED_REFERENCE_NOT_EXPERT_VALIDATED",
+      "scope": "Tamil Nadu reference guidance; confirm locality and production system",
+      "chemicalAdviceStatus": "WITHHELD_PENDING_CURRENT_LABEL_REVIEW",
+      "actionPolicy": "INFORMATION_ONLY_NO_AUTOMATIC_ACTION",
+      "diagnosticStatus": "SCREENING_ONLY"
+    }
+  ]
+}

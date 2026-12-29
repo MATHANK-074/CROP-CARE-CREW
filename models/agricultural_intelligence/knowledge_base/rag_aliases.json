@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "cropAliases": {
+    "paddy": ["paddy", "rice", "nel", "நெல்", "அரிசி", "samba", "kuruvai", "thaladi"],
+    "tomato": ["tomato", "thakkali", "தக்காளி", "solanum lycopersicum"]
+  },
+  "topicAliases": {
+    "organic_carbon": ["organic carbon", "oc", "karimam", "கரிமம்", "கரிமச் சத்து", "கரிமக் கார்பன்", "compost", "மக்கிய உரம்", "தொழுஉரம்", "fym", "green manure", "பசுந்தாள்"],
+    "nitrogen": ["nitrogen", "n", "thazhaichathu", "தழைச்சத்து", "urea", "யூரியா", "leaf colour chart", "lcc"],
+    "phosphorus": ["phosphorus", "p", "manichathu", "மணிச்சத்து", "dap", "ssp"],
+    "potassium": ["potassium", "k", "saambal", "சாம்பல் சத்து", "mop"],
+    "salinity_sodicity": ["salinity", "saline", "ec", "uppuvai", "உப்பு", "sodicity", "sodic", "karal", "களர்", "gypsum", "ஜிப்சம்", "ph"],
+    "sampling": ["sample", "sampling", "soil test", "மண் பரிசோதனை", "மண் மாதிரி", "depth", "ஆழம்", "soil health card", "மண் வள அட்டை"],
+    "suitability": ["grow", "suitable", "season", "variety", "பருவம்", "சாகுபடி", "பயிரிடலாமா"]
+  },
+  "qualifiers": {
+    "low": ["low", "kammi", "kurai", "குறைவு", "குறைவாக", "deficient", "குறைபாடு"],
+    "high": ["high", "adhigam", "அதிகம்", "அதிகமாக", "excess"]
+  },
+  "negationPhrases": ["not low", "not high", "குறைவு இல்லை", "அதிகம் இல்லை", "illa", "illai"]
+}

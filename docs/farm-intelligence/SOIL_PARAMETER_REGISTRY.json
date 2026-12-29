@@ -1,0 +1,4 @@
+{
+  "parameters": ["n", "p", "k", "ph", "moisture", "ec", "organicCarbon", "sulphur", "zinc", "boron", "iron", "manganese", "copper", "temperature"],
+  "sources": ["LABORATORY_TEST", "IOT_SENSOR", "REGIONAL_REFERENCE"]
+}

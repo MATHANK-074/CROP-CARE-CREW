@@ -1,0 +1,32 @@
+[
+  {
+    "candidateRuleId": "TOM-ADP-001",
+    "trigger": "irregular_watering_during_flowering_or_fruit_set",
+    "recommendedActivity": "Stabilize irrigation frequency to prevent fruit cracking",
+    "enabled": false,
+    "cropId": "tomato",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "TNAU-TOM-01"
+    ],
+    "applicability": "Cracking prevention trigger unconfirmed, original citation inaccessible",
+    "evidenceStatus": "UNVERIFIED",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false
+  },
+  {
+    "candidateRuleId": "TUR-ADP-001",
+    "trigger": "water_stagnation_detected",
+    "recommendedActivity": "Drain excess water immediately to prevent rhizome rot",
+    "enabled": false,
+    "cropId": "turmeric",
+    "ruleVersion": "0.2.0",
+    "sourceIds": [
+      "IISR-TUR-01"
+    ],
+    "applicability": "Drainage for rot risk only, immediacy unverified",
+    "evidenceStatus": "CONDITIONALLY_APPLICABLE",
+    "expertReviewStatus": "PENDING",
+    "productionApproved": false
+  }
+]

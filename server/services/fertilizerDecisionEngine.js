@@ -2,18 +2,9 @@
 const { validateNutrientInputs } = require('./nutrientValidationService');
 const { validateSensorCalibration } = require('./sensorCalibrationService');
 const { calculateSTCR } = require('./stcrEngine');
-const { calculateFertilizerCombination } = require('./fertilizerCalculator');
 const { retrieveAgriculturalKnowledge } = require('./ragService');
 
-/**
- * KrishiCare 360 — Production-Grade Nutrient & Fertilizer Advisory Engine
- * Combines:
- * - REAL ESP32 Telemetry & Calibration Verification
- * - TNAU STCR/IPNS Target Yield Rule Engine
- * - DAP + Urea + MOP Fertilizer Product Conversion (Zero Double-Counting)
- * - Nammalvar Natural Farming Organic & Integrated Pathways
- * - RAG Agricultural Knowledge Retrieval & Source Traceability
- */
+// S1 separates educational content from quantitative STCR results.
 
 const CROP_BENCHMARKS = {
   default: { nMin: 30, nMax: 60, pMin: 15, pMax: 35, kMin: 120, kMax: 250, phMin: 6.0, phMax: 7.5 },
@@ -24,9 +15,9 @@ const CROP_BENCHMARKS = {
 };
 
 function parseNum(val) {
-  if (val === null || val === undefined || val === '' || isNaN(val)) return null;
+  if (typeof val !== 'number' && (typeof val !== 'string' || !val.trim())) return null;
   const n = Number(val);
-  return isNaN(n) ? null : n;
+  return Number.isFinite(n) ? n : null;
 }
 
 function normalizeFarmArea(farmAreaObj) {
@@ -55,6 +46,8 @@ function normalizeFarmArea(farmAreaObj) {
     areaHa = value * 0.00404686;
   } else if (normUnit === 'hectares' || normUnit === 'hectare' || normUnit === 'ha') {
     areaHa = value;
+  } else {
+    return { valid: false, code: 'INVALID_FARM_AREA', message: 'Unsupported area unit.' };
   }
 
   return {
@@ -67,10 +60,14 @@ function normalizeFarmArea(farmAreaObj) {
 
 function evaluateFertilizerRecommendation(payload = {}) {
   // 1. Validate Input Boundaries
+  if (!payload || typeof payload !== 'object' || (payload.soil !== undefined && (!payload.soil || typeof payload.soil !== 'object')) ||
+      ['preference','recommendationType','growthStage','language'].some(k => payload[k] != null && typeof payload[k] !== 'string')) {
+    return { success: false, planAvailable: false, status: 'INVALID_INPUT', message: 'Check input fields.' };
+  }
   const valResult = validateNutrientInputs(payload);
   if (!valResult.valid) {
     return {
-      success: false,
+      success: false, planAvailable: false,
       status: valResult.code,
       message: valResult.message
     };
@@ -78,19 +75,19 @@ function evaluateFertilizerRecommendation(payload = {}) {
 
   // 1b. Validate Farm Area
   const farmAreaInput = payload.farmArea !== undefined ? payload.farmArea : (payload.area !== undefined ? payload.area : { value: payload.farmAreaValue, unit: payload.areaUnit });
-  const farmAreaRes = normalizeFarmArea(farmAreaInput);
+  const farmAreaRes = normalizeFarmArea(typeof farmAreaInput === 'object' ? farmAreaInput : { value: farmAreaInput, unit: payload.areaUnit });
   if (!farmAreaRes.valid) {
     return {
-      success: false,
+      success: false, planAvailable: false,
       status: farmAreaRes.code,
       code: farmAreaRes.code,
       message: farmAreaRes.message
     };
   }
-  const areaHa = farmAreaRes.areaHa;
+
 
   const crop = (payload.crop || 'General Crop').trim();
-  const cropKey = crop.toLowerCase();
+
   const growthStage = (payload.growthStage || 'Vegetative').trim();
   const preference = (payload.preference || payload.recommendationType || 'chemical').toLowerCase().trim();
   const soilSource = payload.soilSource || payload.source || 'unmeasured';
@@ -110,7 +107,7 @@ function evaluateFertilizerRecommendation(payload = {}) {
   const diseaseContext = payload.diseaseContext || payload.disease || null;
 
   // 2. Validate ESP32 Sensor Calibration Status (if sensor source)
-  let calibrationStatus = { validated: true, status: 'CALIBRATED' };
+  let calibrationStatus = { validated: false, status: 'NOT_APPLICABLE' };
   if (soilSource === 'sensor' || soilSource === 'REAL_ESP32') {
     calibrationStatus = validateSensorCalibration({
       source: soilSource,
@@ -119,47 +116,15 @@ function evaluateFertilizerRecommendation(payload = {}) {
     });
   }
 
-  // 3. STCR Rule Calculation (For Chemical / Integrated Pathway)
-  let stcrResult = null;
-  let fertilizerCalcResult = null;
-
-  if ((preference === 'chemical' || preference === 'integrated') && (soil.nitrogen !== null && soil.phosphorus !== null && soil.potassium !== null)) {
-    if (soilSource === 'sensor' && !calibrationStatus.validated) {
-      stcrResult = {
-        status: 'SENSOR_CALIBRATION_REQUIRED',
-        message: calibrationStatus.message
-      };
-    } else {
-      stcrResult = calculateSTCR({
-        crop,
-        productionSystem: payload.productionSystem || payload.irrigation || 'rainfed',
-        soilSeries: payload.soilSeries || payload.soilType || 'Irugur',
-        region: payload.region || 'Tamil Nadu',
-        yieldTarget: payload.yieldTarget || payload.targetYield || 50,
-        soilN: soil.nitrogen,
-        soilP: soil.phosphorus,
-        soilK: soil.potassium,
-        organicN: payload.organicN || 0,
-        organicP: payload.organicP || 0,
-        organicK: payload.organicK || 0
-      });
-
-      if (stcrResult.status === 'CALCULATED') {
-        let reqs = stcrResult.nutrientRequirement;
-
-        // If integrated pathway, subtract 25% organic contribution
-        if (preference === 'integrated') {
-          reqs = {
-            N_kg_ha: Math.max(0, reqs.N_kg_ha * 0.75),
-            P2O5_kg_ha: Math.max(0, reqs.P2O5_kg_ha * 0.75),
-            K2O_kg_ha: Math.max(0, reqs.K2O_kg_ha * 0.75)
-          };
-        }
-
-        fertilizerCalcResult = calculateFertilizerCombination(reqs, areaHa);
-      }
-    }
+  if (!['organic', 'chemical', 'integrated'].includes(preference)) {
+    return { success: false, planAvailable: false, status: 'INVALID_INPUT', message: 'Unknown fertilizer pathway.' };
   }
+  const stcrResult = preference === 'organic' ? null : calculateSTCR({
+    ...payload, crop, soilSource,
+    soilN: rawSoil.nitrogen ?? payload.soilN,
+    soilP: rawSoil.phosphorus ?? payload.soilP,
+    soilK: rawSoil.potassium ?? payload.soilK
+  });
 
   // 4. RAG Retrieval for Supporting Knowledge
   const disNameFromContext = diseaseContext?.name || diseaseContext?.disease || diseaseContext?.diseaseName || null;
@@ -197,20 +162,15 @@ function evaluateFertilizerRecommendation(payload = {}) {
       : `Disease Identified: ${disName} (${confLabel} confidence). Notice: Disease diagnosis and nutrient recommendation are separate decisions. Avoid deciding fertilizer application from leaf symptoms alone.`;
   }
 
-  // Final Response Status
-  let finalStatus = 'CALCULATED';
-  if (stcrResult && stcrResult.status) {
-    finalStatus = stcrResult.status;
-  } else if (soil.nitrogen === null) {
-    finalStatus = 'MISSING_SOIL_DATA';
-  }
-
+  const available = stcrResult?.planAvailable === true;
+  const status = stcrResult?.status ?? 'GENERAL_GUIDANCE_ONLY';
   return {
-    success: true,
-    status: finalStatus,
-    code: stcrResult?.code || finalStatus,
-    message: stcrResult?.message || null,
-    stcrDetails: stcrResult?.details || null,
+    success: available || preference === 'organic',
+    educationalNote: preference === 'organic' ? (isTa
+      ? 'தொழு உரம் மற்றும் தழைக்கூளம் குறித்த பொதுத் தகவல் மட்டும். உர அளவுக்கு உள்ளூர் வேளாண் அலுவலரை அணுகவும்.'
+      : 'Composting and mulching are general soil-care topics. Consult a local agricultural officer for field-specific amounts.') : null,
+    planAvailable: available,
+    status, code: status, message: stcrResult?.message ?? null,
     recommendationType: preference,
     approach,
     pathwayTitle,
@@ -223,60 +183,26 @@ function evaluateFertilizerRecommendation(payload = {}) {
       unit: farmAreaRes.unit,
       areaHa: farmAreaRes.areaHa
     },
-    expectedTargetProductionQuintals: stcrResult?.status === 'CALCULATED' ? Math.round((payload.yieldTarget || payload.targetYield || 50) * areaHa * 10) / 10 : null,
-    totalEstimatedCostInr: fertilizerCalcResult?.totalEstimatedCostInr || 0,
-    soilSource,
-    soilSnapshot: soil,
-    yieldTarget: payload.yieldTarget || payload.targetYield || 50,
-    productionSystem: payload.productionSystem || payload.irrigation || 'rainfed',
-    soilSeries: payload.soilSeries || payload.soilType || 'Irugur',
+    soilSource, soilSnapshot: soil, calibrationStatus,
+    yieldTarget: payload.yieldTarget ?? payload.targetYield ?? null,
+    targetYieldUnit: payload.targetYieldUnit ?? null,
+    productionSystem: payload.productionSystem ?? payload.irrigation ?? null,
+    soilSeries: payload.soilSeries ?? payload.soilType ?? null,
     stcrResult,
-    nutrientRequirement: stcrResult?.nutrientRequirement || null,
-    fertilizerProducts: fertilizerCalcResult?.fertilizerProducts || [],
-    nutrientBalance: fertilizerCalcResult?.nutrientBalance || null,
-    reconciliation: fertilizerCalcResult?.reconciliation || null,
-    fertilizerRecommendation: fertilizerCalcResult ? {
-      fertilizerProducts: fertilizerCalcResult.fertilizerProducts,
-      nutrientRequirement: stcrResult?.nutrientRequirement,
-      nutrientBalance: fertilizerCalcResult.nutrientBalance,
-      reconciliation: fertilizerCalcResult.reconciliation,
-      farmArea: {
-        value: farmAreaRes.value,
-        unit: farmAreaRes.unit,
-        areaHa: farmAreaRes.areaHa
-      },
-      totalEstimatedCostInr: fertilizerCalcResult.totalEstimatedCostInr
-    } : null,
-    inputValuesTraceability: {
-      N: soil.nitrogen,
-      P: soil.phosphorus,
-      K: soil.potassium,
-      targetYield: payload.yieldTarget || payload.targetYield || 50,
-      farmArea: farmAreaRes.value,
-      areaUnit: farmAreaRes.unit,
-      areaHa: farmAreaRes.areaHa
-    },
-    explainability: stcrResult?.status === 'CALCULATED' ? {
-      method: 'TNAU_STCR_IPNS',
-      ruleId: stcrResult.ruleId || stcrResult.formulaVersion || 'STCR_MAIZE_RAINFED_IRUGUR_50',
-      ruleVersion: stcrResult.formulaVersion,
-      formulaVersion: stcrResult.formulaVersion,
-      formulaUsed: stcrResult.formulaUsed,
-      targetYield: stcrResult.inputsUsed.targetYield,
-      soilN: stcrResult.inputsUsed.soilAvailableN,
-      soilP: stcrResult.inputsUsed.soilAvailableP,
-      soilK: stcrResult.inputsUsed.soilAvailableK,
-      explanation: fertilizerCalcResult?.explanation || 'DAP supplies P2O5 and partial N. Urea supplies remaining N. MOP supplies K2O.'
-    } : null,
+    nutrientRequirement: available ? stcrResult.nutrientRequirement : null,
+    fertilizerProducts: [], fertilizerRecommendation: null, nutrientBalance: null,
+    totalEstimatedCostInr: null, expectedTargetProductionQuintals: null,
+    explainability: available ? stcrResult : null,
     diseaseSnapshot: diseaseContext && disNameFromContext ? {
       name: disNameFromContext,
       confidenceLabel: diseaseContext.confidence ? (diseaseContext.confidence <= 1 ? `${Math.round(diseaseContext.confidence * 100)}%` : `${Math.round(diseaseContext.confidence)}%`) : 'Unspecified',
       notice: diseaseNotice
     } : null,
-    ragDocuments: ragResult.documents,
-    sources: stcrResult?.sourceReferences || [
-      { name: 'Tamil Nadu Agricultural University (TNAU)', url: 'https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_maize.html', version: 'TNAU-STCR' }
-    ]
+    // Retrieved text can contain unrelated dosages. Expose reading references only.
+    ragDocuments: preference === 'organic' ? ragResult.documents
+      .filter(doc => doc.pathway === 'organic' && doc.sourceURL)
+      .map(({ id, title, ta_title, sourceName, sourceURL }) => ({ id, title, ta_title, sourceName, sourceURL })) : [],
+    sources: stcrResult?.sourceReferences ?? (preference === 'organic' ? ragResult.sources : [])
   };
 }
 

@@ -15,16 +15,20 @@ async function runProductionEngineTests() {
   let passedCount = 0;
   const totalTests = 21;
   const results = {};
+  const withheld = r => r.success === false && r.planAvailable === false &&
+    r.status === 'INSUFFICIENT_SOIL_DATA' && r.fertilizerProducts.length === 0 &&
+    r.nutrientRequirement === null && r.explainability === null;
 
   try {
     // ----------------------------------------------------
-    // TEST 1: Chemical Success Case
+    // TEST 1: Chemical safety
     // ----------------------------------------------------
-    console.log('TEST 1: Chemical success case...');
+    console.log('TEST 1: Chemical safety...');
     const res1 = evaluateFertilizerRecommendation({
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       preference: 'chemical',
       soilSource: 'manual',
@@ -33,13 +37,13 @@ async function runProductionEngineTests() {
       areaUnit: 'acres'
     });
 
-    if (res1.success && res1.status === 'CALCULATED' && res1.fertilizerProducts?.length > 0) {
-      console.log('✓ TEST 1 PASSED: Chemical recommendation generated cleanly.');
-      results.CHEMICAL_SUCCESS = 'PASS';
+    if (withheld(res1)) {
+      console.log('✓ TEST 1 PASSED: Unsupported quantities withheld.');
+      results.CHEMICAL_WITHHELD = 'PASS';
       passedCount++;
     } else {
       console.error('❌ TEST 1 FAILED:', res1);
-      results.CHEMICAL_SUCCESS = 'FAIL';
+      results.CHEMICAL_WITHHELD = 'FAIL';
     }
 
     // ----------------------------------------------------
@@ -50,6 +54,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       soil: { nitrogen: 180, phosphorus: 25, potassium: 150 },
       farmArea: null,
@@ -135,6 +140,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       soilSource: 'manual',
       sensorStatus: 'OFFLINE',
@@ -143,8 +149,8 @@ async function runProductionEngineTests() {
       areaUnit: 'acres'
     });
 
-    if (res7.success && res7.status === 'CALCULATED') {
-      console.log('✓ TEST 7 PASSED: Calculation proceeds cleanly when sensor is offline but verified manual soil data exists.');
+    if (withheld(res7)) {
+      console.log('✓ TEST 7 PASSED: Unsupported quantities withheld.');
       results.MANUAL_OFFLINE_SENSOR = 'PASS';
       passedCount++;
     } else {
@@ -158,7 +164,8 @@ async function runProductionEngineTests() {
     console.log('\nTEST 8: Uncalibrated ESP32 sensor check...');
     const res8 = evaluateFertilizerRecommendation({
       crop: 'Maize',
-      soilSource: 'sensor',
+      soilSource: 'sensor', productionSystem: 'rainfed', soilSeries: 'Irugur',
+      region: 'Tamil Nadu', yieldTarget: 50, targetYieldUnit: 'q/ha',
       sensorStatus: 'ONLINE',
       sensorCalibrated: false,
       soil: { nitrogen: 180, phosphorus: 25, potassium: 150 },
@@ -166,8 +173,8 @@ async function runProductionEngineTests() {
       areaUnit: 'acres'
     });
 
-    if (res8.status === 'SENSOR_CALIBRATION_REQUIRED' && (!res8.fertilizerProducts || res8.fertilizerProducts.length === 0)) {
-      console.log('✓ TEST 8 PASSED: Returns SENSOR_CALIBRATION_REQUIRED without producing fertilizer numbers.');
+    if (withheld(res8)) {
+      console.log('✓ TEST 8 PASSED: Returns INSUFFICIENT_SOIL_DATA without producing fertilizer numbers.');
       results.UNCALIBRATED_ESP32 = 'PASS';
       passedCount++;
     } else {
@@ -189,8 +196,8 @@ async function runProductionEngineTests() {
       soilK: 50
     });
 
-    if (res9.status === 'NO_MATCHING_STCR_RULE') {
-      console.log('✓ TEST 9 PASSED: Returns NO_MATCHING_STCR_RULE without inventing equations.');
+    if (res9.status === 'UNSUPPORTED_CROP') {
+      console.log('✓ TEST 9 PASSED: Returns UNSUPPORTED_CROP without inventing equations.');
       results.UNSUPPORTED_STCR = 'PASS';
       passedCount++;
     } else {
@@ -229,6 +236,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       preference: 'integrated',
       soilSource: 'manual',
@@ -237,8 +245,8 @@ async function runProductionEngineTests() {
       areaUnit: 'acres'
     });
 
-    if (res11.approach === 'balanced_integrated' && res11.fertilizerProducts?.length > 0) {
-      console.log('✓ TEST 11 PASSED: Integrated pathway calculates remaining chemical requirement after organic contribution.');
+    if (res11.approach === 'balanced_integrated' && withheld(res11)) {
+      console.log('✓ TEST 11 PASSED: Unsupported quantities withheld.');
       results.INTEGRATED_PATHWAY = 'PASS';
       passedCount++;
     } else {
@@ -254,6 +262,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       preference: 'chemical',
       soilSource: 'manual',
@@ -267,6 +276,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       preference: 'chemical',
       soilSource: 'manual',
@@ -279,8 +289,8 @@ async function runProductionEngineTests() {
     const baseDap = baseCalc.fertilizerProducts?.find(p => p.id === 'DAP')?.fieldQuantityKg;
     const disDap = diseaseCalc.fertilizerProducts?.find(p => p.id === 'DAP')?.fieldQuantityKg;
 
-    if (baseDap && disDap && baseDap === disDap) {
-      console.log(`✓ TEST 12 PASSED: Disease presence does not alter fertilizer dosage (${baseDap} kg DAP in both cases).`);
+    if (withheld(baseCalc) && withheld(diseaseCalc) && !baseDap && !disDap) {
+      console.log('TEST 12 PASSED: Disease cannot unlock a dose.');
       results.DISEASE_ISOLATION = 'PASS';
       passedCount++;
     } else {
@@ -293,10 +303,7 @@ async function runProductionEngineTests() {
     // ----------------------------------------------------
     console.log('\nTEST 13: Input traceability check...');
     if (
-      baseCalc.inputValuesTraceability?.N === 180 &&
-      baseCalc.inputValuesTraceability?.targetYield === 50 &&
-      baseCalc.explainability?.targetYield === 50 &&
-      baseCalc.explainability?.soilN === 180
+      baseCalc.soilSnapshot.nitrogen === 180 && baseCalc.yieldTarget === 50 && baseCalc.targetYieldUnit === 'q/ha' && !baseCalc.explainability
     ) {
       console.log('✓ TEST 13 PASSED: Inputs remain unchanged throughout complete pipeline.');
       results.INPUT_TRACEABILITY = 'PASS';
@@ -361,6 +368,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       soil: { nitrogen: 180, phosphorus: 25, potassium: 150 },
       farmArea: 2,
@@ -398,6 +406,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       soil: { nitrogen: 180, phosphorus: 25, potassium: 150 },
       farmArea: 2,
@@ -408,6 +417,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       soil: { nitrogen: 180, phosphorus: 25, potassium: 150 },
       farmArea: 2,
@@ -415,8 +425,8 @@ async function runProductionEngineTests() {
       language: 'ta'
     });
 
-    if (langEn.fertilizerProducts[0].fieldQuantityKg === langTa.fertilizerProducts[0].fieldQuantityKg) {
-      console.log('✓ TEST 18 PASSED: Numbers remain 100% identical between English and Tamil modes.');
+    if (withheld(langEn) && withheld(langTa) && langEn.pathwayTitle !== langTa.pathwayTitle) {
+      console.log('✓ TEST 18 PASSED: Unsupported quantities withheld.');
       results.LANGUAGE_REPRODUCIBILITY = 'PASS';
       passedCount++;
     } else {
@@ -447,6 +457,7 @@ async function runProductionEngineTests() {
       crop: 'Maize',
       productionSystem: 'Rainfed',
       soilSeries: 'Irugur',
+      region: 'Tamil Nadu', targetYieldUnit: 'q/ha', soilUnit: 'kg/ha',
       yieldTarget: 50,
       preference: 'chemical',
       soilSource: 'manual',
@@ -456,27 +467,12 @@ async function runProductionEngineTests() {
     });
 
     const isAreaHaExact = Math.abs(acceptanceRes.farmArea.areaHa - 0.809372) < 0.0001;
-    let mathValid = true;
-    acceptanceRes.fertilizerProducts.forEach(p => {
-      const expectedKg = Number((p.quantity_kg_ha * acceptanceRes.farmArea.areaHa).toFixed(1));
-      if (Math.abs(p.fieldQuantityKg - expectedKg) > 0.2) {
-        console.error(`Math discrepancy for ${p.id}: got ${p.fieldQuantityKg}, expected ${expectedKg}`);
-        mathValid = false;
-      }
-    });
-
-    if (
-      acceptanceRes.success &&
-      acceptanceRes.status === 'CALCULATED' &&
-      acceptanceRes.explainability?.formulaVersion === 'TNAU-MAIZE-RAINFED-IRUGUR-v1' &&
-      isAreaHaExact &&
-      mathValid
-    ) {
-      console.log('✓ TEST 20 PASSED: Verified STCR combination Maize+Rainfed+Irugur evaluated perfectly with 2 acres (0.809372 ha) and field quantity math verified!');
+    if (withheld(acceptanceRes) && isAreaHaExact) {
+      console.log('TEST 20 PASSED: Area normalized without issuing an unapproved dose.');
       results.ACCEPTANCE_TEST = 'PASS';
       passedCount++;
     } else {
-      console.error('❌ TEST 20 FAILED:', { acceptanceRes, isAreaHaExact, mathValid });
+      console.error('❌ TEST 20 FAILED:', { acceptanceRes, isAreaHaExact });
       results.ACCEPTANCE_TEST = 'FAIL';
     }
 

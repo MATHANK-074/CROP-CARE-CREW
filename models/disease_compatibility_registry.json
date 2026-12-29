@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "registryVersion": "1.0.0-pilot",
+  "updatedAt": "2026-12-27",
+  "policy": "EXPLICIT_ALLOWLIST_ONLY_NO_FUZZY_MATCHING",
+  "rules": [
+    {
+      "ruleId": "RULE_EB_TOM_TO_POT",
+      "sourceCrop": "tomato",
+      "sourceModelLabel": "Tomato___Early_blight",
+      "targetCrop": "potato",
+      "targetCanonicalDiseaseId": "potato_early_blight",
+      "targetModelLabel": "Potato___Early_blight",
+      "diseaseConcept": "early_blight",
+      "pathogen": "Alternaria solani (and closely related Alternaria spp.)",
+      "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+      "referenceSource": "UC IPM Pest Management Guidelines: Tomato & Potato Early Blight",
+      "referenceUrl": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+      "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+      "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+      "experimentalEnabled": true,
+      "knownLimitations": "Solanaceae leaf spot lesions from Alternaria spp. share concentric-ring visual morphology across Tomato and Potato, but field symptoms can overlap with other fungal spots or nutrient stress."
+    },
+    {
+      "ruleId": "RULE_EB_POT_TO_TOM",
+      "sourceCrop": "potato",
+      "sourceModelLabel": "Potato___Early_blight",
+      "targetCrop": "tomato",
+      "targetCanonicalDiseaseId": "tomato_early_blight",
+      "targetModelLabel": "Tomato___Early_blight",
+      "diseaseConcept": "early_blight",
+      "pathogen": "Alternaria solani (and closely related Alternaria spp.)",
+      "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+      "referenceSource": "UC IPM Pest Management Guidelines: Tomato & Potato Early Blight",
+      "referenceUrl": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/",
+      "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+      "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+      "experimentalEnabled": true,
+      "knownLimitations": "Visual overlap with Septoria leaf spot and bacterial spot on Tomato requires expert confirmation."
+    },
+    {
+      "ruleId": "RULE_LB_TOM_TO_POT",
+      "sourceCrop": "tomato",
+      "sourceModelLabel": "Tomato___Late_blight",
+      "targetCrop": "potato",
+      "targetCanonicalDiseaseId": "potato_late_blight",
+      "targetModelLabel": "Potato___Late_blight",
+      "diseaseConcept": "late_blight",
+      "pathogen": "Phytophthora infestans",
+      "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+      "referenceSource": "UC IPM Pest Management Guidelines: Potato Late Blight",
+      "referenceUrl": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+      "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+      "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+      "experimentalEnabled": true,
+      "knownLimitations": "Phytophthora infestans infects both Potato and Tomato; however, Mesabo M05 trained on PlantVillage exhibits high false-positive rates on field backgrounds."
+    },
+    {
+      "ruleId": "RULE_LB_POT_TO_TOM",
+      "sourceCrop": "potato",
+      "sourceModelLabel": "Potato___Late_blight",
+      "targetCrop": "tomato",
+      "targetCanonicalDiseaseId": "tomato_late_blight",
+      "targetModelLabel": "Tomato___Late_blight",
+      "diseaseConcept": "late_blight",
+      "pathogen": "Phytophthora infestans",
+      "scientificCompatibilityStatus": "VERIFIED_COMPATIBLE",
+      "referenceSource": "UC IPM Pest Management Guidelines: Tomato Late Blight",
+      "referenceUrl": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+      "verificationStatus": "SCIENTIFICALLY_VERIFIED",
+      "modelValidationStatus": "EXPERIMENTAL_UNVALIDATED_ON_FRESH_FIELD_DATA",
+      "experimentalEnabled": true,
+      "knownLimitations": "PlantDoc Tomato validation is exploratory only due to potential LeafNet training overlap."
+    }
+  ],
+  "blockedRelationships": [
+    {
+      "sourceLabel": "Apple___Black_rot",
+      "targetCrop": "grape",
+      "reason": "Incompatible pathogens: Botryosphaeria obtusa (Apple) vs Guignardia bidwellii (Grape)."
+    },
+    {
+      "sourceLabel": "Grape___Black_rot",
+      "targetCrop": "apple",
+      "reason": "Incompatible pathogens: Guignardia bidwellii (Grape) vs Botryosphaeria obtusa (Apple)."
+    },
+    {
+      "sourceLabel": "Tomato___Tomato_mosaic_virus",
+      "targetCrop": "potato",
+      "reason": "Unverified cross-crop viral mapping; excluded from pilot."
+    },
+    {
+      "sourceLabel": "*___healthy",
+      "targetCrop": "*",
+      "reason": "Healthy prediction from another crop can never confirm health of the selected crop."
+    }
+  ]
+}
