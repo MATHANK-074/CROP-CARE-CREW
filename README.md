@@ -84,8 +84,18 @@ Real runtime screenshots captured from the KrishiGuard mobile application (click
       </a><br />
       <sub><b>AI Farm Assistant</b></sub>
     </td>
-    <td align="center" width="33%"></td>
-    <td align="center" width="33%"></td>
+    <td align="center" width="33%">
+      <a href="docs/assets/readme/screenshots/farming_tools.jpg">
+        <img src="docs/assets/readme/screenshots/farming_tools.jpg" alt="KrishiGuard Farming Tools" width="240" />
+      </a><br />
+      <sub><b>Farming Tools</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="docs/assets/readme/screenshots/livestock_management.jpg">
+        <img src="docs/assets/readme/screenshots/livestock_management.jpg" alt="KrishiGuard Livestock Management" width="240" />
+      </a><br />
+      <sub><b>Livestock Management</b></sub>
+    </td>
   </tr>
 </table>
 </div>
